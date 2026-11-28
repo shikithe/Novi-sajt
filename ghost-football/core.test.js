@@ -17,3 +17,22 @@ test('mapping requires exactly one fixture, both teams, correct orientation, and
  assert.throws(()=>resolveMapping({...l,home:'Coventry',away:'Leeds'},[e],'eng.1'));
  assert.throws(()=>resolveMapping({...l,kickoff:'2026-11-29T16:00:00+01:00'},[e],'eng.1'));
 });
+
+test('automatic 10% stake, fixed 65/35, and exact cent allocation',()=>{
+ assert.deepEqual(G.allocation(10000),{bankBasis:10000,daily:1000,Fixevi:650,Golovi:350});
+ assert.equal(G.allocation(9000).Fixevi,585);
+ const p=G.allocation(10000.05);assert.equal(G.cents(p.Fixevi+p.Golovi),p.daily);
+});
+test('daily basis stays fixed after first publication and stake is not debited twice',()=>{
+ const t={id:'a',name:'Fixevi',date:'2026-11-29',bankBasis:10000,stake:999,legs:[l('1',0,0),l('2',0,0)]};
+ const d={initialBank:10000,tickets:[t]};
+ assert.equal(G.totals(d,t.date).available,9350);
+ assert.equal(G.dailyPlan(d,t.date).Golovi,350);
+ d.tickets.push({...t,id:'b',name:'Golovi',legs:[l('GG',0,0),l('3+',0,0)]});
+ assert.equal(G.totals(d,t.date).available,9000);
+ assert.equal(G.dailyPlan(d,'2026-11-30').daily,900);
+ assert.equal(G.totals(d,t.date).available,9000);
+ assert.throws(()=>G.totals({...d,tickets:[...d.tickets,t]},t.date));
+ t.legs=[l('1',0,1,'final'),l('2',0,0)];assert.equal(G.totals(d,t.date).available,9000);
+ t.legs=[l('1',1,0,'final'),l('2',0,1,'final')];assert.equal(G.totals(d,t.date).available,10462.5);
+});
