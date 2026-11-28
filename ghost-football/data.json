@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-28T16:39:39.501Z",
+  "updatedAt": "2026-11-28T16:44:41.093Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -36,8 +36,8 @@
             "awayId": "388"
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
-          "clock": "82'",
-          "updatedAt": "2026-11-28T16:39:39.501Z"
+          "clock": "87'",
+          "updatedAt": "2026-11-28T16:44:41.093Z"
         },
         {
           "home": "Inter",
@@ -93,7 +93,7 @@
           "analysis": "Jutarnja analiza: golovi obje ekipe u šest prethodnih međusobnih susreta prema tada pregledanom izvoru; izostanci napadača povećavaju rizik; početna procjena 62%.",
           "status": "live",
           "homeScore": 0,
-          "awayScore": 2,
+          "awayScore": 3,
           "espn": {
             "league": "eng.1",
             "eventId": "401879226",
@@ -101,8 +101,8 @@
             "awayId": "337"
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
-          "clock": "81'",
-          "updatedAt": "2026-11-28T16:39:39.501Z"
+          "clock": "86'",
+          "updatedAt": "2026-11-28T16:44:41.093Z"
         },
         {
           "home": "PSG",
