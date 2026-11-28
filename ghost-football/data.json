@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-28T12:17:48+01:00",
+  "updatedAt": "2026-11-28T11:20:27.614Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -29,7 +29,15 @@
           "status": "scheduled",
           "homeScore": null,
           "awayScore": null,
-          "espn": null
+          "espn": {
+            "league": "eng.1",
+            "eventId": "401879227",
+            "homeId": "357",
+            "awayId": "388"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "0'",
+          "updatedAt": "2026-11-28T11:20:27.614Z"
         },
         {
           "home": "Inter",
@@ -48,7 +56,15 @@
           "status": "scheduled",
           "homeScore": null,
           "awayScore": null,
-          "espn": null
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874977",
+            "homeId": "110",
+            "awayId": "3263"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "0'",
+          "updatedAt": "2026-11-28T11:20:27.614Z"
         }
       ],
       "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno."
@@ -78,7 +94,15 @@
           "status": "scheduled",
           "homeScore": null,
           "awayScore": null,
-          "espn": null
+          "espn": {
+            "league": "eng.1",
+            "eventId": "401879226",
+            "homeId": "360",
+            "awayId": "337"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "0'",
+          "updatedAt": "2026-11-28T11:20:27.614Z"
         },
         {
           "home": "PSG",
@@ -97,7 +121,15 @@
           "status": "scheduled",
           "homeScore": null,
           "awayScore": null,
-          "espn": null
+          "espn": {
+            "league": "fra.1",
+            "eventId": "401876387",
+            "homeId": "160",
+            "awayId": "273"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "0'",
+          "updatedAt": "2026-11-28T11:20:27.614Z"
         }
       ],
       "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno."
