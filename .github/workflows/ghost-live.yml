@@ -5,6 +5,7 @@ on:
     - cron: '*/5 * * * *'
   push:
     paths:
+      - 'ghost-football/data.json'
       - 'ghost-football/core.js'
       - 'ghost-football/live.js'
       - 'ghost-football/core.test.js'
