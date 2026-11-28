@@ -2,6 +2,105 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": null,
-  "tickets": []
+  "updatedAt": "2026-11-28T12:17:48+01:00",
+  "tickets": [
+    {
+      "id": "2026-11-28-fixevi",
+      "date": "2026-11-28",
+      "name": "Fixevi",
+      "publishedAt": "2026-11-28T12:17:48+01:00",
+      "bankBasis": 10000,
+      "stake": 650,
+      "legs": [
+        {
+          "home": "Leeds",
+          "away": "Coventry",
+          "league": "Premier League",
+          "kickoff": "2026-11-28T16:00:00+01:00",
+          "tip": "1",
+          "odds": 1.53,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.singlebet.net/odds/leeds-vs-coventry-2026-11-28-3868918/",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.48,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.68,
+          "analysis": "Jutarnja analiza: domaći teren, povoljnija forma i kadrovska situacija; početna procjena 68%.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "Inter",
+          "away": "Genoa",
+          "league": "Serie A",
+          "kickoff": "2026-11-28T20:45:00+01:00",
+          "tip": "1",
+          "odds": 1.36,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://oddsmonitor.online/match/serie-a/inter-vs-genoa-1550211/",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.34,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.76,
+          "analysis": "Jutarnja analiza: prednost domaćina i očekivani golovi 2.4 prema 0.8; dobra forma Genoe povećava rizik; početna procjena 76%.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        }
+      ],
+      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno."
+    },
+    {
+      "id": "2026-11-28-golovi",
+      "date": "2026-11-28",
+      "name": "Golovi",
+      "publishedAt": "2026-11-28T12:17:48+01:00",
+      "bankBasis": 10000,
+      "stake": 350,
+      "legs": [
+        {
+          "home": "Manchester United",
+          "away": "Brentford",
+          "league": "Premier League",
+          "kickoff": "2026-11-28T16:00:00+01:00",
+          "tip": "GG",
+          "odds": 1.44,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.singlebet.net/odds/manchester-utd-vs-brentford-2026-11-28-3868919/",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.5,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.62,
+          "analysis": "Jutarnja analiza: golovi obje ekipe u šest prethodnih međusobnih susreta prema tada pregledanom izvoru; izostanci napadača povećavaju rizik; početna procjena 62%.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "PSG",
+          "away": "Lorient",
+          "league": "Ligue 1",
+          "kickoff": "2026-11-28T20:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.45,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://footypulse.org/matches/ligue-1/paris-saint-germain-vs-lorient-2026-11-28",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.45,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.71,
+          "analysis": "Jutarnja analiza: očekivani golovi 3.0 prema 0.7; izostanci i rotacije PSG-a povećavaju rizik; početna procjena 71%.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        }
+      ],
+      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno."
+    }
+  ]
 }
