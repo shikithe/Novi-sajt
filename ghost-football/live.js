@@ -5,6 +5,25 @@ const path=require('node:path');
 const G=require('./core.js');
 const file=path.join(__dirname,'data.json');
 const leagues=new Set(['eng.1','ger.1','esp.1','ita.1','fra.1','por.1','ned.1','sco.1','svk.1','pol.1','srb.1','bel.1']);
+
+const leagueCodes={'premier league':'eng.1','bundesliga':'ger.1','la liga':'esp.1','serie a':'ita.1','ligue 1':'fra.1','primeira liga':'por.1','eredivisie':'ned.1','scottish premiership':'sco.1','premiership':'sco.1','nike liga':'svk.1','ekstraklasa':'pol.1','superliga srbije':'srb.1','belgian pro league':'bel.1','pro league':'bel.1'};
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const aliases={'leeds':['leeds united'],'coventry':['coventry city'],'inter':['internazionale','inter milan','internazionale milano'],'genoa':['genoa cfc'],'manchester united':['man united','man utd'],'psg':['paris saint germain','paris sg'],'lorient':['fc lorient']};
+function teamMatches(name,team){
+ const n=norm(name), variants=new Set([n,...(aliases[n]||[])]);
+ return [team?.displayName,team?.shortDisplayName,team?.name,team?.location].filter(Boolean).some(x=>variants.has(norm(x)));
+}
+function resolveMapping(l,events,league){
+ const candidates=events.filter(e=>{
+  const c=e.competitions?.[0],h=c?.competitors?.find(x=>x.homeAway==='home'),a=c?.competitors?.find(x=>x.homeAway==='away');
+  const at=Date.parse(c?.date||e.date),expected=Date.parse(l.kickoff);
+  return e.id&&h?.team?.id&&a?.team?.id&&Number.isFinite(at)&&Number.isFinite(expected)&&Math.abs(at-expected)<=15*60000&&G.dateKey(at)===G.dateKey(expected)&&teamMatches(l.home,h.team)&&teamMatches(l.away,a.team);
+ });
+ if(candidates.length!==1)throw Error('Verified fixture candidates: '+candidates.length);
+ const e=candidates[0],c=e.competitions[0],h=c.competitors.find(x=>x.homeAway==='home'),a=c.competitors.find(x=>x.homeAway==='away');
+ return {league,eventId:String(e.id),homeId:String(h.team.id),awayId:String(a.team.id)};
+}
+
 async function readEvents(league,kickoff){
  const day=new Date(kickoff).toISOString().slice(0,10).replace(/-/g,'');
  const u='https://site.api.espn.com/apis/site/v2/sports/soccer/'+league+'/scoreboard?dates='+day+'&limit=100';
@@ -43,14 +62,22 @@ async function run(){
      const l=t.legs[i];
      // Continue checking completed fixtures for 48h for potential corrections.
      if(l.endedAt&&Date.now()-Date.parse(l.endedAt)>172800000)continue;
-     if(!l.espn||!leagues.has(l.espn.league)||!l.espn.eventId||!l.espn.homeId||!l.espn.awayId){console.warn('Missing verified mapping:',l.home,l.away);errors++;continue;}
-     if(Date.now()<Date.parse(l.kickoff)-900000)continue;
      try{
-       const key=l.espn.league+'|'+new Date(l.kickoff).toISOString().slice(0,10);
-       if(!cache.has(key))cache.set(key,readEvents(l.espn.league,l.kickoff));
-       const ev=(await cache.get(key)).find(e=>String(e.id)===String(l.espn.eventId));
+       const league=l.espn?.league||leagueCodes[norm(l.league)];
+       if(!leagues.has(league))throw Error('Unsupported league '+l.league);
+       if(l.espn&&Date.now()<Date.parse(l.kickoff)-900000)continue;
+       const key=league+'|'+new Date(l.kickoff).toISOString().slice(0,10);
+       if(!cache.has(key))cache.set(key,readEvents(league,l.kickoff));
+       const events=await cache.get(key);
+       let mapped=l;
+       if(!l.espn){
+         const espn=resolveMapping(l,events,league);
+         mapped={...l,espn,mappedAt:now};
+         console.log('Verified mapping',l.home,l.away,espn.eventId);
+       }
+       const ev=events.find(e=>String(e.id)===String(mapped.espn.eventId));
        if(!ev)throw Error('Event absent; no result inferred');
-       const next=apply(l,ev,now);
+       const next=apply(mapped,ev,now);
        const {updatedAt:oldTime,...a}=l,{updatedAt:newTime,...b}=next;
        if(JSON.stringify(a)!==JSON.stringify(b)||!oldTime||Date.now()-Date.parse(oldTime)>300000){t.legs[i]=next;changed=true;}
      }catch(e){console.warn(l.home,l.away,String(e));errors++;}
@@ -66,4 +93,4 @@ async function run(){
  console.log('Ghost live poll:',{changed,errors,tickets:data.tickets.length});
 }
 if(require.main===module)run().catch(e=>{console.error(e);process.exitCode=1;});
-module.exports={apply};
+module.exports={apply,resolveMapping};
