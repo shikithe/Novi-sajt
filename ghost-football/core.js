@@ -2,6 +2,26 @@
 (function(root){
 const cents=n=>Math.round((n+Number.EPSILON)*100)/100;
 const dateKey=(s=new Date())=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(s));
+// Fixed daily basis; integer cents guarantee exact 65/35 allocation.
+function allocation(bankBasis){
+  if(typeof bankBasis!=='number'||!Number.isFinite(bankBasis)||bankBasis<0)throw Error('Invalid bank basis');
+  const bankCents=Math.round(bankBasis*100);
+  const dailyCents=Math.round(bankCents/10);
+  const fixeviCents=Math.round(dailyCents*65/100);
+  return {bankBasis:bankCents/100,daily:dailyCents/100,Fixevi:fixeviCents/100,Golovi:(dailyCents-fixeviCents)/100};
+}
+function stakeFor(t){
+  if(t.bankBasis!==undefined&&['Fixevi','Golovi'].includes(t.name))return allocation(t.bankBasis)[t.name];
+  if(typeof t.stake!=='number'||!Number.isFinite(t.stake)||t.stake<0)throw Error('Invalid ticket stake');
+  return cents(t.stake);
+}
+function dailyPlan(data,today=dateKey()){
+  const current=data.tickets.filter(t=>t.date===today);
+  const prior=current.find(t=>Number.isFinite(t.bankBasis));
+  const basis=prior?prior.bankBasis:Math.max(0,totals(data,today).available);
+  if(current.some(t=>t.bankBasis!==undefined&&t.bankBasis!==basis))throw Error('Conflicting daily basis');
+  return allocation(basis);
+}
 function legState(l){
   if(l.status==='void')return 'void';
   if(!['live','half','final'].includes(l.status)||!Number.isInteger(l.homeScore)||!Number.isInteger(l.awayScore))return 'pending';
@@ -14,8 +34,9 @@ function legState(l){
 function calc(t){
   const states=t.legs.map(legState),odds=t.legs.reduce((p,l,i)=>p*(states[i]==='void'?1:Number(l.odds)),1);
   const state=states.includes('lost')?'lost':states.every(x=>x==='void')?'void':states.every(x=>x==='won'||x==='void')?'won':'pending';
-  const payout=state==='lost'?0:state==='pending'?null:cents(t.stake*odds);
-  return {state,odds,payout,profit:payout===null?null:cents(payout-t.stake)};
+  const stake=stakeFor(t);
+  const payout=state==='lost'?0:state==='pending'?null:cents(stake*odds);
+  return {state,odds,stake,payout,profit:payout===null?null:cents(payout-stake)};
 }
 function archiveAt(t){
   if(!t.legs.every(l=>['final','void'].includes(l.status)&&l.endedAt&&Number.isFinite(Date.parse(l.endedAt))))return null;
@@ -23,10 +44,13 @@ function archiveAt(t){
 }
 function totals(data,today=dateKey()){
   let bank=data.initialBank, reserved=0,daily=0,monthly=0,stake=0;
+  const seen=new Set();
   for(const t of data.tickets){
+    const key=t.date&&['Fixevi','Golovi'].includes(t.name)?t.date+'|'+t.name:t.id;
+    if(key){if(seen.has(key))throw Error('Duplicate ticket: '+key);seen.add(key);}
     const c=calc(t);
-    if(t.date===today)stake+=t.stake;
-    if(c.profit===null){reserved+=t.stake;continue;}
+    if(t.date===today)stake+=c.stake;
+    if(c.profit===null){reserved+=c.stake;continue;}
     bank+=c.profit;
     const d=t.settledAt?dateKey(t.settledAt):null;
     if(d===today)daily+=c.profit;
@@ -34,6 +58,6 @@ function totals(data,today=dateKey()){
   }
   return {bank:cents(bank),available:cents(bank-reserved),reserved:cents(reserved),daily:cents(daily),monthly:cents(monthly),stake:cents(stake)};
 }
-const api={cents,dateKey,legState,calc,archiveAt,totals};
+const api={cents,dateKey,allocation,stakeFor,dailyPlan,legState,calc,archiveAt,totals};
 if(typeof module!=='undefined')module.exports=api;else root.Ghost=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
