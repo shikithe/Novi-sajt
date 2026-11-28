@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-28T16:14:32.487Z",
+  "updatedAt": "2026-11-28T16:19:33.851Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -36,8 +36,8 @@
             "awayId": "388"
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
-          "clock": "57'",
-          "updatedAt": "2026-11-28T16:14:32.487Z"
+          "clock": "62'",
+          "updatedAt": "2026-11-28T16:19:33.851Z"
         },
         {
           "home": "Inter",
@@ -101,8 +101,8 @@
             "awayId": "337"
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
-          "clock": "56'",
-          "updatedAt": "2026-11-28T16:14:32.487Z"
+          "clock": "61'",
+          "updatedAt": "2026-11-28T16:19:33.851Z"
         },
         {
           "home": "PSG",
