@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-28T21:37:50.682Z",
+  "updatedAt": "2026-11-28T21:42:52.085Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -37,7 +37,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-28T21:37:50.682Z",
+          "updatedAt": "2026-11-28T21:42:52.085Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -55,7 +55,7 @@
           "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
           "modelProbability": 0.76,
           "analysis": "Jutarnja analiza: prednost domaćina i očekivani golovi 2.4 prema 0.8; dobra forma Genoe povećava rizik; početna procjena 76%.",
-          "status": "live",
+          "status": "final",
           "homeScore": 4,
           "awayScore": 0,
           "espn": {
@@ -65,11 +65,23 @@
             "awayId": "3263"
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
-          "clock": "90'+1'",
-          "updatedAt": "2026-11-28T21:37:50.682Z"
+          "clock": "90'+2'",
+          "updatedAt": "2026-11-28T21:42:52.085Z",
+          "endedAt": "2026-11-28T21:42:52.085Z",
+          "endedAtBasis": "first-confirmed-observation"
         }
       ],
-      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno."
+      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno.",
+      "settledAt": "2026-11-28T21:42:52.085Z",
+      "history": [
+        {
+          "at": "2026-11-28T21:42:52.085Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 702.52
+        }
+      ]
     },
     {
       "id": "2026-11-28-golovi",
@@ -104,7 +116,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-11-28T21:37:50.682Z",
+          "updatedAt": "2026-11-28T21:42:52.085Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -133,7 +145,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-28T21:37:50.682Z",
+          "updatedAt": "2026-11-28T21:42:52.085Z",
           "endedAt": "2026-11-28T21:37:50.682Z",
           "endedAtBasis": "first-confirmed-observation"
         }
