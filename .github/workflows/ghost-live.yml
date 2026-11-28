@@ -19,7 +19,7 @@ concurrency:
 jobs:
   live:
     runs-on: ubuntu-latest
-    timeout-minutes: 175
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,7 +36,7 @@ jobs:
           set -e
           # Keep an already-started worker polling during match windows,
           # even if GitHub delays later schedule events.
-          for cycle in $(seq 1 32); do
+          for cycle in $(seq 1 65); do
             committed=false
             for attempt in 1 2 3; do
               git fetch origin master
@@ -48,9 +48,9 @@ jobs:
               if git push origin HEAD:master; then committed=true; break; fi
             done
             if [ "$committed" != true ]; then exit 1; fi
-            if ! node -e 'const d=require("./ghost-football/data.json"); const n=Date.now(); const active=d.tickets.some(t=>t.legs.some(l=>!["final","void"].includes(l.status)&&Date.parse(l.kickoff)<=n+15*60000&&Date.parse(l.kickoff)>=n-6*3600000));process.exit(active?0:1)'; then
-              echo "No active or imminent fixtures; next scheduled or backup trigger will resume."
+            if ! node -e 'const d=require("./ghost-football/data.json"); const n=Date.now(); const active=d.tickets.some(t=>t.legs.some(l=>!["final","void"].includes(l.status)&&Date.parse(l.kickoff)<=n+120*60000&&Date.parse(l.kickoff)>=n-6*3600000));process.exit(active?0:1)'; then
+              echo "No unresolved fixtures within the next two hours; next schedule or publication trigger will resume."
               exit 0
             fi
-            if [ "$cycle" -lt 32 ]; then sleep 300; fi
+            if [ "$cycle" -lt 65 ]; then sleep 300; fi
           done
