@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-28T16:49:42.496Z",
+  "updatedAt": "2026-11-28T16:54:44.044Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -26,7 +26,7 @@
           "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
           "modelProbability": 0.68,
           "analysis": "Jutarnja analiza: domaći teren, povoljnija forma i kadrovska situacija; početna procjena 68%.",
-          "status": "live",
+          "status": "final",
           "homeScore": 3,
           "awayScore": 0,
           "espn": {
@@ -36,8 +36,10 @@
             "awayId": "388"
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
-          "clock": "90'+2'",
-          "updatedAt": "2026-11-28T16:49:42.496Z"
+          "clock": "90'+3'",
+          "updatedAt": "2026-11-28T16:54:44.044Z",
+          "endedAt": "2026-11-28T16:54:44.044Z",
+          "endedAtBasis": "first-confirmed-observation"
         },
         {
           "home": "Inter",
@@ -91,9 +93,9 @@
           "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
           "modelProbability": 0.62,
           "analysis": "Jutarnja analiza: golovi obje ekipe u šest prethodnih međusobnih susreta prema tada pregledanom izvoru; izostanci napadača povećavaju rizik; početna procjena 62%.",
-          "status": "live",
+          "status": "final",
           "homeScore": 0,
-          "awayScore": 3,
+          "awayScore": 4,
           "espn": {
             "league": "eng.1",
             "eventId": "401879226",
@@ -101,8 +103,10 @@
             "awayId": "337"
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
-          "clock": "90'+1'",
-          "updatedAt": "2026-11-28T16:49:42.496Z"
+          "clock": "90'+5'",
+          "updatedAt": "2026-11-28T16:54:44.044Z",
+          "endedAt": "2026-11-28T16:54:44.044Z",
+          "endedAtBasis": "first-confirmed-observation"
         },
         {
           "home": "PSG",
@@ -132,7 +136,17 @@
           "updatedAt": "2026-11-28T11:20:27.614Z"
         }
       ],
-      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno."
+      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno.",
+      "settledAt": "2026-11-28T16:54:44.044Z",
+      "history": [
+        {
+          "at": "2026-11-28T16:54:44.044Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -350
+        }
+      ]
     }
   ]
 }
