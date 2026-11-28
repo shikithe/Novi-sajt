@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-28T20:37:31.925Z",
+  "updatedAt": "2026-11-28T20:42:33.504Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -37,7 +37,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-28T20:37:31.925Z",
+          "updatedAt": "2026-11-28T20:42:33.504Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -66,7 +66,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "45'+3'",
-          "updatedAt": "2026-11-28T20:37:31.925Z"
+          "updatedAt": "2026-11-28T20:42:33.504Z"
         }
       ],
       "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno."
@@ -104,7 +104,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-11-28T20:37:31.925Z",
+          "updatedAt": "2026-11-28T20:42:33.504Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -133,7 +133,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "45'+1'",
-          "updatedAt": "2026-11-28T20:37:31.925Z"
+          "updatedAt": "2026-11-28T20:42:33.504Z"
         }
       ],
       "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno.",
