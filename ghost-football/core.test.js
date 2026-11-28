@@ -7,3 +7,13 @@ test('loss overrides pending and void changes effective odds',()=>{assert.equal(
 test('bank is not double debited',()=>{const t={date:'2026-11-29',stake:650,legs:[l('1',1,0,'final'),l('2',0,1,'final')],settledAt:'2026-11-29T19:00:00Z'};const r=G.totals({initialBank:10000,tickets:[t,{date:t.date,stake:350,legs:[l('GG',0,0),l('3+',0,0)]}]},t.date);assert.equal(r.bank,10812.5);assert.equal(r.daily,812.5);assert.equal(r.available,10462.5);assert.equal(r.stake,1000);});
 test('archive one hour after latest terminal observation',()=>{assert.equal(G.archiveAt({legs:[{status:'final',endedAt:'2026-11-29T17:00:00Z'},{status:'void',endedAt:'2026-11-29T18:00:00Z'}]}),'2026-11-29T19:00:00.000Z');assert.equal(G.archiveAt({legs:[{status:'live'}]}),null);});
 test('live mapping rejects mismatched team and handles official status',()=>{const m={espn:{eventId:'1',homeId:'2',awayId:'3'},tip:'GG',odds:1.5};const e={id:'1',competitions:[{competitors:[{homeAway:'home',team:{id:'2'},score:'1'},{homeAway:'away',team:{id:'3'},score:'1'}],status:{type:{name:'STATUS_IN_PROGRESS',state:'in'},displayClock:"10'"}}]};assert.equal(G.legState(apply(m,e,'2026-11-29T12:00:00Z')),'won');assert.throws(()=>apply({...m,espn:{...m.espn,homeId:'9'}},e,'2026-11-29T12:00:00Z'));});
+
+test('mapping requires exactly one fixture, both teams, correct orientation, and kickoff',()=>{
+ const {resolveMapping}=require('./live.js');
+ const l={home:'Leeds',away:'Coventry',kickoff:'2026-11-28T16:00:00+01:00'};
+ const e={id:'test-event',date:'2026-11-28T15:00:00Z',competitions:[{competitors:[{homeAway:'home',team:{id:'test-home',displayName:'Leeds United'}},{homeAway:'away',team:{id:'test-away',displayName:'Coventry City'}}]}]};
+ assert.deepEqual(resolveMapping(l,[e],'eng.1'),{league:'eng.1',eventId:'test-event',homeId:'test-home',awayId:'test-away'});
+ assert.throws(()=>resolveMapping(l,[e,e],'eng.1'));
+ assert.throws(()=>resolveMapping({...l,home:'Coventry',away:'Leeds'},[e],'eng.1'));
+ assert.throws(()=>resolveMapping({...l,kickoff:'2026-11-29T16:00:00+01:00'},[e],'eng.1'));
+});
