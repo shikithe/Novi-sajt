@@ -6,6 +6,7 @@ on:
   push:
     paths:
       - 'ghost-football/data.json'
+      - 'ghost-football/live-heartbeat.json'
       - 'ghost-football/core.js'
       - 'ghost-football/live.js'
       - 'ghost-football/core.test.js'
@@ -18,7 +19,7 @@ concurrency:
 jobs:
   live:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 175
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,13 +33,24 @@ jobs:
         run: |
           git config user.name "ghost-football[bot]"
           git config user.email "ghost-football[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
-            git fetch origin master
-            git reset --hard origin/master
-            node ghost-football/live.js
-            git add ghost-football/data.json
-            if git diff --cached --quiet; then exit 0; fi
-            git commit -m "Ghost Football: live ledger update"
-            if git push origin HEAD:master; then exit 0; fi
+          set -e
+          # Keep an already-started worker polling during match windows,
+          # even if GitHub delays later schedule events.
+          for cycle in $(seq 1 32); do
+            committed=false
+            for attempt in 1 2 3; do
+              git fetch origin master
+              git reset --hard origin/master
+              node ghost-football/live.js
+              git add ghost-football/data.json
+              if git diff --cached --quiet; then committed=true; break; fi
+              git commit -m "Ghost Football: live ledger update"
+              if git push origin HEAD:master; then committed=true; break; fi
+            done
+            if [ "$committed" != true ]; then exit 1; fi
+            if ! node -e 'const d=require("./ghost-football/data.json"); const n=Date.now(); const active=d.tickets.some(t=>t.legs.some(l=>!["final","void"].includes(l.status)&&Date.parse(l.kickoff)<=n+15*60000&&Date.parse(l.kickoff)>=n-6*3600000));process.exit(active?0:1)'; then
+              echo "No active or imminent fixtures; next scheduled or backup trigger will resume."
+              exit 0
+            fi
+            if [ "$cycle" -lt 32 ]; then sleep 300; fi
           done
-          exit 1
