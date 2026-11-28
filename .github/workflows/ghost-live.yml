@@ -1,0 +1,43 @@
+name: Ghost Football live
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+  push:
+    paths:
+      - 'ghost-football/core.js'
+      - 'ghost-football/live.js'
+      - 'ghost-football/core.test.js'
+      - '.github/workflows/ghost-live.yml'
+permissions:
+  contents: write
+concurrency:
+  group: ghost-football-live
+  cancel-in-progress: false
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test ghost-football/core.test.js
+      - name: Poll and commit latest ledger
+        shell: bash
+        run: |
+          git config user.name "ghost-football[bot]"
+          git config user.email "ghost-football[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin master
+            git reset --hard origin/master
+            node ghost-football/live.js
+            git add ghost-football/data.json
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Ghost Football: live ledger update"
+            if git push origin HEAD:master; then exit 0; fi
+          done
+          exit 1
