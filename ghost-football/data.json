@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T18:52:04.693Z",
+  "updatedAt": "2026-11-29T18:53:06.403Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -230,7 +230,7 @@
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-11-29T18:47:57.836Z",
+          "updatedAt": "2026-11-29T18:53:06.403Z",
           "endedAt": "2026-11-29T15:53:03.046Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -281,8 +281,8 @@
           "homeScore": 3,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "90'+1'",
-          "updatedAt": "2026-11-29T18:52:04.693Z"
+          "clock": "90'+2'",
+          "updatedAt": "2026-11-29T18:53:06.403Z"
         },
         {
           "home": "PEC Zwolle",
