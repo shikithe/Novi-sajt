@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T17:23:41.009Z",
+  "updatedAt": "2026-11-29T17:24:42.787Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -37,7 +37,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-29T17:19:34.099Z",
+          "updatedAt": "2026-11-29T17:24:42.787Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -66,7 +66,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+2'",
-          "updatedAt": "2026-11-29T17:19:34.099Z",
+          "updatedAt": "2026-11-29T17:24:42.787Z",
           "endedAt": "2026-11-28T21:42:52.085Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -116,7 +116,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-11-29T17:19:34.099Z",
+          "updatedAt": "2026-11-29T17:24:42.787Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -145,7 +145,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-29T17:19:34.099Z",
+          "updatedAt": "2026-11-29T17:24:42.787Z",
           "endedAt": "2026-11-28T21:37:50.682Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -281,8 +281,8 @@
           "homeScore": 1,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "23'",
-          "updatedAt": "2026-11-29T17:23:41.009Z"
+          "clock": "24'",
+          "updatedAt": "2026-11-29T17:24:42.787Z"
         },
         {
           "home": "PEC Zwolle",
@@ -310,8 +310,8 @@
           "homeScore": 1,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:10Z",
-          "clock": "79'",
-          "updatedAt": "2026-11-29T17:23:41.009Z"
+          "clock": "80'",
+          "updatedAt": "2026-11-29T17:24:42.787Z"
         }
       ],
       "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 46,7% uz nezavisnost ishoda. Modelirana vrijednost oko −6,5% uz provjerene kvote. Ukupna kvota prije zaokruživanja je 2,0002."
