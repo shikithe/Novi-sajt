@@ -53,6 +53,18 @@ function apply(l,e,now){
  }else{delete out.endedAt;delete out.endedAtBasis;}
  return out;
 }
+// Keep published fixtures armed across the gap between publication and kickoff.
+function nextPollDelay(data, now=Date.now()){
+ const upcoming=data.tickets.flatMap(t=>t.legs).filter(l=>{
+   const k=Date.parse(l.kickoff);
+   return !['final','void'].includes(l.status)&&Number.isFinite(k)&&k>=now-6*3600000&&k<=now+36*3600000;
+ });
+ if(!upcoming.length)return null;
+ if(upcoming.some(l=>Date.parse(l.kickoff)<=now))return 60;
+ const seconds=Math.max(1,Math.ceil((Math.min(...upcoming.map(l=>Date.parse(l.kickoff)))-now)/1000));
+ return Math.min(seconds,seconds<=900?60:300);
+}
+
 async function run(){
  const data=JSON.parse(await fs.readFile(file,'utf8')), now=new Date().toISOString(),cache=new Map();
  let changed=false,errors=0;
@@ -93,4 +105,4 @@ async function run(){
  console.log('Ghost live poll:',{changed,errors,tickets:data.tickets.length});
 }
 if(require.main===module)run().catch(e=>{console.error(e);process.exitCode=1;});
-module.exports={apply,resolveMapping};
+module.exports={apply,resolveMapping,nextPollDelay};
