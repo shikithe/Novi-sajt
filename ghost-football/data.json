@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T18:00:40.036Z",
+  "updatedAt": "2026-11-29T18:01:41.613Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -230,7 +230,7 @@
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-11-29T17:56:33.911Z",
+          "updatedAt": "2026-11-29T18:01:41.613Z",
           "endedAt": "2026-11-29T15:53:03.046Z",
           "endedAtBasis": "first-confirmed-observation"
         }
