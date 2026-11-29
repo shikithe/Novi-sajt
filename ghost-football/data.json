@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T16:31:07.860Z",
+  "updatedAt": "2026-11-29T16:32:09.477Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -197,8 +197,8 @@
           "homeScore": 1,
           "awayScore": 3,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "54'",
-          "updatedAt": "2026-11-29T16:31:07.860Z"
+          "clock": "55'",
+          "updatedAt": "2026-11-29T16:32:09.477Z"
         },
         {
           "home": "Sassuolo",
@@ -303,11 +303,11 @@
             "awayId": "140"
           },
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 1,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:10Z",
-          "clock": "45'",
-          "updatedAt": "2026-11-29T16:31:07.860Z"
+          "clock": "45'+1'",
+          "updatedAt": "2026-11-29T16:32:09.477Z"
         }
       ],
       "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 46,7% uz nezavisnost ishoda. Modelirana vrijednost oko −6,5% uz provjerene kvote. Ukupna kvota prije zaokruživanja je 2,0002."
