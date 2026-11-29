@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T17:11:20.153Z",
+  "updatedAt": "2026-11-29T17:12:22.362Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -193,12 +193,14 @@
             "homeId": "90",
             "awayId": "83"
           },
-          "status": "live",
+          "status": "final",
           "homeScore": 1,
           "awayScore": 5,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-11-29T17:11:20.153Z"
+          "updatedAt": "2026-11-29T17:12:22.362Z",
+          "endedAt": "2026-11-29T17:12:22.362Z",
+          "endedAtBasis": "first-confirmed-observation"
         },
         {
           "home": "Sassuolo",
@@ -279,8 +281,8 @@
           "homeScore": 0,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "11'",
-          "updatedAt": "2026-11-29T17:11:20.153Z"
+          "clock": "12'",
+          "updatedAt": "2026-11-29T17:12:22.362Z"
         },
         {
           "home": "PEC Zwolle",
@@ -308,8 +310,8 @@
           "homeScore": 1,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:10Z",
-          "clock": "67'",
-          "updatedAt": "2026-11-29T17:11:20.153Z"
+          "clock": "68'",
+          "updatedAt": "2026-11-29T17:12:22.362Z"
         }
       ],
       "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 46,7% uz nezavisnost ishoda. Modelirana vrijednost oko −6,5% uz provjerene kvote. Ukupna kvota prije zaokruživanja je 2,0002."
