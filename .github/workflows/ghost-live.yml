@@ -2,7 +2,7 @@ name: Ghost Football live
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '2-57/5 * * * *'
   push:
     paths:
       - 'ghost-football/data.json'
@@ -13,6 +13,7 @@ on:
       - '.github/workflows/ghost-live.yml'
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: ghost-football-live
   cancel-in-progress: false
@@ -28,15 +29,16 @@ jobs:
         with:
           node-version: '22'
       - run: node --test ghost-football/core.test.js
-      - name: Poll and commit latest ledger
+      - name: Poll, wait for kickoff, and hand off before runner limit
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           git config user.name "ghost-football[bot]"
           git config user.email "ghost-football[bot]@users.noreply.github.com"
-          set -e
-          # Keep an already-started worker polling during match windows,
-          # even if GitHub delays later schedule events.
-          for cycle in $(seq 1 65); do
+          deadline=$((SECONDS + 315 * 60))
+          while true; do
             committed=false
             for attempt in 1 2 3; do
               git fetch origin master
@@ -48,9 +50,16 @@ jobs:
               if git push origin HEAD:master; then committed=true; break; fi
             done
             if [ "$committed" != true ]; then exit 1; fi
-            if ! node -e 'const d=require("./ghost-football/data.json"); const n=Date.now(); const active=d.tickets.some(t=>t.legs.some(l=>!["final","void"].includes(l.status)&&Date.parse(l.kickoff)<=n+120*60000&&Date.parse(l.kickoff)>=n-6*3600000));process.exit(active?0:1)'; then
-              echo "No unresolved fixtures within the next two hours; next schedule or publication trigger will resume."
+            delay=$(node -e 'const {nextPollDelay}=require("./ghost-football/live.js"); const d=require("./ghost-football/data.json"); const n=nextPollDelay(d); console.log(n===null?"done":n)')
+            if [ "$delay" = done ]; then
+              echo "No remaining published fixtures in the tracking window."
               exit 0
             fi
-            if [ "$cycle" -lt 65 ]; then sleep 300; fi
+            if [ "$((SECONDS + delay))" -ge "$deadline" ]; then
+              echo "Continuing published fixture tracking in a fresh runner."
+              gh workflow run ghost-live.yml --ref master --repo "$GITHUB_REPOSITORY"
+              exit 0
+            fi
+            echo "Next official score check in $delay seconds."
+            sleep "$delay"
           done
