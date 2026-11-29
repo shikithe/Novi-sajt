@@ -36,3 +36,18 @@ test('daily basis stays fixed after first publication and stake is not debited t
  t.legs=[l('1',0,1,'final'),l('2',0,0)];assert.equal(G.totals(d,t.date).available,9000);
  t.legs=[l('1',1,0,'final'),l('2',0,1,'final')];assert.equal(G.totals(d,t.date).available,10462.5);
 });
+
+test('live clock stays armed for future fixtures and wakes at kickoff',()=>{
+ const {nextPollDelay}=require('./live.js');
+ const kickoff='2026-11-29T15:00:00+01:00', k=Date.parse(kickoff);
+ const data={tickets:[{legs:[{kickoff,status:'scheduled'}]}]};
+ assert.equal(nextPollDelay(data,k-5*3600000),300);
+ assert.equal(nextPollDelay(data,k-15*60000),60);
+ assert.equal(nextPollDelay(data,k-23000),23);
+ assert.equal(nextPollDelay(data,k),60);
+ assert.equal(nextPollDelay(data,k+10*60000),60);
+ data.tickets[0].legs[0].status='live';
+ assert.equal(nextPollDelay(data,k+90*60000),60);
+ data.tickets[0].legs[0].status='final';
+ assert.equal(nextPollDelay(data,k+90*60000),null);
+});
