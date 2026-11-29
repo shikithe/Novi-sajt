@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T07:09:48.349Z",
+  "updatedAt": "2026-11-29T08:50:00.000Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -161,6 +161,138 @@
           "newProfit": -350
         }
       ]
+    },
+    {
+      "id": "2026-11-29-fixevi",
+      "date": "2026-11-29",
+      "name": "Fixevi",
+      "publishedAt": "2026-11-29T08:50:00.000Z",
+      "bankBasis": 10352.52,
+      "stake": 672.91,
+      "legs": [
+        {
+          "home": "Deportivo La Coruña",
+          "away": "Barcelona",
+          "league": "La Liga",
+          "kickoff": "2026-11-29T16:15:00+01:00",
+          "tip": "2",
+          "odds": 1.21,
+          "bookmaker": "DraftKings",
+          "oddsSource": "https://www.espn.com/soccer/odds/_/gameId/401882794",
+          "originalAmericanOdds": -475,
+          "oddsVerifiedAt": "2026-11-29T08:49:09Z",
+          "modelProbability": 0.81,
+          "modelSource": "https://fairxg.com/sport/football/match/la-coruna-vs-barcelona",
+          "analysis": "Barcelona ima pet pobjeda i gol-razliku 18:5 u zadnjih pet. Deportivo ima jednu pobjedu, dva remija i dva poraza (4:6). FairXG daje 81% za 2 i xG 0,9–2,8. Yamal i Rodrigo su u sastavu, Balde i Fermín izostaju. Rizici su put poslije evropske utakmice i četiri dana odmora prema osam za Deportivo.",
+          "analysisSources": [
+            "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona"
+          ],
+          "espn": {
+            "league": "esp.1",
+            "eventId": "401882794",
+            "homeId": "90",
+            "awayId": "83"
+          },
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "mappedAt": "2026-11-29T08:49:09Z"
+        },
+        {
+          "home": "Sassuolo",
+          "away": "Napoli",
+          "league": "Serie A",
+          "kickoff": "2026-11-29T15:00:00+01:00",
+          "tip": "2",
+          "odds": 1.74,
+          "bookmaker": "DraftKings",
+          "oddsSource": "https://www.espn.com/soccer/odds/_/gameId/401874992",
+          "originalAmericanOdds": -135,
+          "oddsVerifiedAt": "2026-11-29T08:49:09Z",
+          "modelProbability": 0.6,
+          "modelSource": "https://fairxg.com/sport/football/match/sassuolo-vs-napoli",
+          "analysis": "Sassuolo je izgubio posljednjih pet uz gol-razliku 4:17. Napoli je u zadnjih pet imao pobjedu, dva remija i dva poraza (5:9), ali je dobio sedam od osam dostupnih H2H. FairXG daje 60% za 2 i xG 1,2–1,9. Rizici su slabiji prethodni gostujući učinak, pet dana odmora prema sedam za Sassuolo i izostanak De Bruynea. FairXG ogledni model s vijestima o sastavima spušta Napoli na 51%.",
+          "analysisSources": [
+            "https://sport.sky.it/calcio/serie-a/2026/11/28/sassuolo-napoli-probabili-formazioni-13-giornata"
+          ],
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874992",
+            "homeId": "3997",
+            "awayId": "114"
+          },
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "mappedAt": "2026-11-29T08:49:09Z"
+        }
+      ],
+      "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 48,6% uz nezavisnost ishoda. Modelirana vrijednost oko +2,3%, osjetljiva na procjenu pobjede Napolija."
+    },
+    {
+      "id": "2026-11-29-golovi",
+      "date": "2026-11-29",
+      "name": "Golovi",
+      "publishedAt": "2026-11-29T08:50:00.000Z",
+      "bankBasis": 10352.52,
+      "stake": 362.34,
+      "legs": [
+        {
+          "home": "Roma",
+          "away": "Monza",
+          "league": "Serie A",
+          "kickoff": "2026-11-29T18:00:00+01:00",
+          "tip": "3+",
+          "odds": 1.37,
+          "bookmaker": "Bet365",
+          "oddsSource": "https://www.wincomparator.com/predictions/roma-monza-8522218/",
+          "oddsVerifiedAt": "2026-11-29T08:49:09Z",
+          "modelProbability": 0.7161,
+          "modelSource": "https://fairxg.com/sport/football/match/roma-vs-monza",
+          "analysis": "U svih pet posljednjih Rominih i četiri od pet Monzinih mečeva pala su najmanje tri gola. FairXG daje 71,61% za 3+ i xG 2,8–0,9. Monza je izgubila posljednja četiri gostovanja. Rizik je da gosti opet ostanu bez gola i da Roma mora sama preći granicu. Roma ima četiri dana odmora prema šest za Monzu, a Pellegrini i Rensch izostaju.",
+          "analysisSources": [
+            "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-monza-prediction-team-news-lineups_610014.html"
+          ],
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874769",
+            "homeId": "104",
+            "awayId": "4007"
+          },
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "mappedAt": "2026-11-29T08:49:09Z"
+        },
+        {
+          "home": "PEC Zwolle",
+          "away": "AZ Alkmaar",
+          "league": "Eredivisie",
+          "kickoff": "2026-11-29T16:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.46,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.wincomparator.com/predictions/zwolle-az-alkmaar-8533180/",
+          "oddsVerifiedAt": "2026-11-29T08:49:10Z",
+          "modelProbability": 0.6526,
+          "modelSource": "https://fairxg.com/sport/football/match/zwolle-vs-az-alkmaar",
+          "analysis": "AZ je prešao granicu u četiri od posljednjih pet, Zwolle u dvije. AZ je u posljednja dva gostovanja zabio ukupno devet golova. FairXG daje 65,26% za 3+ i xG 1,1–2,3. Rizici su tri dana odmora za AZ prema osam za Zwolle i više prijavljenih izostanaka u AZ-u. AZ ima 4 pobjede, 2 remija i 2 poraza u posljednjih osam dostupnih H2H.",
+          "analysisSources": [
+            "https://news.bet365.nl/nl-nl/article/pec-zwolle-az-in-eredivisie-blessures-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026112517222733383"
+          ],
+          "espn": {
+            "league": "ned.1",
+            "eventId": "401875532",
+            "homeId": "2565",
+            "awayId": "140"
+          },
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "mappedAt": "2026-11-29T08:49:10Z"
+        }
+      ],
+      "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 46,7% uz nezavisnost ishoda. Modelirana vrijednost oko −6,5% uz provjerene kvote. Ukupna kvota prije zaokruživanja je 2,0002."
     }
   ]
 }
