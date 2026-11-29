@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T16:07:29.026Z",
+  "updatedAt": "2026-11-29T16:08:30.730Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -228,7 +228,7 @@
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-11-29T16:03:22.050Z",
+          "updatedAt": "2026-11-29T16:08:30.730Z",
           "endedAt": "2026-11-29T15:53:03.046Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -306,8 +306,8 @@
           "homeScore": 0,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:10Z",
-          "clock": "21'",
-          "updatedAt": "2026-11-29T16:07:29.026Z"
+          "clock": "22'",
+          "updatedAt": "2026-11-29T16:08:30.730Z"
         }
       ],
       "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 46,7% uz nezavisnost ishoda. Modelirana vrijednost oko −6,5% uz provjerene kvote. Ukupna kvota prije zaokruživanja je 2,0002."
