@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T14:55:37.856Z",
+  "updatedAt": "2026-11-29T14:56:39.375Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -226,7 +226,7 @@
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "45'+1'",
-          "updatedAt": "2026-11-29T14:51:34.571Z"
+          "updatedAt": "2026-11-29T14:56:39.375Z"
         }
       ],
       "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 48,6% uz nezavisnost ishoda. Modelirana vrijednost oko +2,3%, osjetljiva na procjenu pobjede Napolija."
