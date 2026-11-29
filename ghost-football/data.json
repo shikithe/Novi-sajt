@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T15:17:07.390Z",
+  "updatedAt": "2026-11-29T15:18:08.899Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -193,12 +193,12 @@
             "homeId": "90",
             "awayId": "83"
           },
-          "status": "scheduled",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "live",
+          "homeScore": 0,
+          "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "0'",
-          "updatedAt": "2026-11-29T15:16:05.599Z"
+          "clock": "2'",
+          "updatedAt": "2026-11-29T15:18:08.899Z"
         },
         {
           "home": "Sassuolo",
@@ -227,8 +227,8 @@
           "homeScore": 0,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "62'",
-          "updatedAt": "2026-11-29T15:17:07.390Z"
+          "clock": "63'",
+          "updatedAt": "2026-11-29T15:18:08.899Z"
         }
       ],
       "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 48,6% uz nezavisnost ishoda. Modelirana vrijednost oko +2,3%, osjetljiva na procjenu pobjede Napolija."
