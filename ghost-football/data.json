@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T00:06:13.408Z",
+  "updatedAt": "2026-11-29T07:09:48.349Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -37,7 +37,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-29T00:06:13.408Z",
+          "updatedAt": "2026-11-29T07:09:48.349Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -66,7 +66,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+2'",
-          "updatedAt": "2026-11-29T00:06:13.408Z",
+          "updatedAt": "2026-11-29T07:09:48.349Z",
           "endedAt": "2026-11-28T21:42:52.085Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -116,7 +116,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-11-29T00:06:13.408Z",
+          "updatedAt": "2026-11-29T07:09:48.349Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -145,7 +145,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-29T00:06:13.408Z",
+          "updatedAt": "2026-11-29T07:09:48.349Z",
           "endedAt": "2026-11-28T21:37:50.682Z",
           "endedAtBasis": "first-confirmed-observation"
         }
