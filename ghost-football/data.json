@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T17:12:22.362Z",
+  "updatedAt": "2026-11-29T17:13:23.897Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -278,11 +278,11 @@
             "awayId": "4007"
           },
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 1,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "12'",
-          "updatedAt": "2026-11-29T17:12:22.362Z"
+          "clock": "13'",
+          "updatedAt": "2026-11-29T17:13:23.897Z"
         },
         {
           "home": "PEC Zwolle",
@@ -310,8 +310,8 @@
           "homeScore": 1,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:10Z",
-          "clock": "68'",
-          "updatedAt": "2026-11-29T17:12:22.362Z"
+          "clock": "69'",
+          "updatedAt": "2026-11-29T17:13:23.897Z"
         }
       ],
       "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 46,7% uz nezavisnost ishoda. Modelirana vrijednost oko −6,5% uz provjerene kvote. Ukupna kvota prije zaokruživanja je 2,0002."
