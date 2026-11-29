@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-29T18:35:36.776Z",
+  "updatedAt": "2026-11-29T18:36:38.355Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -37,7 +37,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-29T18:31:29.650Z",
+          "updatedAt": "2026-11-29T18:36:38.355Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -66,7 +66,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+2'",
-          "updatedAt": "2026-11-29T18:31:29.650Z",
+          "updatedAt": "2026-11-29T18:36:38.355Z",
           "endedAt": "2026-11-28T21:42:52.085Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -116,7 +116,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-11-29T18:31:29.650Z",
+          "updatedAt": "2026-11-29T18:36:38.355Z",
           "endedAt": "2026-11-28T16:54:44.044Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -145,7 +145,7 @@
           },
           "mappedAt": "2026-11-28T11:20:27.614Z",
           "clock": "90'+3'",
-          "updatedAt": "2026-11-29T18:31:29.650Z",
+          "updatedAt": "2026-11-29T18:36:38.355Z",
           "endedAt": "2026-11-28T21:37:50.682Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -281,8 +281,8 @@
           "homeScore": 3,
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
-          "clock": "74'",
-          "updatedAt": "2026-11-29T18:35:36.776Z"
+          "clock": "75'",
+          "updatedAt": "2026-11-29T18:36:38.355Z"
         },
         {
           "home": "PEC Zwolle",
@@ -311,7 +311,7 @@
           "awayScore": 1,
           "mappedAt": "2026-11-29T08:49:10Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-11-29T18:31:29.650Z",
+          "updatedAt": "2026-11-29T18:36:38.355Z",
           "endedAt": "2026-11-29T17:40:07.737Z",
           "endedAtBasis": "first-confirmed-observation"
         }
