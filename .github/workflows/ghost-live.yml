@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '2-57/5 * * * *'
   push:
+    branches: [master]
     paths:
       - 'ghost-football/data.json'
       - 'ghost-football/live-heartbeat.json'
@@ -16,7 +17,9 @@ permissions:
   actions: write
 concurrency:
   group: ghost-football-live
-  cancel-in-progress: false
+  # A new publication or code update may replace a waiting worker.
+  # Cron/continuation events never interrupt an active worker.
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 jobs:
   live:
     runs-on: ubuntu-latest
