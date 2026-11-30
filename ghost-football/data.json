@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T22:12:24.033Z",
+  "updatedAt": "2026-11-30T22:13:26.631Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -377,7 +377,7 @@
           "analysis": "Preliminarni izbor favorita; sastavi nisu konačno provjereni.",
           "status": "live",
           "homeScore": 1,
-          "awayScore": 0,
+          "awayScore": 1,
           "espn": {
             "league": "por.1",
             "eventId": "401885391",
@@ -385,8 +385,8 @@
             "awayId": "2994"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "90'+5'",
-          "updatedAt": "2026-11-30T22:12:24.033Z"
+          "clock": "90'+6'",
+          "updatedAt": "2026-11-30T22:13:26.631Z"
         }
       ],
       "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
