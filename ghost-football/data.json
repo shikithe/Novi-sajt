@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T20:33:03.822Z",
+  "updatedAt": "2026-11-30T20:34:06.225Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -349,7 +349,7 @@
           "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
           "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
           "analysis": "Preliminarna procjena prema ranijem pregledu forme; sastavi nisu konačno provjereni.",
-          "status": "live",
+          "status": "half",
           "homeScore": 0,
           "awayScore": 1,
           "espn": {
@@ -360,7 +360,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "45'+2'",
-          "updatedAt": "2026-11-30T20:33:03.822Z"
+          "updatedAt": "2026-11-30T20:34:06.225Z"
         },
         {
           "home": "Casa Pia",
@@ -383,8 +383,8 @@
             "awayId": "2994"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "18'",
-          "updatedAt": "2026-11-30T20:33:03.822Z"
+          "clock": "19'",
+          "updatedAt": "2026-11-30T20:34:06.225Z"
         }
       ],
       "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
