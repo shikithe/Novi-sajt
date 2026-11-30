@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T20:46:38.637Z",
+  "updatedAt": "2026-11-30T20:47:41.469Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -383,8 +383,8 @@
             "awayId": "2994"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "31'",
-          "updatedAt": "2026-11-30T20:46:38.637Z"
+          "clock": "32'",
+          "updatedAt": "2026-11-30T20:47:41.469Z"
         }
       ],
       "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
@@ -419,7 +419,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+12'",
-          "updatedAt": "2026-11-30T20:42:27.687Z",
+          "updatedAt": "2026-11-30T20:47:41.469Z",
           "endedAt": "2026-11-30T19:34:23.805Z",
           "endedAtBasis": "first-confirmed-observation"
         },
