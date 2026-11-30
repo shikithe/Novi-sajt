@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T17:41:23.104Z",
+  "updatedAt": "2026-11-30T17:42:25.249Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -409,7 +409,7 @@
           "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
           "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni.",
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 1,
           "awayScore": 2,
           "espn": {
             "league": "ita.1",
@@ -418,8 +418,8 @@
             "awayId": "105"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "9'",
-          "updatedAt": "2026-11-30T17:41:23.104Z"
+          "clock": "10'",
+          "updatedAt": "2026-11-30T17:42:25.249Z"
         },
         {
           "home": "Benfica",
