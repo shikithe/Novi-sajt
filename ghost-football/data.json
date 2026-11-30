@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T19:54:20.631Z",
+  "updatedAt": "2026-11-30T19:55:22.784Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -351,7 +351,7 @@
           "analysis": "Preliminarna procjena prema ranijem pregledu forme; sastavi nisu konačno provjereni.",
           "status": "live",
           "homeScore": 0,
-          "awayScore": 0,
+          "awayScore": 1,
           "espn": {
             "league": "ita.1",
             "eventId": "401875019",
@@ -359,8 +359,8 @@
             "awayId": "103"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "8'",
-          "updatedAt": "2026-11-30T19:54:20.631Z"
+          "clock": "9'",
+          "updatedAt": "2026-11-30T19:55:22.784Z"
         },
         {
           "home": "Casa Pia",
@@ -419,7 +419,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+12'",
-          "updatedAt": "2026-11-30T19:50:11.441Z",
+          "updatedAt": "2026-11-30T19:55:22.784Z",
           "endedAt": "2026-11-30T19:34:23.805Z",
           "endedAtBasis": "first-confirmed-observation"
         },
