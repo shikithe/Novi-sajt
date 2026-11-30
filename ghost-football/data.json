@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T20:05:46.672Z",
+  "updatedAt": "2026-11-30T20:06:48.904Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -359,8 +359,8 @@
             "awayId": "103"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "20'",
-          "updatedAt": "2026-11-30T20:05:46.672Z"
+          "clock": "21'",
+          "updatedAt": "2026-11-30T20:06:48.904Z"
         },
         {
           "home": "Casa Pia",
