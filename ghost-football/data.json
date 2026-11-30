@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T21:11:46.812Z",
+  "updatedAt": "2026-11-30T21:12:50.238Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -359,8 +359,8 @@
             "awayId": "103"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "68'",
-          "updatedAt": "2026-11-30T21:11:46.812Z"
+          "clock": "69'",
+          "updatedAt": "2026-11-30T21:12:50.238Z"
         },
         {
           "home": "Casa Pia",
@@ -384,7 +384,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "45'+7'",
-          "updatedAt": "2026-11-30T21:07:35.907Z"
+          "updatedAt": "2026-11-30T21:12:50.238Z"
         }
       ],
       "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
