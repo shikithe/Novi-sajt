@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T12:54:51.648Z",
+  "updatedAt": "2026-11-30T15:05:44Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -329,6 +329,92 @@
           "newProfit": -362.34
         }
       ]
+    },
+    {
+      "id": "2026-11-30-fixevi",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T16:05:44+01:00",
+      "bankBasis": 9317.27,
+      "name": "Fixevi",
+      "stake": 605.62,
+      "legs": [
+        {
+          "home": "Cagliari",
+          "away": "Milan",
+          "league": "Serie A",
+          "kickoff": "2026-11-30T20:45:00+01:00",
+          "tip": "2",
+          "odds": 1.74,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarna procjena prema ranijem pregledu forme; sastavi nisu konačno provjereni.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "Casa Pia",
+          "away": "Braga",
+          "league": "Primeira Liga",
+          "kickoff": "2026-11-30T21:15:00+01:00",
+          "tip": "2",
+          "odds": 1.43,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarni izbor favorita; sastavi nisu konačno provjereni.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        }
+      ],
+      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
+    },
+    {
+      "id": "2026-11-30-golovi",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T16:05:44+01:00",
+      "bankBasis": 9317.27,
+      "name": "Golovi",
+      "stake": 326.11,
+      "legs": [
+        {
+          "home": "Lecce",
+          "away": "Atalanta",
+          "league": "Serie A",
+          "kickoff": "2026-11-30T18:30:00+01:00",
+          "tip": "3+",
+          "odds": 1.5,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "Benfica",
+          "away": "Famalicão",
+          "league": "Primeira Liga",
+          "kickoff": "2026-11-30T21:15:00+01:00",
+          "tip": "3+",
+          "odds": 1.41,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        }
+      ],
+      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
     }
   ]
 }
