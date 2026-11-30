@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T21:57:48.758Z",
+  "updatedAt": "2026-11-30T21:58:51.221Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -198,7 +198,7 @@
           "awayScore": 5,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-11-30T21:53:38.984Z",
+          "updatedAt": "2026-11-30T21:58:51.221Z",
           "endedAt": "2026-11-29T17:12:22.362Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -230,7 +230,7 @@
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-11-30T21:53:38.984Z",
+          "updatedAt": "2026-11-30T21:58:51.221Z",
           "endedAt": "2026-11-29T15:53:03.046Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -282,7 +282,7 @@
           "awayScore": 0,
           "mappedAt": "2026-11-29T08:49:09Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-11-30T21:53:38.984Z",
+          "updatedAt": "2026-11-30T21:58:51.221Z",
           "endedAt": "2026-11-29T18:56:11.526Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -313,7 +313,7 @@
           "awayScore": 1,
           "mappedAt": "2026-11-29T08:49:10Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-11-30T21:53:38.984Z",
+          "updatedAt": "2026-11-30T21:58:51.221Z",
           "endedAt": "2026-11-29T17:40:07.737Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -385,8 +385,8 @@
             "awayId": "2994"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "81'",
-          "updatedAt": "2026-11-30T21:57:48.758Z"
+          "clock": "82'",
+          "updatedAt": "2026-11-30T21:58:51.221Z"
         }
       ],
       "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
