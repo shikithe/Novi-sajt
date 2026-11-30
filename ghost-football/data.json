@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T18:35:12.847Z",
+  "updatedAt": "2026-11-30T18:37:16.433Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -408,7 +408,7 @@
           "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
           "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
           "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni.",
-          "status": "half",
+          "status": "live",
           "homeScore": 1,
           "awayScore": 2,
           "espn": {
@@ -418,8 +418,8 @@
             "awayId": "105"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "45'+4'",
-          "updatedAt": "2026-11-30T18:32:08.563Z"
+          "clock": "46'",
+          "updatedAt": "2026-11-30T18:37:16.433Z"
         },
         {
           "home": "Benfica",
