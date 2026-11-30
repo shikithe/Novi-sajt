@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T22:15:31.856Z",
+  "updatedAt": "2026-11-30T22:16:34.553Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -375,7 +375,7 @@
           "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
           "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
           "analysis": "Preliminarni izbor favorita; sastavi nisu konačno provjereni.",
-          "status": "live",
+          "status": "final",
           "homeScore": 1,
           "awayScore": 1,
           "espn": {
@@ -386,10 +386,22 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+8'",
-          "updatedAt": "2026-11-30T22:15:31.856Z"
+          "updatedAt": "2026-11-30T22:16:34.553Z",
+          "endedAt": "2026-11-30T22:16:34.553Z",
+          "endedAtBasis": "first-confirmed-observation"
         }
       ],
-      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
+      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja.",
+      "settledAt": "2026-11-30T22:16:34.553Z",
+      "history": [
+        {
+          "at": "2026-11-30T22:16:34.553Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -605.62
+        }
+      ]
     },
     {
       "id": "2026-11-30-golovi",
@@ -421,7 +433,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+12'",
-          "updatedAt": "2026-11-30T22:11:21.600Z",
+          "updatedAt": "2026-11-30T22:16:34.553Z",
           "endedAt": "2026-11-30T19:34:23.805Z",
           "endedAtBasis": "first-confirmed-observation"
         },
