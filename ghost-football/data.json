@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-11-30T19:28:09.789Z",
+  "updatedAt": "2026-11-30T19:29:12.144Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -418,8 +418,8 @@
             "awayId": "105"
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
-          "clock": "90'+7'",
-          "updatedAt": "2026-11-30T19:28:09.789Z"
+          "clock": "90'+8'",
+          "updatedAt": "2026-11-30T19:29:12.144Z"
         },
         {
           "home": "Benfica",
