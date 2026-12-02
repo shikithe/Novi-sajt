@@ -51,3 +51,19 @@ test('live clock stays armed for future fixtures and wakes at kickoff',()=>{
  data.tickets[0].legs[0].status='final';
  assert.equal(nextPollDelay(data,k+90*60000),null);
 });
+
+test('new Ghost publication requires valid positive stake and updated markets',()=>{
+ const day='2026-12-02',now=Date.parse(day+'T09:00:00+01:00'),d={initialBank:10000,tickets:[]};
+ const leg=(home,away,tip,odds=1.5)=>({home,away,tip,odds,league:'La Liga',kickoff:day+'T20:00:00+01:00',oddsSource:'https://example.test/odds',status:'scheduled'});
+ const a={id:day+'-fixevi',date:day,name:'Fixevi',bankBasis:10000,stake:650,legs:[leg('A','B','GG'),leg('C','D','3+')]};
+ const b={id:day+'-golovi',date:day,name:'Golovi',bankBasis:10000,stake:350,legs:[leg('E','F','3+'),leg('G','H','3+')]};
+ assert.deepEqual(G.validatePublication(d,[a,b],day,now),{bankBasis:10000,debit:1000,availableAfter:9000});
+ assert.throws(()=>G.validatePublication(d,[{...a,stake:0}],day,now));
+ assert.throws(()=>G.validatePublication(d,[{...a,stake:1}],day,now));
+ assert.throws(()=>G.validatePublication(d,[{...b,legs:[leg('E','F','GG'),b.legs[1]]}],day,now));
+ assert.throws(()=>G.validatePublication(d,[{...a,legs:[leg('A','B','1',1.03),a.legs[1]]}],day,now));
+ assert.throws(()=>G.validatePublication(d,[a,{...b,legs:[a.legs[1],b.legs[1]]}],day,now));
+ assert.throws(()=>G.validatePublication({...d,tickets:[a]},[a],day,now));
+ assert.throws(()=>G.validatePublication(d,[a],day,Date.parse(day+'T21:00:00+01:00')));
+ assert.equal(G.validatePublication({...d,tickets:[a]},[b],day,now).availableAfter,9000);
+});
