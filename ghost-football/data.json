@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T22:27:41.188Z",
+  "updatedAt": "2026-12-02T22:28:43.015Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -539,7 +539,7 @@
             "https://matchhints.com/match/barcelona-vs-atletico-madrid-prediction-2026-12-02.html",
             "https://www.barcablaugranes.com/barcelona-la-liga/139518/barcelona-atletico-madrid-la-liga-team-news-match-preview-lineups-prediction"
           ],
-          "status": "live",
+          "status": "final",
           "homeScore": 2,
           "awayScore": 1,
           "espn": {
@@ -550,14 +550,26 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "90'+7'",
-          "updatedAt": "2026-12-02T22:27:41.188Z"
+          "updatedAt": "2026-12-02T22:28:43.015Z",
+          "endedAt": "2026-12-02T22:28:43.015Z",
+          "endedAtBasis": "first-confirmed-observation"
         }
       ],
       "id": "2026-12-02-fixevi",
       "date": "2026-12-02",
       "publishedAt": "2026-12-02T15:44:54+01:00",
       "bankBasis": 8385.54,
-      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu."
+      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu.",
+      "settledAt": "2026-12-02T22:28:43.015Z",
+      "history": [
+        {
+          "at": "2026-12-02T22:28:43.015Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 577.22
+        }
+      ]
     },
     {
       "name": "Golovi",
@@ -655,7 +667,7 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-12-02T22:23:34.240Z",
+          "updatedAt": "2026-12-02T22:28:43.015Z",
           "endedAt": "2026-12-02T22:08:08.118Z",
           "endedAtBasis": "first-confirmed-observation"
         }
