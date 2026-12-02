@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T21:59:53.412Z",
+  "updatedAt": "2026-12-02T22:00:55.061Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "69'",
-          "updatedAt": "2026-12-02T21:59:53.412Z"
+          "clock": "70'",
+          "updatedAt": "2026-12-02T22:00:55.061Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -646,7 +646,7 @@
           ],
           "status": "live",
           "homeScore": 2,
-          "awayScore": 0,
+          "awayScore": 1,
           "espn": {
             "league": "eng.1",
             "eventId": "401879217",
@@ -654,15 +654,25 @@
             "awayId": "360"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "87'",
-          "updatedAt": "2026-12-02T21:59:53.412Z"
+          "clock": "89'",
+          "updatedAt": "2026-12-02T22:00:55.061Z"
         }
       ],
       "id": "2026-12-02-golovi",
       "date": "2026-12-02",
       "publishedAt": "2026-12-02T15:44:54+01:00",
       "bankBasis": 8385.54,
-      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu."
+      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu.",
+      "settledAt": "2026-12-02T22:00:55.061Z",
+      "history": [
+        {
+          "at": "2026-12-02T22:00:55.061Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 366.86
+        }
+      ]
     }
   ]
 }
