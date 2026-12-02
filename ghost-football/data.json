@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T21:36:12.819Z",
+  "updatedAt": "2026-12-02T21:37:14.464Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -539,7 +539,7 @@
             "https://matchhints.com/match/barcelona-vs-atletico-madrid-prediction-2026-12-02.html",
             "https://www.barcablaugranes.com/barcelona-la-liga/139518/barcelona-atletico-madrid-la-liga-team-news-match-preview-lineups-prediction"
           ],
-          "status": "half",
+          "status": "live",
           "homeScore": 1,
           "awayScore": 0,
           "espn": {
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "45'+1'",
-          "updatedAt": "2026-12-02T21:35:11.154Z"
+          "clock": "46'",
+          "updatedAt": "2026-12-02T21:37:14.464Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -606,8 +606,8 @@
             "awayId": "256"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "90'+3'",
-          "updatedAt": "2026-12-02T21:36:12.819Z"
+          "clock": "90'+4'",
+          "updatedAt": "2026-12-02T21:37:14.464Z"
         },
         {
           "home": "Newcastle United",
@@ -652,8 +652,8 @@
             "awayId": "360"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "64'",
-          "updatedAt": "2026-12-02T21:36:12.819Z"
+          "clock": "65'",
+          "updatedAt": "2026-12-02T21:37:14.464Z"
         }
       ],
       "id": "2026-12-02-golovi",
