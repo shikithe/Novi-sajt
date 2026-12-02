@@ -272,13 +272,26 @@
         },
         "xgTotal": 3.1
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
-      "missing": [],
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "text": "FairXG: 63/20/17, 3+ 61%, GG 61%; xG 1.88:1.25, goals model 52% Chelsea. Posljednjih 5 prema FairXG opisu 1 pobjeda i 4 poraza Chelsea; Palace 1 pobjeda, 1 remi, 3 poraza (redoslijed u prikazu treba razjasniti). Chelsea 5 dana odmora, Palace 3. Chelsea službeni izvor: bez poraza u 17 posljednjih ligaških H2H (14W/3D). FairXG navodi Joao Pedro i Reece James van kadra, kod Palace Sarr van kadra, Mateta/Pino se vraćaju; nije samostalno potvrđen cijeli spisak. Sudija Tom Kirk prema Sofascore. Domaći favorit prema tržištu, ali loša forma i razlika između modela i tržišta predstavljaju protivargument. 3+ i GG imaju umjerenu modelsku podršku; X i 2 slabije modelirane ali nisu eliminisane.",
+        "origin": "new research in resume test"
+      },
+      "missing": [
+        "Datirani rezultati posljednjih 5 oba tima",
+        "Domaći/gostujući uzorak",
+        "Posljednjih pet pojedinačnih H2H",
+        "Nezavisna potvrda svih izostanaka",
+        "Sudijska statistika",
+        "Stvarne imenovane kvote svih 5 tržišta"
+      ],
       "sources": [
         "https://fairxg.com/sport/football",
-        "https://uanalyse.co.uk/football/date/2026-12-02"
+        "https://uanalyse.co.uk/football/date/2026-12-02",
+        "https://fairxg.com/sport/football/match/chelsea-vs-crystal-palace",
+        "https://www.chelseafc.com/en/news/article/chelsea-vs-crystal-palace-key-statistics-and-facts-26-27",
+        "https://www.sofascore.com/news/chelsea-vs-crystal-palace-can-the-blues-end-their-losing-run"
       ]
     },
     {
@@ -653,8 +666,11 @@
     ]
   },
   "test": {
-    "stage": "first checkpoint",
+    "stage": "resume checkpoint",
     "note": "Real FairXG list; first four previously researched fixtures imported as partial. No publication or debit.",
-    "ledgerShaAtStart": null
+    "ledgerShaAtStart": null,
+    "resumedIds": [
+      "2026-12-02-05"
+    ]
   }
 }
