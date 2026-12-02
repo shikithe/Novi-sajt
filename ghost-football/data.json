@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T20:04:27.500Z",
+  "updatedAt": "2026-12-02T20:05:29.261Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -597,7 +597,7 @@
             "https://www.glasgowworld.com/sport/football/celtic/how-to-watch-dundee-vs-celtic-tv-channel-live-stream-team-news-referee-and-var-for-premiership-clash-9383411"
           ],
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 1,
           "awayScore": 0,
           "espn": {
             "league": "sco.1",
@@ -606,8 +606,8 @@
             "awayId": "256"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "19'",
-          "updatedAt": "2026-12-02T20:04:27.500Z"
+          "clock": "20'",
+          "updatedAt": "2026-12-02T20:05:29.261Z"
         },
         {
           "home": "Newcastle United",
@@ -653,7 +653,7 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "0'",
-          "updatedAt": "2026-12-02T20:00:00.242Z"
+          "updatedAt": "2026-12-02T20:05:29.261Z"
         }
       ],
       "id": "2026-12-02-golovi",
