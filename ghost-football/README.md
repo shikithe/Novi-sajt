@@ -14,3 +14,5 @@ Od 28.11.2026. BANKA na sajtu je raspoloživi saldo (početni kapital minus svi 
 
 ## Obavezna kontrola nove objave
 Prije upisa provjeriti numerički bankBasis > 0 i stake > 0, stake jednak allocation(bankBasis)[name], identičan bankBasis za oba tiketa istog dana, dovoljan raspoloživi saldo, jedinstveni ID i ispravna tržišta/kvote. Poslije upisa ponovo pročitati data.json i potvrditi da je stvarni upisani stake > 0 i da je formula rezervisala novac. Ne smije se objaviti tiket s nultim ili nedostajućim ulogom. Ne prepravljati postojeće istorijske tikete zbog novih pravila.
+
+Programska kontrola: prije dodavanja novih tiketa pozvati `validatePublication(data,newTickets,today,now)` iz core.js ili provjeriti sve njene uslove ako izvršno okruženje nema Node. Vraća debit i availableAfter, odbija nulti/pogrešan ulog, duplikate, već započete utakmice, neispravna tržišta i ukupne kvote. Ne validira istinitost izvora; to radi analitičar. Direktni GitHub API upis sam po sebi ne poziva ovu funkciju.
