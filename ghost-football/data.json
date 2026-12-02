@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T21:02:13.868Z",
+  "updatedAt": "2026-12-02T21:03:15.804Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "30'",
-          "updatedAt": "2026-12-02T21:02:13.868Z"
+          "clock": "31'",
+          "updatedAt": "2026-12-02T21:03:15.804Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -606,8 +606,8 @@
             "awayId": "256"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "59'",
-          "updatedAt": "2026-12-02T21:02:13.868Z"
+          "clock": "60'",
+          "updatedAt": "2026-12-02T21:03:15.804Z"
         },
         {
           "home": "Newcastle United",
@@ -642,7 +642,7 @@
             "https://matchhints.com/match/newcastle-vs-manchester-united-prediction-2026-12-02.html",
             "https://betman360.com/livescore/1557495/"
           ],
-          "status": "live",
+          "status": "half",
           "homeScore": 1,
           "awayScore": 0,
           "espn": {
@@ -652,8 +652,8 @@
             "awayId": "360"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "45'+2'",
-          "updatedAt": "2026-12-02T21:02:13.868Z"
+          "clock": "45'+3'",
+          "updatedAt": "2026-12-02T21:03:15.804Z"
         }
       ],
       "id": "2026-12-02-golovi",
