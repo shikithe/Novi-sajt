@@ -318,13 +318,27 @@
         },
         "xgTotal": 2.5
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
-      "missing": [],
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "text": "FairXG 24/26/50, 3+ 47%, GG 51%. Hull 2W/2D/1L, Forest 2W/1D/2L prema FairXG; xG približno 1.1:1.5, 3 naspram 5 dana odmora. Službeni Forest izvor potvrđuje Hull neporažen u 5 domaćih prvenstvenih (2W/3D), Forest bolji u 9 posljednjih ligaških H2H (5W/2D/2L); Sports Mole navodi Forest samo jednu gostujuću pobjedu u 6. Hull bez Gelhardta, Targetta, Mataza, Iroegbunama i Morite prema Goal; Forest Dominguez van kadra. Craig Pawson potvrđen u više sekundarnih izvora. 2 ima modelsku prednost, ali domaći učinak Hulla i gostujuća slabost Foresta su protivargument. 3+ ispod 50%; GG neodlučno; X i 1 nisu eliminisani.",
+        "origin": "new research in resume test"
+      },
+      "missing": [
+        "Datirani rezultati posljednjih 5 oba tima",
+        "Potpuni golovi i H2H pojedinačni rezultati",
+        "Službena potvrda kompletnog sastava",
+        "Sudijski prosjeci i uzorak",
+        "Stvarne imenovane kvote svih 5 tržišta"
+      ],
       "sources": [
         "https://fairxg.com/sport/football",
-        "https://uanalyse.co.uk/football/date/2026-12-02"
+        "https://uanalyse.co.uk/football/date/2026-12-02",
+        "https://fairxg.com/sport/football/match/hull-vs-nott-m-forest",
+        "https://www.nottinghamforest.co.uk/news/2026/december/01/forest-preview---to-hull-and-back/",
+        "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-nottm-forest-prediction-team-news-lineups_610184.html",
+        "https://www.goal.com/en-gb/news/hull-city-v-nottingham-forest-preview-team-news-injury-latest/blt17187de9892345bf",
+        "https://www.referee.observer/match/76619"
       ]
     },
     {
@@ -670,7 +684,8 @@
     "note": "Real FairXG list; first four previously researched fixtures imported as partial. No publication or debit.",
     "ledgerShaAtStart": null,
     "resumedIds": [
-      "2026-12-02-05"
+      "2026-12-02-05",
+      "2026-12-02-06"
     ]
   }
 }
