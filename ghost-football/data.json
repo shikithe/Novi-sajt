@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T21:57:49.546Z",
+  "updatedAt": "2026-12-02T21:58:51.650Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "66'",
-          "updatedAt": "2026-12-02T21:57:49.546Z"
+          "clock": "68'",
+          "updatedAt": "2026-12-02T21:58:51.650Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -607,7 +607,7 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-02T21:53:42.706Z",
+          "updatedAt": "2026-12-02T21:58:51.650Z",
           "endedAt": "2026-12-02T21:38:16.183Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -645,7 +645,7 @@
             "https://betman360.com/livescore/1557495/"
           ],
           "status": "live",
-          "homeScore": 1,
+          "homeScore": 2,
           "awayScore": 0,
           "espn": {
             "league": "eng.1",
@@ -654,8 +654,8 @@
             "awayId": "360"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "85'",
-          "updatedAt": "2026-12-02T21:57:49.546Z"
+          "clock": "86'",
+          "updatedAt": "2026-12-02T21:58:51.650Z"
         }
       ],
       "id": "2026-12-02-golovi",
