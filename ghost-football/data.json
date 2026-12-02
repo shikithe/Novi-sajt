@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T14:39:13.941Z",
+  "updatedAt": "2026-12-02T15:44:54+01:00",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -455,6 +455,178 @@
         }
       ],
       "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
+    },
+    {
+      "name": "Fixevi",
+      "stake": 545.06,
+      "legs": [
+        {
+          "home": "Real Sociedad",
+          "away": "Real Madrid",
+          "league": "La Liga",
+          "kickoff": "2026-12-02T19:00:00+01:00",
+          "tip": "2",
+          "odds": 1.45,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.singlebet.net/odds/real-sociedad-vs-real-madrid-2026-12-02-3880841/",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/sociedad-vs-real-madrid",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.14,
+              "2": 0.69,
+              "X": 0.16,
+              "3+": 0.7,
+              "GG": 0.65
+            },
+            "xg": [
+              1.24,
+              2.38
+            ],
+            "fairOdds2": 1.44
+          },
+          "modelProbability": 0.69,
+          "analysis": "FairXG: 69% za 2, gol-model 62%. Forma svih takmičenja: Sociedad 2:4 Sevilla, 1:2 Palace, 2:3 Racing, 1:0 Rayo, 1:1 Lyon (1W/1D/3L, 7:10); Real 1:2 Alaves, 5:1 PSV, 2:1 Celta, 3:0 Valencia, 3:2 AEK (4W/0D/1L, 14:6). Real pet uzastopnih gostujućih pobjeda; Sociedad je prije poraza od Seville dobio tri domaća ligaška meča. H2H zadnjih pet: Real 4:1, 4:1, 2:1, 2:0, 4:4. Mbappe je u kadru, Konate i Bellingham izostaju prema izvještajima; Sociedad Aramburu suspendovan, Odriozola, Herrera i Barrenetxea povrijeđeni. Rizik: domaća forma i izostanci Reala, FairXG gol-model niži od tržišne procjene. Sudija Jose Maria Sanchez Martinez (87 mečeva: 4.82 žuta, 25.8 prekršaja, 0.21 crveni po meču); bez dokaza da statistika opravdava korekciju vjerovatnoće pobjede. Službeni početni sastavi još nepotvrđeni.",
+          "analysisSources": [
+            "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-sociedad-real-madrid-primero-de-los-tres-partidos-seguidos-a-domicilio-02-12-2026",
+            "https://forepitch.com/football/match/real-sociedad-real-madrid-2026-12-02/",
+            "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "Barcelona",
+          "away": "Atlético Madrid",
+          "league": "La Liga",
+          "kickoff": "2026-12-02T21:30:00+01:00",
+          "tip": "1",
+          "odds": 1.42,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://footypulse.org/matches/la-liga/fc-barcelona-vs-atl-tico-madrid-2026-12-02",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/barcelona-vs-ath-madrid",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.71,
+              "2": 0.13,
+              "X": 0.15,
+              "3+": 0.7,
+              "GG": 0.62
+            },
+            "xg": [
+              2.5,
+              1.1
+            ],
+            "fairOdds1": 1.4
+          },
+          "modelProbability": 0.71,
+          "analysis": "FairXG 71% za 1; xG 2.5:1.1. Posljednjih 5 ligaških: Barcelona 5:1 Deportivo, 3:2 Villarreal, 2:1 Atletico, 6:1 Alaves, 1:2 Real (4W/1L, 17:7); Atletico 3:2 Elche, 3:0 Getafe, 1:2 Barcelona, 2:0 Levante, 1:0 Deportivo (4W/1L, 10:4). Barca 4 pobjede u 5 domaćih; Atletico 5 gostujućih pobjeda, ozbiljan rizik; domaći 4.0 postignuta i 1.4 primljena, gost 2.2 i 0.6 u tom uzorku. Barcelona dobila 10 od 13 H2H u FairXG podacima, noviji ligaški duel 2:1. Barcelona bez Fermina, De Jonga, Bernala i Esparta; Balde vraćen u kadar. Atletico bez Sorlotha, Lookmana, Pubilla i Romera prema današnjim izvještajima. Sudija Jose Luis Munuera Montero, 51 meč u FootyPulse uzorku: 4.1 žuta, 25.5 prekršaja i 0.29 penala; ne opravdava samostalnu korekciju 1X2. Rizik: Atletico drugi na tabeli i jak na strani; službeni XI još nije dostupan.",
+          "analysisSources": [
+            "https://penyes.fcbarcelona.com/en/news/4616648/preview-fc-barcelona-v-atletico-madrid/amp",
+            "https://matchhints.com/match/barcelona-vs-atletico-madrid-prediction-2026-12-02.html",
+            "https://www.barcablaugranes.com/barcelona-la-liga/139518/barcelona-atletico-madrid-la-liga-team-news-match-preview-lineups-prediction"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        }
+      ],
+      "id": "2026-12-02-fixevi",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T15:44:54+01:00",
+      "bankBasis": 8385.54,
+      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu."
+    },
+    {
+      "name": "Golovi",
+      "stake": 293.49,
+      "legs": [
+        {
+          "home": "Dundee",
+          "away": "Celtic",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-02T20:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.5,
+          "bookmaker": "Betano",
+          "oddsSource": "https://footypulse.org/matches/premiership/dundee-vs-celtic-2026-12-02",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/dundee-vs-celtic",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.1,
+              "2": 0.75,
+              "X": 0.15,
+              "3+": 0.67,
+              "GG": 0.62
+            },
+            "xg": [
+              1.1,
+              2.3
+            ],
+            "fairOdds3plus": 1.4925373134328357
+          },
+          "modelProbability": 0.67,
+          "analysis": "FairXG 67% za 3+, ukupni xG oko 3.5; 9/10 Dundee i 8/10 Celtic preko 2.5 prema FairXG. Dundee zadnjih 5: 0:2 Aberdeen, 1:2 Hibernian, 0:8 Hearts, 1:2 St Johnstone, 3:1 Kilmarnock; 5:15, 4/5 3+. Celtic 11:7 u zadnjih pet svih takmičenja po FootyPulse; ligaških pet 1:3 Hearts, 4:1 St Mirren, 1:0 Kilmarnock, 0:2 Falkirk, 2:2 Dundee Utd; 3/5 3+. Dundee posljednjih 5 kod kuće 1.6 postignutih i 2.6 primljenih; Celtic posljednjih 5 gostovanja 1.2 i 1.2. H2H posljednjih 6: 50% 3+, posljednji 1:0 za Celtic; to je protivargument. Dundee bez Hallidaya, Robertsona, Walesa i Murraya prema Sports Mole; Celtic bez Baura i Johnstona, Nygren upitan. Rizik: oslabljena napadačka postava i mogući niski rezultat ako Dundee ne doprinese golovima. John Beaton, 4.12 žutih na 76 mečeva od 2023; nema dovoljno dokaza da sudija povećava šansu 3+. Sastavi očekivani, ne potvrđeni.",
+          "analysisSources": [
+            "https://matchhints.com/match/dundee-vs-celtic-prediction-2026-12-02.html",
+            "https://www.sportsmole.co.uk/football/dundee/preview/dundee-vs-celtic-prediction-team-news-lineups_610220.html",
+            "https://forepitch.com/football/match/dundee-fc-celtic-2026-12-02/",
+            "https://www.glasgowworld.com/sport/football/celtic/how-to-watch-dundee-vs-celtic-tv-channel-live-stream-team-news-referee-and-var-for-premiership-clash-9383411"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "Newcastle United",
+          "away": "Manchester United",
+          "league": "Premier League",
+          "kickoff": "2026-12-02T21:15:00+01:00",
+          "tip": "3+",
+          "odds": 1.5,
+          "bookmaker": "Betano",
+          "oddsSource": "https://matchpulsestats.com/en/league/39",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/newcastle-vs-man-united",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.42,
+              "2": 0.34,
+              "X": 0.24,
+              "3+": 0.63,
+              "GG": 0.65
+            },
+            "xg": [
+              1.8,
+              1.5
+            ],
+            "fairOdds3plus": 1.5873015873015872
+          },
+          "modelProbability": 0.63,
+          "analysis": "FairXG 63% 3+, xG 3.2 ukupno. Newcastle zadnjih pet ligaških: 1:0 Brighton, 2:2 Arsenal, 1:1 Fulham, 0:1 Everton, 2:0 Palace (6:4, 1/5 3+). United: 0:4 Brentford, 0:4 Liverpool, 4:4 Villa, 0:2 Chelsea, 0:3 Bournemouth (4:17, 4/5 3+). Newcastle domaćih pet 1.2:1.4 po meču; United gostujućih pet 0.8:2.0. Posljednja dva H2H 2:1 Newcastle i 1:0 United; FairXG ukupno 5W/2D/3L za Newcastle od 10. Službeni klupski izvor: Newcastle bez Fernandez-Parda i Joelintona; United bez Balebe, Ugartea, Rashforda, Seska, Maguire suspendovan. Obrambeni izostanci i 17 primljenih podržavaju golove, ali izostanci napadača i slabija Newcastle gol-forma su ozbiljan protivargument; nema dokazano pozitivnog EV pri 1.50 prema FairXG. Sudija Darren England, 29 žutih u 8 mečeva (3.63), bez crvenih, ne daje osnov za dodatni gol-procenat. Službeni XI još nepotvrđen.",
+          "analysisSources": [
+            "https://www.newcastleunited.com/en/news/how-to-watch-newcastle-united-vs-manchester-united-tv-channel-kick-off-time-and-team-news",
+            "https://www.newcastleunited.com/en/news/match-officials-revealed-for-magpies-premier-league-visit-of-man-united",
+            "https://matchhints.com/match/newcastle-vs-manchester-united-prediction-2026-12-02.html",
+            "https://betman360.com/livescore/1557495/"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        }
+      ],
+      "id": "2026-12-02-golovi",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T15:44:54+01:00",
+      "bankBasis": 8385.54,
+      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu."
     }
   ]
 }
