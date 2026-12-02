@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T19:40:07.681Z",
+  "updatedAt": "2026-12-02T19:41:10.307Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -502,8 +502,8 @@
             "awayId": "86"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "81'",
-          "updatedAt": "2026-12-02T19:40:07.681Z"
+          "clock": "82'",
+          "updatedAt": "2026-12-02T19:41:10.307Z"
         },
         {
           "home": "Barcelona",
@@ -605,7 +605,7 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "0'",
-          "updatedAt": "2026-12-02T19:35:56.639Z"
+          "updatedAt": "2026-12-02T19:41:10.307Z"
         },
         {
           "home": "Newcastle United",
