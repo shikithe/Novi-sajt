@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T21:07:22.898Z",
+  "updatedAt": "2026-12-02T21:08:24.741Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "35'",
-          "updatedAt": "2026-12-02T21:07:22.898Z"
+          "clock": "36'",
+          "updatedAt": "2026-12-02T21:08:24.741Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -606,8 +606,8 @@
             "awayId": "256"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "64'",
-          "updatedAt": "2026-12-02T21:07:22.898Z"
+          "clock": "65'",
+          "updatedAt": "2026-12-02T21:08:24.741Z"
         },
         {
           "home": "Newcastle United",
@@ -653,7 +653,7 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "45'+3'",
-          "updatedAt": "2026-12-02T21:03:15.804Z"
+          "updatedAt": "2026-12-02T21:08:24.741Z"
         }
       ],
       "id": "2026-12-02-golovi",
