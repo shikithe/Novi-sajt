@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T21:21:48.265Z",
+  "updatedAt": "2026-12-02T21:22:49.932Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -652,8 +652,8 @@
             "awayId": "360"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "49'",
-          "updatedAt": "2026-12-02T21:21:48.265Z"
+          "clock": "50'",
+          "updatedAt": "2026-12-02T21:22:49.932Z"
         }
       ],
       "id": "2026-12-02-golovi",
