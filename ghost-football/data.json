@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T20:47:45.094Z",
+  "updatedAt": "2026-12-02T20:48:46.814Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "15'",
-          "updatedAt": "2026-12-02T20:46:43.355Z"
+          "clock": "16'",
+          "updatedAt": "2026-12-02T20:48:46.814Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -596,7 +596,7 @@
             "https://forepitch.com/football/match/dundee-fc-celtic-2026-12-02/",
             "https://www.glasgowworld.com/sport/football/celtic/how-to-watch-dundee-vs-celtic-tv-channel-live-stream-team-news-referee-and-var-for-premiership-clash-9383411"
           ],
-          "status": "half",
+          "status": "live",
           "homeScore": 1,
           "awayScore": 1,
           "espn": {
@@ -606,8 +606,8 @@
             "awayId": "256"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "45'+3'",
-          "updatedAt": "2026-12-02T20:44:39.928Z"
+          "clock": "46'",
+          "updatedAt": "2026-12-02T20:48:46.814Z"
         },
         {
           "home": "Newcastle United",
@@ -652,8 +652,8 @@
             "awayId": "360"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "33'",
-          "updatedAt": "2026-12-02T20:47:45.094Z"
+          "clock": "34'",
+          "updatedAt": "2026-12-02T20:48:46.814Z"
         }
       ],
       "id": "2026-12-02-golovi",
