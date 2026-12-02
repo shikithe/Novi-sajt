@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T21:41:21.968Z",
+  "updatedAt": "2026-12-02T21:42:23.634Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -540,7 +540,7 @@
             "https://www.barcablaugranes.com/barcelona-la-liga/139518/barcelona-atletico-madrid-la-liga-team-news-match-preview-lineups-prediction"
           ],
           "status": "live",
-          "homeScore": 1,
+          "homeScore": 2,
           "awayScore": 0,
           "espn": {
             "league": "esp.1",
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "50'",
-          "updatedAt": "2026-12-02T21:41:21.968Z"
+          "clock": "51'",
+          "updatedAt": "2026-12-02T21:42:23.634Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -654,8 +654,8 @@
             "awayId": "360"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "69'",
-          "updatedAt": "2026-12-02T21:41:21.968Z"
+          "clock": "70'",
+          "updatedAt": "2026-12-02T21:42:23.634Z"
         }
       ],
       "id": "2026-12-02-golovi",
