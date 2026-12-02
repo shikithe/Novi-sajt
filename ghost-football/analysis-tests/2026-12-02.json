@@ -365,13 +365,27 @@
         },
         "xgTotal": 3.1
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
-      "missing": [],
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "text": "FairXG zbirna lista 76/15/8, 3+ 61%, GG 46%, xG 3.1; pojedinačna FairXG stranica nedostupna u ovom čitanju. Liverpool kod kuće 2W/2D/2L u šest ligaških prema Sports Mole. Sunderland bez gostujuće pobjede prema Liverpool Offside, jedna pobjeda u pet po Box Score Audit; pet uzastopnih utakmica sa manje od tri gola prema Sofascore. Posljednji H2H Sunderland–Liverpool 0:1 (11.2.2026), prethodna sezona na Anfieldu 1:1 prema Sunderland klupskom pregledu. Sudija Lewis Smith prema Liverpool Offside. Favorit 1, ali domaća forma i potencijalno defanzivan gost umanjuju sigurnost; 3+ model i recentni Sunderland trend se razilaze, GG slabije modeliran; X i 2 nisu eliminisani.",
+        "origin": "new research in resume test"
+      },
+      "missing": [
+        "FairXG individualna stranica",
+        "Datirani rezultati i golovi svih 5 oba tima",
+        "Potpun H2H i home/away uzorak",
+        "Potvrđeni izostanci",
+        "Sudijska statistika",
+        "Stvarne imenovane kvote svih 5 tržišta"
+      ],
       "sources": [
         "https://fairxg.com/sport/football",
-        "https://uanalyse.co.uk/football/date/2026-12-02"
+        "https://uanalyse.co.uk/football/date/2026-12-02",
+        "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_610236.html",
+        "https://www.sofascore.com/news/liverpool-vs-sunderland-preview-can-the-visitors-slow-liverpool-down-at-anfield",
+        "https://liverpooloffside.sbnation.com/liverpool-fc-match-coverage/85455/liverpool-vs-sunderland-premier-league-2026-27-preview-team-news",
+        "https://www.tntsports.co.uk/betting/tips/liverpool-vs-sunderland-prediction-tips-and-odds-02-12-26/"
       ]
     },
     {
@@ -685,7 +699,8 @@
     "ledgerShaAtStart": null,
     "resumedIds": [
       "2026-12-02-05",
-      "2026-12-02-06"
+      "2026-12-02-06",
+      "2026-12-02-07"
     ]
   }
 }
