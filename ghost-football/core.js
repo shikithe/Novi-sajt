@@ -58,6 +58,32 @@ function totals(data,today=dateKey()){
   }
   return {bank:cents(bank),available:cents(bank-reserved),reserved:cents(reserved),daily:cents(daily),monthly:cents(monthly),stake:cents(stake)};
 }
-const api={cents,dateKey,allocation,stakeFor,dailyPlan,legState,calc,archiveAt,totals};
+// Preflight only for new publications; never rewrite historical tickets.
+function validatePublication(data,newTickets,today=dateKey(),now=Date.now()){
+ if(!Array.isArray(newTickets)||newTickets.length<1||newTickets.length>2)throw Error('Expected one or two new tickets');
+ const plan=dailyPlan(data,today),existing=data.tickets.filter(t=>t.date===today);
+ const names=new Set(existing.map(t=>t.name)),ids=new Set(data.tickets.map(t=>t.id)),markets=new Set();
+ const marketKey=l=>l.espn?.eventId?l.espn.league+'|'+l.espn.eventId+'|'+l.tip:[l.home,l.away,l.kickoff,l.tip].map(v=>String(v).trim().toLowerCase()).join('|');
+ for(const t of existing)for(const l of t.legs)markets.add(marketKey(l));
+ let debit=0;
+ for(const t of newTickets){
+  if(!['Fixevi','Golovi'].includes(t.name)||t.date!==today||t.id!==today+'-'+t.name.toLowerCase()||names.has(t.name)||ids.has(t.id))throw Error('Invalid or duplicate daily ticket');
+  if(!Number.isFinite(t.bankBasis)||t.bankBasis<=0||t.bankBasis!==plan.bankBasis||!Number.isFinite(t.stake)||t.stake<=0||t.stake!==plan[t.name])throw Error('Missing, zero or incorrect stake');
+  if(!Array.isArray(t.legs)||t.legs.length!==2)throw Error('Exactly two legs required');
+  let product=1;const fixtures=new Set();
+  for(const l of t.legs){
+   const fixture=[l.home,l.away,l.kickoff].map(v=>String(v??'').trim().toLowerCase()).join('|');
+   if(!l.home||!l.away||!l.league||!Number.isFinite(Date.parse(l.kickoff))||Date.parse(l.kickoff)<=now||fixtures.has(fixture))throw Error('Invalid, duplicate or started fixture');
+   if(!(t.name==='Golovi'?['3+']:['1','X','2','3+','GG']).includes(l.tip)||!Number.isFinite(l.odds)||l.odds<=1||!l.oddsSource)throw Error('Invalid market or odds');
+   if(markets.has(marketKey(l)))throw Error('Duplicate fixture market');
+   fixtures.add(fixture);markets.add(marketKey(l));product*=l.odds;
+  }
+  if(product<2-1e-10||product>3+1e-10)throw Error('Combined odds must be 2–3');
+  names.add(t.name);ids.add(t.id);debit=cents(debit+t.stake);
+ }
+ if(debit>totals(data,today).available)throw Error('Insufficient virtual funds');
+ return {bankBasis:plan.bankBasis,debit,availableAfter:cents(totals(data,today).available-debit)};
+}
+const api={cents,dateKey,allocation,stakeFor,dailyPlan,legState,calc,archiveAt,totals,validatePublication};
 if(typeof module!=='undefined')module.exports=api;else root.Ghost=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
