@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T19:35:56.639Z",
+  "updatedAt": "2026-12-02T19:36:59.539Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -360,7 +360,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-02T19:31:44.899Z",
+          "updatedAt": "2026-12-02T19:36:59.539Z",
           "endedAt": "2026-11-30T21:39:05.294Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -386,7 +386,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+8'",
-          "updatedAt": "2026-12-02T19:31:44.899Z",
+          "updatedAt": "2026-12-02T19:36:59.539Z",
           "endedAt": "2026-11-30T22:16:34.553Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -494,7 +494,7 @@
           ],
           "status": "live",
           "homeScore": 0,
-          "awayScore": 3,
+          "awayScore": 4,
           "espn": {
             "league": "esp.1",
             "eventId": "401882698",
@@ -502,8 +502,8 @@
             "awayId": "86"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "77'",
-          "updatedAt": "2026-12-02T19:35:56.639Z"
+          "clock": "78'",
+          "updatedAt": "2026-12-02T19:36:59.539Z"
         },
         {
           "home": "Barcelona",
