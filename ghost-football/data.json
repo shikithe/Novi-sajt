@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T19:14:57.102Z",
+  "updatedAt": "2026-12-02T19:16:00.155Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -360,7 +360,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-02T19:10:46.290Z",
+          "updatedAt": "2026-12-02T19:16:00.155Z",
           "endedAt": "2026-11-30T21:39:05.294Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -386,7 +386,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+8'",
-          "updatedAt": "2026-12-02T19:10:46.290Z",
+          "updatedAt": "2026-12-02T19:16:00.155Z",
           "endedAt": "2026-11-30T22:16:34.553Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -433,7 +433,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+12'",
-          "updatedAt": "2026-12-02T19:10:46.290Z",
+          "updatedAt": "2026-12-02T19:16:00.155Z",
           "endedAt": "2026-11-30T19:34:23.805Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -502,8 +502,8 @@
             "awayId": "86"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "56'",
-          "updatedAt": "2026-12-02T19:14:57.102Z"
+          "clock": "57'",
+          "updatedAt": "2026-12-02T19:16:00.155Z"
         },
         {
           "home": "Barcelona",
