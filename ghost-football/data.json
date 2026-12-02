@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T19:51:38.398Z",
+  "updatedAt": "2026-12-02T19:52:40.971Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -360,7 +360,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-02T19:47:27.355Z",
+          "updatedAt": "2026-12-02T19:52:40.971Z",
           "endedAt": "2026-11-30T21:39:05.294Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -386,7 +386,7 @@
           },
           "mappedAt": "2026-11-30T15:06:03.135Z",
           "clock": "90'+8'",
-          "updatedAt": "2026-12-02T19:47:27.355Z",
+          "updatedAt": "2026-12-02T19:52:40.971Z",
           "endedAt": "2026-11-30T22:16:34.553Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -492,7 +492,7 @@
             "https://forepitch.com/football/match/real-sociedad-real-madrid-2026-12-02/",
             "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad"
           ],
-          "status": "live",
+          "status": "final",
           "homeScore": 0,
           "awayScore": 4,
           "espn": {
@@ -502,8 +502,10 @@
             "awayId": "86"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "90'+2'",
-          "updatedAt": "2026-12-02T19:51:38.398Z"
+          "clock": "90'+3'",
+          "updatedAt": "2026-12-02T19:52:40.971Z",
+          "endedAt": "2026-12-02T19:52:40.971Z",
+          "endedAtBasis": "first-confirmed-observation"
         },
         {
           "home": "Barcelona",
@@ -604,8 +606,8 @@
             "awayId": "256"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "6'",
-          "updatedAt": "2026-12-02T19:51:38.398Z"
+          "clock": "7'",
+          "updatedAt": "2026-12-02T19:52:40.971Z"
         },
         {
           "home": "Newcastle United",
