@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T20:00:00.242Z",
+  "updatedAt": "2026-12-02T20:01:04.121Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -606,8 +606,8 @@
             "awayId": "256"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "14'",
-          "updatedAt": "2026-12-02T20:00:00.242Z"
+          "clock": "15'",
+          "updatedAt": "2026-12-02T20:01:04.121Z"
         },
         {
           "home": "Newcastle United",
