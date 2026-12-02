@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T22:13:17.260Z",
+  "updatedAt": "2026-12-02T22:14:20.048Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -549,8 +549,8 @@
             "awayId": "1068"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "82'",
-          "updatedAt": "2026-12-02T22:13:17.260Z"
+          "clock": "84'",
+          "updatedAt": "2026-12-02T22:14:20.048Z"
         }
       ],
       "id": "2026-12-02-fixevi",
@@ -607,7 +607,7 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-02T22:09:09.803Z",
+          "updatedAt": "2026-12-02T22:14:20.048Z",
           "endedAt": "2026-12-02T21:38:16.183Z",
           "endedAtBasis": "first-confirmed-observation"
         },
