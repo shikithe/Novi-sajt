@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T18:36:30.239Z",
+  "updatedAt": "2026-12-02T18:37:32.792Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -502,8 +502,8 @@
             "awayId": "86"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "35'",
-          "updatedAt": "2026-12-02T18:36:30.239Z"
+          "clock": "36'",
+          "updatedAt": "2026-12-02T18:37:32.792Z"
         },
         {
           "home": "Barcelona",
