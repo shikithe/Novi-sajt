@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-02T18:46:58.074Z",
+  "updatedAt": "2026-12-02T18:48:00.860Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -492,7 +492,7 @@
             "https://forepitch.com/football/match/real-sociedad-real-madrid-2026-12-02/",
             "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad"
           ],
-          "status": "live",
+          "status": "half",
           "homeScore": 0,
           "awayScore": 0,
           "espn": {
@@ -502,8 +502,8 @@
             "awayId": "86"
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
-          "clock": "45'",
-          "updatedAt": "2026-12-02T18:46:58.074Z"
+          "clock": "45'+1'",
+          "updatedAt": "2026-12-02T18:48:00.860Z"
         },
         {
           "home": "Barcelona",
