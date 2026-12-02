@@ -1,0 +1,660 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "timezone": "Europe/Berlin",
+  "mode": "test",
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "covered",
+      "matchCount": 8
+    },
+    {
+      "league": "La Liga",
+      "status": "covered",
+      "matchCount": 2
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "covered",
+      "matchCount": 6
+    },
+    {
+      "league": "Bundesliga",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "Serie A",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "Ligue 1",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "Eredivisie",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "Niké liga",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "no_matches_found_in_checked_schedule",
+      "matchCount": 0
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "2026-12-02-01",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "league": "La Liga",
+      "kickoff": "2026-12-02T19:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 14,
+          "2": 69,
+          "X": 16,
+          "3+": 70,
+          "GG": 65
+        },
+        "fairOdds": {
+          "1": 6.94,
+          "2": 1.44,
+          "X": 6.12,
+          "3+": null,
+          "GG": 1.54
+        },
+        "xgTotal": 3.6
+      },
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "text": "FairXG: 69% za 2, gol-model 62%. Forma svih takmičenja: Sociedad 2:4 Sevilla, 1:2 Palace, 2:3 Racing, 1:0 Rayo, 1:1 Lyon (1W/1D/3L, 7:10); Real 1:2 Alaves, 5:1 PSV, 2:1 Celta, 3:0 Valencia, 3:2 AEK (4W/0D/1L, 14:6). Real pet uzastopnih gostujućih pobjeda; Sociedad je prije poraza od Seville dobio tri domaća ligaška meča. H2H zadnjih pet: Real 4:1, 4:1, 2:1, 2:0, 4:4. Mbappe je u kadru, Konate i Bellingham izostaju prema izvještajima; Sociedad Aramburu suspendovan, Odriozola, Herrera i Barrenetxea povrijeđeni. Rizik: domaća forma i izostanci Reala, FairXG gol-model niži od tržišne procjene. Sudija Jose Maria Sanchez Martinez (87 mečeva: 4.82 žuta, 25.8 prekršaja, 0.21 crveni po meču); bez dokaza da statistika opravdava korekciju vjerovatnoće pobjede. Službeni početni sastavi još nepotvrđeni.",
+        "origin": "earlier published virtual ticket, imported as partial, not newly verified",
+        "bookmaker": "1xBet",
+        "odds": 1.45,
+        "tip": "2"
+      },
+      "missing": [
+        "Full independently sourced five-market comparison; full dated five-match and H2H records; fresh validation of all fields"
+      ],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02",
+        "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-sociedad-real-madrid-primero-de-los-tres-partidos-seguidos-a-domicilio-02-12-2026",
+        "https://forepitch.com/football/match/real-sociedad-real-madrid-2026-12-02/",
+        "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
+        "https://www.singlebet.net/odds/real-sociedad-vs-real-madrid-2026-12-02-3880841/"
+      ]
+    },
+    {
+      "id": "2026-12-02-02",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "league": "La Liga",
+      "kickoff": "2026-12-02T21:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 71,
+          "2": 13,
+          "X": 15,
+          "3+": 70,
+          "GG": 62
+        },
+        "fairOdds": {
+          "1": 1.4,
+          "2": 7.59,
+          "X": 6.49,
+          "3+": null,
+          "GG": 1.6
+        },
+        "xgTotal": 3.6
+      },
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "text": "FairXG 71% za 1; xG 2.5:1.1. Posljednjih 5 ligaških: Barcelona 5:1 Deportivo, 3:2 Villarreal, 2:1 Atletico, 6:1 Alaves, 1:2 Real (4W/1L, 17:7); Atletico 3:2 Elche, 3:0 Getafe, 1:2 Barcelona, 2:0 Levante, 1:0 Deportivo (4W/1L, 10:4). Barca 4 pobjede u 5 domaćih; Atletico 5 gostujućih pobjeda, ozbiljan rizik; domaći 4.0 postignuta i 1.4 primljena, gost 2.2 i 0.6 u tom uzorku. Barcelona dobila 10 od 13 H2H u FairXG podacima, noviji ligaški duel 2:1. Barcelona bez Fermina, De Jonga, Bernala i Esparta; Balde vraćen u kadar. Atletico bez Sorlotha, Lookmana, Pubilla i Romera prema današnjim izvještajima. Sudija Jose Luis Munuera Montero, 51 meč u FootyPulse uzorku: 4.1 žuta, 25.5 prekršaja i 0.29 penala; ne opravdava samostalnu korekciju 1X2. Rizik: Atletico drugi na tabeli i jak na strani; službeni XI još nije dostupan.",
+        "origin": "earlier published virtual ticket, imported as partial, not newly verified",
+        "bookmaker": "1xBet",
+        "odds": 1.42,
+        "tip": "1"
+      },
+      "missing": [
+        "Full independently sourced five-market comparison; full dated five-match and H2H records; fresh validation of all fields"
+      ],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02",
+        "https://penyes.fcbarcelona.com/en/news/4616648/preview-fc-barcelona-v-atletico-madrid/amp",
+        "https://matchhints.com/match/barcelona-vs-atletico-madrid-prediction-2026-12-02.html",
+        "https://www.barcablaugranes.com/barcelona-la-liga/139518/barcelona-atletico-madrid-la-liga-team-news-match-preview-lineups-prediction",
+        "https://footypulse.org/matches/la-liga/fc-barcelona-vs-atl-tico-madrid-2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-03",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 10,
+          "2": 75,
+          "X": 15,
+          "3+": 67,
+          "GG": 62
+        },
+        "fairOdds": {
+          "1": 10.09,
+          "2": 1.34,
+          "X": 6.54,
+          "3+": null,
+          "GG": 1.61
+        },
+        "xgTotal": 3.5
+      },
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "text": "FairXG 67% za 3+, ukupni xG oko 3.5; 9/10 Dundee i 8/10 Celtic preko 2.5 prema FairXG. Dundee zadnjih 5: 0:2 Aberdeen, 1:2 Hibernian, 0:8 Hearts, 1:2 St Johnstone, 3:1 Kilmarnock; 5:15, 4/5 3+. Celtic 11:7 u zadnjih pet svih takmičenja po FootyPulse; ligaških pet 1:3 Hearts, 4:1 St Mirren, 1:0 Kilmarnock, 0:2 Falkirk, 2:2 Dundee Utd; 3/5 3+. Dundee posljednjih 5 kod kuće 1.6 postignutih i 2.6 primljenih; Celtic posljednjih 5 gostovanja 1.2 i 1.2. H2H posljednjih 6: 50% 3+, posljednji 1:0 za Celtic; to je protivargument. Dundee bez Hallidaya, Robertsona, Walesa i Murraya prema Sports Mole; Celtic bez Baura i Johnstona, Nygren upitan. Rizik: oslabljena napadačka postava i mogući niski rezultat ako Dundee ne doprinese golovima. John Beaton, 4.12 žutih na 76 mečeva od 2023; nema dovoljno dokaza da sudija povećava šansu 3+. Sastavi očekivani, ne potvrđeni.",
+        "origin": "earlier published virtual ticket, imported as partial, not newly verified",
+        "bookmaker": "Betano",
+        "odds": 1.5,
+        "tip": "3+"
+      },
+      "missing": [
+        "Full independently sourced five-market comparison; full dated five-match and H2H records; fresh validation of all fields"
+      ],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02",
+        "https://matchhints.com/match/dundee-vs-celtic-prediction-2026-12-02.html",
+        "https://www.sportsmole.co.uk/football/dundee/preview/dundee-vs-celtic-prediction-team-news-lineups_610220.html",
+        "https://forepitch.com/football/match/dundee-fc-celtic-2026-12-02/",
+        "https://www.glasgowworld.com/sport/football/celtic/how-to-watch-dundee-vs-celtic-tv-channel-live-stream-team-news-referee-and-var-for-premiership-clash-9383411",
+        "https://footypulse.org/matches/premiership/dundee-vs-celtic-2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-04",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T21:15:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 42,
+          "2": 34,
+          "X": 24,
+          "3+": 63,
+          "GG": 65
+        },
+        "fairOdds": {
+          "1": 2.36,
+          "2": 2.96,
+          "X": 4.21,
+          "3+": null,
+          "GG": 1.55
+        },
+        "xgTotal": 3.2
+      },
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "text": "FairXG 63% 3+, xG 3.2 ukupno. Newcastle zadnjih pet ligaških: 1:0 Brighton, 2:2 Arsenal, 1:1 Fulham, 0:1 Everton, 2:0 Palace (6:4, 1/5 3+). United: 0:4 Brentford, 0:4 Liverpool, 4:4 Villa, 0:2 Chelsea, 0:3 Bournemouth (4:17, 4/5 3+). Newcastle domaćih pet 1.2:1.4 po meču; United gostujućih pet 0.8:2.0. Posljednja dva H2H 2:1 Newcastle i 1:0 United; FairXG ukupno 5W/2D/3L za Newcastle od 10. Službeni klupski izvor: Newcastle bez Fernandez-Parda i Joelintona; United bez Balebe, Ugartea, Rashforda, Seska, Maguire suspendovan. Obrambeni izostanci i 17 primljenih podržavaju golove, ali izostanci napadača i slabija Newcastle gol-forma su ozbiljan protivargument; nema dokazano pozitivnog EV pri 1.50 prema FairXG. Sudija Darren England, 29 žutih u 8 mečeva (3.63), bez crvenih, ne daje osnov za dodatni gol-procenat. Službeni XI još nepotvrđen.",
+        "origin": "earlier published virtual ticket, imported as partial, not newly verified",
+        "bookmaker": "Betano",
+        "odds": 1.5,
+        "tip": "3+"
+      },
+      "missing": [
+        "Full independently sourced five-market comparison; full dated five-match and H2H records; fresh validation of all fields"
+      ],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02",
+        "https://www.newcastleunited.com/en/news/how-to-watch-newcastle-united-vs-manchester-united-tv-channel-kick-off-time-and-team-news",
+        "https://www.newcastleunited.com/en/news/match-officials-revealed-for-magpies-premier-league-visit-of-man-united",
+        "https://matchhints.com/match/newcastle-vs-manchester-united-prediction-2026-12-02.html",
+        "https://betman360.com/livescore/1557495/",
+        "https://matchpulsestats.com/en/league/39"
+      ]
+    },
+    {
+      "id": "2026-12-02-05",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 63,
+          "2": 17,
+          "X": 20,
+          "3+": 61,
+          "GG": 61
+        },
+        "fairOdds": {
+          "1": 1.58,
+          "2": 5.96,
+          "X": 5,
+          "3+": null,
+          "GG": 1.64
+        },
+        "xgTotal": 3.1
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-06",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 24,
+          "2": 50,
+          "X": 26,
+          "3+": 47,
+          "GG": 51
+        },
+        "fairOdds": {
+          "1": 4.24,
+          "2": 1.98,
+          "X": 3.84,
+          "3+": null,
+          "GG": 1.95
+        },
+        "xgTotal": 2.5
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-07",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 76,
+          "2": 8,
+          "X": 15,
+          "3+": 61,
+          "GG": 46
+        },
+        "fairOdds": {
+          "1": 1.31,
+          "2": 11.79,
+          "X": 6.6,
+          "3+": null,
+          "GG": 2.17
+        },
+        "xgTotal": 3.1
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-08",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T20:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 60,
+          "2": 18,
+          "X": 21,
+          "3+": 56,
+          "GG": 56
+        },
+        "fairOdds": {
+          "1": 1.65,
+          "2": 5.48,
+          "X": 4.7,
+          "3+": null,
+          "GG": 1.78
+        },
+        "xgTotal": 2.9
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-09",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T21:15:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 50,
+          "2": 25,
+          "X": 25,
+          "3+": 52,
+          "GG": 53
+        },
+        "fairOdds": {
+          "1": 2,
+          "2": 3.97,
+          "X": 4.03,
+          "3+": null,
+          "GG": 1.9
+        },
+        "xgTotal": 2.8
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-10",
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T21:15:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 45,
+          "2": 29,
+          "X": 26,
+          "3+": 52,
+          "GG": 56
+        },
+        "fairOdds": {
+          "1": 2.22,
+          "2": 3.42,
+          "X": 3.9,
+          "3+": null,
+          "GG": 1.79
+        },
+        "xgTotal": 2.8
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-11",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "kickoff": "2026-12-02T21:15:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 24,
+          "2": 51,
+          "X": 25,
+          "3+": 41,
+          "GG": 48
+        },
+        "fairOdds": {
+          "1": 4.19,
+          "2": 1.96,
+          "X": 3.98,
+          "3+": null,
+          "GG": 2.09
+        },
+        "xgTotal": 2.3
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-12",
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 42,
+          "2": 33,
+          "X": 25,
+          "3+": 53,
+          "GG": 57
+        },
+        "fairOdds": {
+          "1": 2.4,
+          "2": 3.01,
+          "X": 3.98,
+          "3+": null,
+          "GG": 1.74
+        },
+        "xgTotal": 2.8
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-13",
+      "home": "Hearts",
+      "away": "Aberdeen",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 63,
+          "2": 17,
+          "X": 20,
+          "3+": 57,
+          "GG": 54
+        },
+        "fairOdds": {
+          "1": 1.59,
+          "2": 5.83,
+          "X": 4.99,
+          "3+": null,
+          "GG": 1.85
+        },
+        "xgTotal": 3
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-14",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 28,
+          "2": 47,
+          "X": 25,
+          "3+": 55,
+          "GG": 59
+        },
+        "fairOdds": {
+          "1": 3.53,
+          "2": 2.15,
+          "X": 4,
+          "3+": null,
+          "GG": 1.7
+        },
+        "xgTotal": 2.9
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-15",
+      "home": "Rangers",
+      "away": "Dundee United",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 80,
+          "2": 8,
+          "X": 12,
+          "3+": 69,
+          "GG": 60
+        },
+        "fairOdds": {
+          "1": 1.26,
+          "2": 12.18,
+          "X": 8.26,
+          "3+": null,
+          "GG": 1.66
+        },
+        "xgTotal": 3.6
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    },
+    {
+      "id": "2026-12-02-16",
+      "home": "St Johnstone",
+      "away": "St Mirren",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-02T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilitiesPercent": {
+          "1": 49,
+          "2": 26,
+          "X": 24,
+          "3+": 50,
+          "GG": 52
+        },
+        "fairOdds": {
+          "1": 2.03,
+          "2": 3.8,
+          "X": 4.11,
+          "3+": null,
+          "GG": 1.92
+        },
+        "xgTotal": 2.7
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://fairxg.com/sport/football",
+        "https://uanalyse.co.uk/football/date/2026-12-02"
+      ]
+    }
+  ],
+  "publication": {
+    "status": "disabled_test",
+    "existingTicketIds": [
+      "2026-12-02-fixevi",
+      "2026-12-02-golovi"
+    ]
+  },
+  "test": {
+    "stage": "first checkpoint",
+    "note": "Real FairXG list; first four previously researched fixtures imported as partial. No publication or debit.",
+    "ledgerShaAtStart": null
+  }
+}
