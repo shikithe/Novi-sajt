@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "timezone": "Europe/Berlin",
+  "mode": "production",
+  "updatedAt": "2026-12-03T09:03:41+01:00",
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "covered",
+      "source": "https://fairxg.com/sport/football",
+      "matchCount": 1,
+      "notes": "FairXG aggregate and general schedule"
+    },
+    {
+      "league": "Bundesliga",
+      "status": "no_matches",
+      "source": "https://fairxg.com/sport/football",
+      "matchCount": 0,
+      "notes": "FairXG aggregate and general schedule"
+    },
+    {
+      "league": "La Liga",
+      "status": "no_matches",
+      "source": "https://fairxg.com/sport/football",
+      "matchCount": 0,
+      "notes": "FairXG aggregate and general schedule"
+    },
+    {
+      "league": "Serie A",
+      "status": "no_matches",
+      "source": "https://fairxg.com/sport/football",
+      "matchCount": 0,
+      "notes": "FairXG aggregate and general schedule"
+    },
+    {
+      "league": "Ligue 1",
+      "status": "no_matches",
+      "source": "https://fairxg.com/sport/football",
+      "matchCount": 0,
+      "notes": "FairXG aggregate and general schedule"
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "no_matches",
+      "source": "https://fairxg.com/sport/football",
+      "matchCount": 0,
+      "notes": "FairXG aggregate and general schedule"
+    },
+    {
+      "league": "Eredivisie",
+      "status": "no_matches",
+      "source": "https://fairxg.com/sport/football",
+      "matchCount": 0,
+      "notes": "FairXG aggregate and general schedule"
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-03/?tz=1",
+      "matchCount": null,
+      "notes": "FairXG league absent; general schedule has no match but official league verification outstanding"
+    },
+    {
+      "league": "Niké liga",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-03/?tz=1",
+      "matchCount": null,
+      "notes": "FairXG league absent; general schedule has no match but official league verification outstanding"
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-03/?tz=1",
+      "matchCount": null,
+      "notes": "FairXG league absent; general schedule has no match but official league verification outstanding"
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-03/?tz=1",
+      "matchCount": null,
+      "notes": "FairXG league absent; general schedule has no match but official league verification outstanding"
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-03/?tz=1",
+      "matchCount": null,
+      "notes": "FairXG league absent; general schedule has no match but official league verification outstanding"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "2026-12-03-tottenham-fulham",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "league": "Premier League",
+      "kickoff": "2026-12-03T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football/match/tottenham-vs-fulham",
+        "probabilities": {
+          "1": 57,
+          "2": 19,
+          "X": 23,
+          "3+": 47,
+          "GG": 50
+        },
+        "fairOdds": {
+          "1": 1.75,
+          "2": 5.17,
+          "X": 4.26,
+          "3+": 2.12,
+          "GG": 1.99
+        },
+        "xg": {
+          "home": 1.58,
+          "away": 0.99
+        },
+        "checkedAt": "2026-12-03T09:03:41+01:00"
+      },
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "checkedAt": "2026-12-03T09:03:41+01:00",
+        "form": "FairXG last five league games Tottenham WWLWW, Fulham WDDDL (oldest first); Tottenham 5 wins in last 6 league games. Last ten league games 3+ 2/10 and 3/10; GG 3/10 and 7/10 respectively.",
+        "h2h": "FairXG last eight Tottenham 3W 1D 4L; Sports Mole reports three consecutive losses against Fulham.",
+        "rest": "Both last league matches 29 November, four calendar days.",
+        "injuries": "Premier League published Fulham preview 2 Dec: Tottenham Maddison assessed, Tosin and Bergvall possible returns; Savio, Mudryk, Tel, Simons, Odobert out. Fulham Bobb, Lecomte, Andersen, Smith Rowe injured. No official starting XI yet.",
+        "odds": {
+          "bookmaker": "bet365",
+          "source": "https://blog.statsbench.com/tottenham-hotspur-vs-fulham-prediction-props-2026-12-03/",
+          "published": "2026-12-02",
+          "decimal": {
+            "1": 1.7518796992481203,
+            "2": 4.75,
+            "3+": 1.8
+          },
+          "quoteTime": null
+        },
+        "arguments": "Home form and home advantage support 1, but attacking absences and recent H2H weaken confidence. Draw plausible given Fulham recent draws and 1-1 modal score. Away win supported by H2H but weaker current form. 3+ opposed by low recent frequency and model 47%. GG mixed: Fulham 7/10, Spurs 3/10."
+      },
+      "missing": [
+        "five individual results and opponents for both teams",
+        "home/away split",
+        "referee",
+        "full H2H",
+        "bookmaker X and GG and exact quote timestamp",
+        "official lineups",
+        "official schedules for five leagues"
+      ],
+      "sources": [
+        "https://fairxg.com/sport/football/match/tottenham-vs-fulham",
+        "https://www.livescore.mobi/football/2026-12-03/?tz=1",
+        "https://www.premierleague.com/es/news/4778730/matchday-preview-spurs",
+        "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-fulham-prediction-team-news-lineups_610267.html",
+        "https://blog.statsbench.com/tottenham-hotspur-vs-fulham-prediction-props-2026-12-03/"
+      ]
+    }
+  ],
+  "publication": {
+    "status": "pending"
+  }
+}
