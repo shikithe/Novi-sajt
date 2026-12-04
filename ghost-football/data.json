@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T20:17:13.102Z",
+  "updatedAt": "2026-12-04T20:18:15.515Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -755,8 +755,8 @@
             "awayId": "160"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "32'",
-          "updatedAt": "2026-12-04T20:17:13.102Z"
+          "clock": "33'",
+          "updatedAt": "2026-12-04T20:18:15.515Z"
         },
         {
           "home": "Bologna",
@@ -913,9 +913,9 @@
             "https://sporting.pt/noticias/paulo-fonseca-a-ambicao-de-vencer-cada-jogo-nao-diminui",
             "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
           ],
-          "status": "scheduled",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "live",
+          "homeScore": 0,
+          "awayScore": 0,
           "espn": {
             "league": "por.1",
             "eventId": "401885376",
@@ -923,8 +923,8 @@
             "awayId": "552"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "0'",
-          "updatedAt": "2026-12-04T20:16:10.541Z"
+          "clock": "1'",
+          "updatedAt": "2026-12-04T20:18:15.515Z"
         }
       ]
     }
