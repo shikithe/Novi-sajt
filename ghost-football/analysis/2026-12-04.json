@@ -359,22 +359,57 @@
       "league": "Primeira Liga",
       "kickoff": "2026-12-04T21:15:00+01:00",
       "fairxg": {
-        "source": null,
-        "probabilities": null,
-        "fairOdds": null,
-        "xg": null,
-        "checkedAt": "2026-12-04T09:56:12+01:00"
+        "source": "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+        "probabilities": {
+          "1": 86,
+          "2": 4,
+          "X": 9,
+          "3+": 64,
+          "GG": 50
+        },
+        "fairOdds": {
+          "1": 1.16,
+          "2": 22.52,
+          "X": 10.68,
+          "3+": null,
+          "GG": 2.02
+        },
+        "xg": 3.3,
+        "checkedAt": "2026-12-04T14:28:18+01:00"
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "summary": "Ligaških pet Sporting 29.11 Porto 0:2, 7.11 Moreirense 1:0, 30.10 Casa Pia 2:0, 25.10 Academico Viseu 1:2, 9.10 Braga 3:1 (3W2L 7:5, 3+ 2/5, GG 2/5). Maritimo 27.11 Nacional 1:2, 1.11 Santa Clara 0:2, 23.10 Vitoria 0:5, 10.10 Porto 1:2, 19.9 Gil Vicente 1:1 (1D4L 3:12, 3+ 3/5 GG 3/5). Sporting domaćih 5 prosjek 1.8:1; Maritimo gostujućih 5 1:2.4. H2H drugi izvor 4/6 Sporting pobjeda, zadnji 2:1. Novi trener Fonseca, dodatni kup 4:0 i CL 2:2 United potvrđuju da ligaška petorka nije all-comp. Sporting Ioannidis vjerovatno out, Nuno Santos povratak treningu; Maritimo Correia i Guzzo suspendovani, Yellu upitan. 1: velika razlika kvaliteta/niska cijena; X: novi trener/loša forma gosta; 2: moguće iznenađenje/4 poraza; 3+: slaba gostujuća odbrana i suspenzije/2 od 5 Sporting ligaških; GG: gost ima 3/5 GG/napad slab. Radna procjena 85/10/5/67/49%. MatchHints 1.17/7/13/1.43/2.01, drugi model CompactStats 61% 3+. Nedostaju potpuni all-comp rezultati i svježa kvota.",
+        "checkedAt": "2026-12-04T14:28:18+01:00",
+        "subjectiveProbabilities": {
+          "1": 85,
+          "2": 5,
+          "X": 10,
+          "3+": 67,
+          "GG": 49
+        },
+        "aggregatorOdds": {
+          "1": 1.17,
+          "2": 13,
+          "X": 7,
+          "3+": 1.43,
+          "GG": 2.01
+        },
+        "oddsNote": "aggregator snapshot, not refreshed for publication"
+      },
       "missing": [
-        "individual analysis",
-        "verified bookmaker odds",
-        "FairXG data"
+        "all competitions last five verified",
+        "referee",
+        "fresh selected odds"
       ],
       "sources": [
-        "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+        "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+        "https://matchhints.com/match/sporting-cp-vs-maritimo-prediction-2026-12-04.html",
+        "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-maritimo-prediction-team-news-lineups_610338.html",
+        "https://compactstats.com/match/2026-12-04/sporting-cp-v-maritimo/",
+        "https://mygoal90.com/en/analysis/2026-12-04"
       ]
     },
     {
