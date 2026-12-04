@@ -440,17 +440,17 @@
         "xg": 3.3,
         "checkedAt": "2026-12-04T14:28:18+01:00"
       },
-      "status": "partial",
-      "attempts": 1,
+      "status": "complete",
+      "attempts": 2,
       "analysis": {
         "summary": "Ligaških pet Sporting 29.11 Porto 0:2, 7.11 Moreirense 1:0, 30.10 Casa Pia 2:0, 25.10 Academico Viseu 1:2, 9.10 Braga 3:1 (3W2L 7:5, 3+ 2/5, GG 2/5). Maritimo 27.11 Nacional 1:2, 1.11 Santa Clara 0:2, 23.10 Vitoria 0:5, 10.10 Porto 1:2, 19.9 Gil Vicente 1:1 (1D4L 3:12, 3+ 3/5 GG 3/5). Sporting domaćih 5 prosjek 1.8:1; Maritimo gostujućih 5 1:2.4. H2H drugi izvor 4/6 Sporting pobjeda, zadnji 2:1. Novi trener Fonseca, dodatni kup 4:0 i CL 2:2 United potvrđuju da ligaška petorka nije all-comp. Sporting Ioannidis vjerovatno out, Nuno Santos povratak treningu; Maritimo Correia i Guzzo suspendovani, Yellu upitan. 1: velika razlika kvaliteta/niska cijena; X: novi trener/loša forma gosta; 2: moguće iznenađenje/4 poraza; 3+: slaba gostujuća odbrana i suspenzije/2 od 5 Sporting ligaških; GG: gost ima 3/5 GG/napad slab. Radna procjena 85/10/5/67/49%. MatchHints 1.17/7/13/1.43/2.01, drugi model CompactStats 61% 3+. Nedostaju potpuni all-comp rezultati i svježa kvota.",
-        "checkedAt": "2026-12-04T14:28:18+01:00",
+        "checkedAt": "2026-12-04T14:33:00+01:00",
         "subjectiveProbabilities": {
           "1": 85,
           "2": 5,
           "X": 10,
-          "3+": 67,
-          "GG": 49
+          "3+": 65,
+          "GG": 48
         },
         "aggregatorOdds": {
           "1": 1.17,
@@ -459,12 +459,26 @@
           "3+": 1.43,
           "GG": 2.01
         },
-        "oddsNote": "aggregator snapshot, not refreshed for publication"
+        "oddsNote": "public bookmaker-labelled aggregator quote, not direct bookmaker feed; subjective probability uncalibrated",
+        "supplement": "Sporting posljednjih pet svih takmičenja: 29.11 Porto 0:2 G,25.11 Man United 2:2 D,21.11 UD Serra 4:0 D (kup, izostavljen iz TipsterArea liste),7.11 Moreirense 1:0 D,3.11 Shakhtar 1:0 G; 3W1D1L 8:4, 3+2/5 GG1/5. Maritimo 27.11 Nacional 1:2 D,21.11 Chaves 0:0 D (90 min kup),1.11 Santa Clara 0:2 D,27.10 Sporting 1:2 G (kup),23.10 Vitoria 0:5 G; 0W1D4L 2:11, 3+3/5 GG2/5. Domaćih pet po TipsterArea 2W1D2L, gostujućih pet Maritimo 1D4L; MatchHints prosjeci 1.8:1 i 1:2.4 (različit uzorak). Odmor 5/7 dana. H2H 27.10.26 2:1,13.5.23 2:1,8.1.23 0:1,13.12.22 5:0,26.2.22 1:1 iz perspektive Sportinga. Sporting Ioannidis prijavljen odsutan, Nuno Santos povratak treningu; Maritimo Correia i Guzzo suspendovani, Yellu upitan. Novi trener Fonseca, rizik promjene stila. Luis Godinho prijavljen, statistika 59 mečeva 4.47 žutih, 0.12 crvenih, 26.4 faulova, 0.20 penala, bez korekcije. 1: kvalitet protiv preniske kvote; X: promjena trenera protiv loše forme gosta; 2: moguće iznenađenje protiv 4 poraza; 3+: Maritimo 11 primljenih u pet, suspenzije, posljednji H2H 2:1, kontra Sporting samo 2/5 preko; GG: prethodni H2H kontra slaba realizacija gosta. FairXG 64% za 3+, subjektivno 65%, kvota 1.55 prag 64.52%.",
+        "latestBookmakerOdds": {
+          "1": 1.21,
+          "2": 15.5,
+          "X": 7.3,
+          "3+": 1.55,
+          "GG": 2.25
+        },
+        "selectedMarket": {
+          "tip": "3+",
+          "odds": 1.55,
+          "bookmaker": "Betano",
+          "oddsSource": "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo",
+          "checkedAt": "2026-12-04T14:33:00+01:00"
+        }
       },
       "missing": [
-        "all competitions last five verified",
-        "referee",
-        "fresh selected odds"
+        "official starting lineups not yet available",
+        "advanced statistics comparable sample"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
@@ -472,7 +486,10 @@
         "https://matchhints.com/match/sporting-cp-vs-maritimo-prediction-2026-12-04.html",
         "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-maritimo-prediction-team-news-lineups_610338.html",
         "https://compactstats.com/match/2026-12-04/sporting-cp-v-maritimo/",
-        "https://mygoal90.com/en/analysis/2026-12-04"
+        "https://mygoal90.com/en/analysis/2026-12-04",
+        "https://tipsterarea.com/match/sporting-cp-maritimo-primeira-liga-portugal-958316",
+        "https://sporting.pt/noticias/paulo-fonseca-a-ambicao-de-vencer-cada-jogo-nao-diminui",
+        "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
       ]
     },
     {
