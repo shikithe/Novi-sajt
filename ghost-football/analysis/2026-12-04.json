@@ -276,15 +276,15 @@
         "xg": 3,
         "checkedAt": "2026-12-04T09:56:12+01:00"
       },
-      "status": "partial",
-      "attempts": 1,
+      "status": "complete",
+      "attempts": 2,
       "analysis": {
         "summary": "Ligaških pet Toulouse: 29.11 Rennes 3:2, 21.11 Lens 1:1, 6.11 Strasbourg 3:1, 1.11 Marseille 0:2, 25.10 Troyes 0:0 (2W2D1L 7:6, 3+ 2/5, GG 3/5). PSG: 28.11 Lorient 2:0, 21.11 Nice 3:2, 7.11 Troyes 1:0, 30.10 Le Havre 5:1, 26.10 Lyon 2:0 (5W, 13:3, 3+ 2/5, GG 2/5). Toulouse domaćih pet 3W1D1L; PSG gostujućih pet 5W, posljednjih šest ligaških gostovanja 5/6 3+ i GG. H2H PSG dobio zadnja četiri, 3:1 03.04.2026. PSG bez Douéa, Kvaratskhelije i Ruiza, Toulouse bez kapitena Nicolaisena; predviđeno 4-4-2 protiv 4-3-3. Mathieu Vernice prema Referee Observer. 1: domaća forma/PSG kvalitet; X: kompaktan domaćin/PSG gostujući niz; 2: kvalitet i niz/izostanci; 3+: gostujući trend/izostanci napadača; GG: Toulouse domaća forma/PSG čiste mreže. Radna subjektivna procjena 16/21/63/60/57%, raspon neizvjesnosti visok; nije kalibrisana. MatchHints kvote 5.95/4.85/1.47/1.44/1.54; Bookie Verdict 6.11/5.03/1.53/1.47/1.57, agregatorski snapshot. Nedostaje potvrda svih takmičenja i svježa odabrana kvota.",
-        "checkedAt": "2026-12-04T14:28:18+01:00",
+        "checkedAt": "2026-12-04T14:33:00+01:00",
         "subjectiveProbabilities": {
           "1": 16,
-          "2": 63,
-          "X": 21,
+          "2": 64,
+          "X": 20,
           "3+": 60,
           "GG": 57
         },
@@ -295,12 +295,27 @@
           "3+": 1.44,
           "GG": 1.54
         },
-        "oddsNote": "aggregator snapshot, not refreshed for publication"
+        "oddsNote": "public bookmaker-labelled aggregator quote, not direct bookmaker feed; subjective probability uncalibrated",
+        "supplement": "Svih pet Toulouse: 29.11 Rennes 3:2 D,21.11 Lens 1:1 G,6.11 Strasbourg 3:1 D,1.11 Marseille 0:2 G,25.10 Troyes 0:0 D; 2W2D1L 7:6 3+2/5 GG3/5. PSG: 28.11 Lorient 2:0 D,25.11 Roma 2:2 D,21.11 Nice 3:2 G,7.11 Troyes 1:0 D,3.11 Villarreal 6:0 G; 4W1D 14:4 3+3/5 GG2/5. Toulouse domaćih pet 3W1D1L; PSG gostujućih pet 5W, ligaški uzorak 5/6 3+ i GG. Odmor 5/6 dana. PSG dobio zadnja četiri H2H, zadnji 3:1 3.4.2026. PSG bez Douéa,Kvaratskhelije,Ruiza, Mendes povratak u kadar; Toulouse Nicolaisen i Messali nedostupni prema izvještajima. Sastavi nisu službeni. Sudija Vernice, puni statistički uzorak nije potvrđen. 1: domaća forma ali razlika kvaliteta; X: kompaktan domaćin ali PSG niz; 2: PSG gostovanja, 14 golova u pet i H2H, kontra izostanci i dobra forma domaćina; 3+: gostujući trend, kontra odsutni napadači; GG: domaća forma, kontra PSG čiste mreže. FairXG 70% za 2, subjektivno 64%, kvota 1.45 zahtijeva 69%; nema jasnog value po konzervativnoj procjeni.",
+        "latestBookmakerOdds": {
+          "1": 6.5,
+          "2": 1.45,
+          "X": 4.75,
+          "3+": null,
+          "GG": 1.57
+        },
+        "selectedMarket": {
+          "tip": "2",
+          "odds": 1.45,
+          "bookmaker": "bet365",
+          "oddsSource": "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/",
+          "checkedAt": "2026-12-04T14:33:00+01:00"
+        }
       },
       "missing": [
-        "all competitions last five verified",
-        "fresh selected odds",
-        "referee sample"
+        "referee full sample",
+        "official starting lineups not yet available",
+        "fresh over 2.5 quote unavailable in selected odds source"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
@@ -311,7 +326,11 @@
         "https://ligue1.com/fr/articles/l1_article_6159-",
         "https://www.referee.observer/match/78191",
         "https://footballedgeuk.co.uk/board/2026-12-04/toulouse-v-paris-saint-germain/",
-        "https://match.bookieverdict.com/ligue-1/toulouse-vs-paris-saint-germain-prediction-04-12-2026-1552844"
+        "https://match.bookieverdict.com/ligue-1/toulouse-vs-paris-saint-germain-prediction-04-12-2026-1552844",
+        "https://www.fotmob.com/en/matches/paris-saint-germain-vs-toulouse/38kq0z",
+        "https://www.psg.fr/en/content/paris-squad-for-toulouse-clash-psg-ligue-1-2026-2027",
+        "https://www.toulousefc.com/play/blog/2026/12/le-groupe-toulousain-pour-tefece-psg-13eme-journee-de-ligue-1-mcdonald-s",
+        "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/"
       ]
     },
     {
