@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "timezone": "Europe/Berlin",
   "mode": "production",
-  "updatedAt": "2026-12-04T12:55:29+01:00",
+  "updatedAt": "2026-12-04T14:28:18+01:00",
   "coverage": [
     {
       "league": "Premier League",
@@ -254,16 +254,42 @@
         "xg": 3,
         "checkedAt": "2026-12-04T09:56:12+01:00"
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "summary": "Ligaških pet Toulouse: 29.11 Rennes 3:2, 21.11 Lens 1:1, 6.11 Strasbourg 3:1, 1.11 Marseille 0:2, 25.10 Troyes 0:0 (2W2D1L 7:6, 3+ 2/5, GG 3/5). PSG: 28.11 Lorient 2:0, 21.11 Nice 3:2, 7.11 Troyes 1:0, 30.10 Le Havre 5:1, 26.10 Lyon 2:0 (5W, 13:3, 3+ 2/5, GG 2/5). Toulouse domaćih pet 3W1D1L; PSG gostujućih pet 5W, posljednjih šest ligaških gostovanja 5/6 3+ i GG. H2H PSG dobio zadnja četiri, 3:1 03.04.2026. PSG bez Douéa, Kvaratskhelije i Ruiza, Toulouse bez kapitena Nicolaisena; predviđeno 4-4-2 protiv 4-3-3. Mathieu Vernice prema Referee Observer. 1: domaća forma/PSG kvalitet; X: kompaktan domaćin/PSG gostujući niz; 2: kvalitet i niz/izostanci; 3+: gostujući trend/izostanci napadača; GG: Toulouse domaća forma/PSG čiste mreže. Radna subjektivna procjena 16/21/63/60/57%, raspon neizvjesnosti visok; nije kalibrisana. MatchHints kvote 5.95/4.85/1.47/1.44/1.54; Bookie Verdict 6.11/5.03/1.53/1.47/1.57, agregatorski snapshot. Nedostaje potvrda svih takmičenja i svježa odabrana kvota.",
+        "checkedAt": "2026-12-04T14:28:18+01:00",
+        "subjectiveProbabilities": {
+          "1": 16,
+          "2": 63,
+          "X": 21,
+          "3+": 60,
+          "GG": 57
+        },
+        "aggregatorOdds": {
+          "1": 5.95,
+          "2": 1.47,
+          "X": 4.85,
+          "3+": 1.44,
+          "GG": 1.54
+        },
+        "oddsNote": "aggregator snapshot, not refreshed for publication"
+      },
       "missing": [
-        "individual analysis",
-        "verified bookmaker odds"
+        "all competitions last five verified",
+        "fresh selected odds",
+        "referee sample"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://matchhints.com/match/toulouse-vs-paris-saint-germain-prediction-2026-12-04.html",
+        "https://www.psg.fr/content/point-medical-avant-toulouse-psg-ligue-1-2026-2027",
+        "https://www.culturepsg.com/fr/news/match/les-compositions-de-toulouse-psg-selon-la-presse/61765",
+        "https://ligue1.com/fr/articles/l1_article_6159-",
+        "https://www.referee.observer/match/78191",
+        "https://footballedgeuk.co.uk/board/2026-12-04/toulouse-v-paris-saint-germain/",
+        "https://match.bookieverdict.com/ligue-1/toulouse-vs-paris-saint-germain-prediction-04-12-2026-1552844"
       ]
     },
     {
