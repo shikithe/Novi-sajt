@@ -224,21 +224,41 @@
         "xg": 2.7,
         "checkedAt": "2026-12-04T09:56:12+01:00"
       },
-      "status": "partial",
-      "attempts": 1,
+      "status": "complete",
+      "attempts": 2,
       "analysis": {
-        "checkedAt": "2026-12-04T12:55:29+01:00",
-        "summary": "Official Serie A: Roma unbeaten, five consecutive league wins, Bologna unbeaten six league games (4W2D), home 1W3D with six points. Bologna last five league results: 27 Nov Venezia 0:0, 22 Nov Udinese 1:1, 7 Nov Parma 2:1, 31 Oct Monza 2:1, 28 Oct Milan 4:2 (3W2D, 9:5, over 3/5, GG 4/5). Roma 33 points vs Bologna 19, European results PSG 2:2 and Man United 2:3 reported, full dated five not confirmed. H2H sources conflict on March European return score; April 25 Bologna 0:2 Roma corroborated. Bologna Holm, Enem, El Azzouzi, De Silvestri reported out; Miranda possible return. Roma Rensch and Pellegrini out, Malen doubtful, Kone illness. Marcenaro reported by Repubblica; Pitchlab 10 games, 4 yellow/game, 2 reds, 1 penalty; Stats to Bucks 23.46 fouls/game different sample. No causal adjustment. 1: Bologna unbeaten run vs weak home points; X: hosts resilient vs Roma winning streak; 2: Roma quality vs Malen uncertainty; 3+: Bologna recent 3/5 vs low scoring latest two; GG: Bologna 4/5 vs Roma clean sheet in latest league H2H. FairXG 18/23/58/51/54, xG 2.7. Stats to Bucks lists 4.75/3.80/1.70 and GG yes 1.75, bookmaker unidentified, not verified for publication."
+        "checkedAt": "2026-12-04T14:33:00+01:00",
+        "summary": "Official Serie A: Roma unbeaten, five consecutive league wins, Bologna unbeaten six league games (4W2D), home 1W3D with six points. Bologna last five league results: 27 Nov Venezia 0:0, 22 Nov Udinese 1:1, 7 Nov Parma 2:1, 31 Oct Monza 2:1, 28 Oct Milan 4:2 (3W2D, 9:5, over 3/5, GG 4/5). Roma 33 points vs Bologna 19, European results PSG 2:2 and Man United 2:3 reported, full dated five not confirmed. H2H sources conflict on March European return score; April 25 Bologna 0:2 Roma corroborated. Bologna Holm, Enem, El Azzouzi, De Silvestri reported out; Miranda possible return. Roma Rensch and Pellegrini out, Malen doubtful, Kone illness. Marcenaro reported by Repubblica; Pitchlab 10 games, 4 yellow/game, 2 reds, 1 penalty; Stats to Bucks 23.46 fouls/game different sample. No causal adjustment. 1: Bologna unbeaten run vs weak home points; X: hosts resilient vs Roma winning streak; 2: Roma quality vs Malen uncertainty; 3+: Bologna recent 3/5 vs low scoring latest two; GG: Bologna 4/5 vs Roma clean sheet in latest league H2H. FairXG 18/23/58/51/54, xG 2.7. Stats to Bucks lists 4.75/3.80/1.70 and GG yes 1.75, bookmaker unidentified, not verified for publication.",
+        "supplement": "Bologna zadnjih pet: 27.11 Venezia 0:0 G,22.11 Udinese 1:1 D,7.11 Parma 2:1 G,31.10 Monza 2:1 D,28.10 Milan 4:2 G; 3W2D 9:5 3+3/5 GG4/5. Roma: 29.11 Monza 4:0 D,25.11 PSG 2:2 G,21.11 Parma 5:1 G,7.11 Sassuolo 3:0 D,3.11 Man United 2:3 G; 3W1D1L 16:6, 3+5/5 GG3/5. Bologna domaćih pet 1W3D1L, prosjek 1.4:1.6; Roma pet ligaških gostovanja 3W2D 3:1.2, sedam pobjeda u devet gostovanja prema preview. Odmor 7/5 dana. H2H zadnji ligaški Bologna 0:2 Roma 25.4.2026; neusklađene starije rezultate ne koristim. Bologna Holm,Enem,El Azzouzi,De Silvestri,Happonen prijavljeni odsutni, Miranda povratak. Roma službeni spisak 3.12 uključuje Malena i Konea, ranije upitni, nije garancija starta; Rensch i Pellegrini nisu u spisku. Sudija Marcenaro, prethodni uzorak 10 mečeva/4 žuta prosječno; bez kauzalne korekcije. 1: Bologna niz protiv slabijeg domaćeg učinka; X: Bologna otporna protiv Roma napadačke forme; 2: 16 golova, ligaški niz, gostujuća forma, kontra Bologna šest ligaških bez poraza; 3+: Roma 5/5 kontra Bologna zadnja dva ispod; GG: Bologna 4/5 kontra Roma čiste mreže. FairXG 58% za 2, subjektivno 59%, 1.82 prag 54.95%.",
+        "subjectiveProbabilities": {
+          "1": 18,
+          "2": 59,
+          "X": 23,
+          "3+": 55,
+          "GG": 54
+        },
+        "latestBookmakerOdds": {
+          "1": 4.7,
+          "2": 1.82,
+          "X": 3.9,
+          "3+": null,
+          "GG": null
+        },
+        "selectedMarket": {
+          "tip": "2",
+          "odds": 1.82,
+          "bookmaker": "SportyBet",
+          "oddsSource": "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04",
+          "checkedAt": "2026-12-04T14:33:00+01:00"
+        },
+        "oddsNote": "public bookmaker-labelled aggregator quote, not direct bookmaker feed; subjective probability uncalibrated"
       },
       "missing": [
-        "Roma dated last five all competitions",
-        "full home/away sample",
-        "reconciled H2H",
         "team xG/xGA",
-        "official referee appointment",
-        "verified bookmaker odds all markets",
-        "independent probability estimates",
-        "confirmed lineups"
+        "older H2H conflict",
+        "official referee source and full stats",
+        "official starting lineups not yet available",
+        "fresh 3+ and GG quotes unavailable in selected source"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
@@ -248,7 +268,9 @@
         "https://football-fixtures.co.uk/match/bologna-vs-as-roma-2026-12-04",
         "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-roma-prediction-team-news-lineups_610339.html",
         "https://www.statstobucks.com/match/bologna-vs-roma-2026-12-04",
-        "https://www.repubblica.it/en/sport/football/2026/12/04/news/bologna_v_roma_where_to_watch_it_live_on_tv_and_via_streaming_probable_line-ups-425770543/"
+        "https://www.repubblica.it/en/sport/football/2026/12/04/news/bologna_v_roma_where_to_watch_it_live_on_tv_and_via_streaming_probable_line-ups-425770543/",
+        "https://www.asroma.com/en/news/76326/the-giallorossi-squad-for-bologna-v-roma",
+        "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04"
       ]
     },
     {
