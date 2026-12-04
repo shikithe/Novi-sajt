@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "timezone": "Europe/Berlin",
   "mode": "production",
-  "updatedAt": "2026-12-04T12:00:00+01:00",
+  "updatedAt": "2026-12-04T12:55:29+01:00",
   "coverage": [
     {
       "league": "Premier League",
@@ -202,16 +202,31 @@
         "xg": 2.7,
         "checkedAt": "2026-12-04T09:56:12+01:00"
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "checkedAt": "2026-12-04T12:55:29+01:00",
+        "summary": "Official Serie A: Roma unbeaten, five consecutive league wins, Bologna unbeaten six league games (4W2D), home 1W3D with six points. Bologna last five league results: 27 Nov Venezia 0:0, 22 Nov Udinese 1:1, 7 Nov Parma 2:1, 31 Oct Monza 2:1, 28 Oct Milan 4:2 (3W2D, 9:5, over 3/5, GG 4/5). Roma 33 points vs Bologna 19, European results PSG 2:2 and Man United 2:3 reported, full dated five not confirmed. H2H sources conflict on March European return score; April 25 Bologna 0:2 Roma corroborated. Bologna Holm, Enem, El Azzouzi, De Silvestri reported out; Miranda possible return. Roma Rensch and Pellegrini out, Malen doubtful, Kone illness. Marcenaro reported by Repubblica; Pitchlab 10 games, 4 yellow/game, 2 reds, 1 penalty; Stats to Bucks 23.46 fouls/game different sample. No causal adjustment. 1: Bologna unbeaten run vs weak home points; X: hosts resilient vs Roma winning streak; 2: Roma quality vs Malen uncertainty; 3+: Bologna recent 3/5 vs low scoring latest two; GG: Bologna 4/5 vs Roma clean sheet in latest league H2H. FairXG 18/23/58/51/54, xG 2.7. Stats to Bucks lists 4.75/3.80/1.70 and GG yes 1.75, bookmaker unidentified, not verified for publication."
+      },
       "missing": [
-        "individual analysis",
-        "verified bookmaker odds"
+        "Roma dated last five all competitions",
+        "full home/away sample",
+        "reconciled H2H",
+        "team xG/xGA",
+        "official referee appointment",
+        "verified bookmaker odds all markets",
+        "independent probability estimates",
+        "confirmed lineups"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top",
+        "https://pitchlabstats.com/match/2026-12-04-bologna-roma",
+        "https://football-fixtures.co.uk/match/bologna-vs-as-roma-2026-12-04",
+        "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-roma-prediction-team-news-lineups_610339.html",
+        "https://www.statstobucks.com/match/bologna-vs-roma-2026-12-04",
+        "https://www.repubblica.it/en/sport/football/2026/12/04/news/bologna_v_roma_where_to_watch_it_live_on_tv_and_via_streaming_probable_line-ups-425770543/"
       ]
     },
     {
