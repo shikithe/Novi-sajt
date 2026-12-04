@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "timezone": "Europe/Berlin",
   "mode": "production",
-  "updatedAt": "2026-12-04T14:33:00+01:00",
+  "updatedAt": "2026-12-04T14:37:40+01:00",
   "coverage": [
     {
       "league": "Premier League",
@@ -616,6 +616,22 @@
     }
   ],
   "publication": {
-    "status": "pending"
+    "status": "published",
+    "publishedAt": "2026-12-04T14:36:20+01:00",
+    "verifiedAt": "2026-12-04T14:37:40+01:00",
+    "commit": "db59df12dff7cedb8494bd2f6a502ca8835eb6ad",
+    "ticketIds": [
+      "2026-12-04-fixevi",
+      "2026-12-04-golovi"
+    ],
+    "bankBasis": 9329.62,
+    "stakes": {
+      "Fixevi": 606.42,
+      "Golovi": 326.54
+    },
+    "complete": 4,
+    "total": 8,
+    "mode": "reserve",
+    "note": "Both tickets verified by rereading actual IDs, picks, stakes and odds. Initial byte comparison failed after concurrent live ledger update; subsequent field verification passed. Public page not yet verified."
   }
 }
