@@ -1,0 +1,56 @@
+[
+  {
+    "ticketId": "2026-11-30-golovi",
+    "home": "Benfica",
+    "away": "Famalicão",
+    "kickoff": "2026-11-30T21:15:00+01:00",
+    "status": "final",
+    "homeScore": 4,
+    "awayScore": 0,
+    "source": "https://www.fcfamalicao.pt/noticias/resultado-pesado/",
+    "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261130&limit=100",
+    "checkedAt": "2026-12-04T22:03:58.232537+00:00",
+    "espn": {
+      "league": "por.1",
+      "eventId": "401885386",
+      "homeId": "1929",
+      "awayId": "12698"
+    }
+  },
+  {
+    "ticketId": "2026-12-04-golovi",
+    "home": "Telstar",
+    "away": "Groningen",
+    "kickoff": "2026-12-04T20:00:00+01:00",
+    "status": "final",
+    "homeScore": 1,
+    "awayScore": 1,
+    "source": "https://www.espn.com/soccer/match/_/gameId/401875522",
+    "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261204&limit=100",
+    "checkedAt": "2026-12-04T22:03:58.230666+00:00",
+    "espn": {
+      "league": "ned.1",
+      "eventId": "401875522",
+      "homeId": "3735",
+      "awayId": "145"
+    }
+  },
+  {
+    "ticketId": "2026-12-04-fixevi",
+    "home": "Bologna",
+    "away": "Roma",
+    "kickoff": "2026-12-04T20:45:00+01:00",
+    "status": "final",
+    "homeScore": 1,
+    "awayScore": 0,
+    "source": "https://www.espn.com/soccer/match/_/gameId/401874984",
+    "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261204&limit=100",
+    "checkedAt": "2026-12-04T22:03:58.202942+00:00",
+    "espn": {
+      "league": "ita.1",
+      "eventId": "401874984",
+      "homeId": "107",
+      "awayId": "104"
+    }
+  }
+]

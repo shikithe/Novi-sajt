@@ -1,0 +1,291 @@
+{
+  "2026-12-04-bayern-munchen-sc-paderborn-07": {
+    "identity": {
+      "source": "https://datencenter.dfb.de/matches/fc-bayern-muenchen-sc-paderborn-07-2419453/liveticker"
+    },
+    "history": {
+      "home": [
+        {
+          "date": "2026-12-01",
+          "opponent": "Hertha BSC",
+          "venue": "home",
+          "gf": 6,
+          "ga": 1,
+          "competition": "DFB-Pokal",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "Hamburger SV",
+          "venue": "away",
+          "gf": 0,
+          "ga": 0,
+          "competition": "Bundesliga",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "Lille",
+          "venue": "away",
+          "gf": 1,
+          "ga": 2,
+          "competition": "UEFA Champions League",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-11-20",
+          "opponent": "Köln",
+          "venue": "home",
+          "gf": 1,
+          "ga": 1,
+          "competition": "Bundesliga",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Mainz",
+          "venue": "away",
+          "gf": 2,
+          "ga": 1,
+          "competition": "Bundesliga",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        }
+      ],
+      "away": [
+        {
+          "date": "2026-11-28",
+          "opponent": "Schalke 04",
+          "venue": "home",
+          "gf": 8,
+          "ga": 1,
+          "competition": "Bundesliga",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Bayer Leverkusen",
+          "venue": "away",
+          "gf": 0,
+          "ga": 4,
+          "competition": "Bundesliga",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Eintracht Frankfurt",
+          "venue": "home",
+          "gf": 2,
+          "ga": 2,
+          "competition": "Bundesliga",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Mönchengladbach",
+          "venue": "away",
+          "gf": 0,
+          "ga": 0,
+          "competition": "Bundesliga",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        },
+        {
+          "date": "2026-10-28",
+          "opponent": "Stuttgart",
+          "venue": "home",
+          "gf": 0,
+          "ga": 1,
+          "competition": "DFB-Pokal",
+          "source": "https://www.skysports.com/football/bayern-munich-vs-sc-paderborn-07/6030547211302682232"
+        }
+      ]
+    },
+    "venue": {
+      "home": {
+        "sample": 5,
+        "gf": 21,
+        "ga": 5,
+        "over25": 4,
+        "btts": 4,
+        "w": 3,
+        "d": 2,
+        "l": 0,
+        "from": "2026-08-28",
+        "to": "2026-11-20",
+        "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/fc-bayern-muenchen/",
+        "competition": "Bundesliga"
+      },
+      "away": {
+        "sample": 5,
+        "gf": 2,
+        "ga": 9,
+        "over25": 3,
+        "btts": 1,
+        "w": 0,
+        "d": 3,
+        "l": 2,
+        "from": "2026-08-29",
+        "to": "2026-11-21",
+        "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/sc-paderborn-07/",
+        "competition": "Bundesliga"
+      }
+    },
+    "absences": {
+      "home": {
+        "source": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-bundesliga-fc-bayern-sc-paderborn-07",
+        "summary": "Bez prvog strijelca, dva golmana i Kimmicha u sredini; Upamecano je pod znakom pitanja.",
+        "checkedAt": "2026-12-04T22:03:43+00:00",
+        "players": [
+          {
+            "name": "Harry Kane",
+            "status": "confirmed",
+            "reason": "povreda skočnog zgloba"
+          },
+          {
+            "name": "Jamal Musiala",
+            "status": "confirmed",
+            "reason": "povreda mišića"
+          },
+          {
+            "name": "Manuel Neuer",
+            "status": "confirmed",
+            "reason": "povreda stopala"
+          },
+          {
+            "name": "Jonas Urbig",
+            "status": "confirmed",
+            "reason": "povreda glave"
+          },
+          {
+            "name": "Joshua Kimmich",
+            "status": "confirmed",
+            "reason": "suspenzija"
+          },
+          {
+            "name": "Konrad Laimer",
+            "status": "confirmed",
+            "reason": "povreda skočnog zgloba"
+          },
+          {
+            "name": "Ismael Saibari",
+            "status": "confirmed",
+            "reason": "povreda skočnog zgloba"
+          },
+          {
+            "name": "Alphonso Davies",
+            "status": "confirmed",
+            "reason": "oporavak"
+          },
+          {
+            "name": "Serge Gnabry",
+            "status": "confirmed",
+            "reason": "oporavak"
+          },
+          {
+            "name": "Dayot Upamecano",
+            "status": "doubtful",
+            "reason": "izašao povrijeđen u kupu"
+          }
+        ]
+      },
+      "away": {
+        "source": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-bundesliga-fc-bayern-sc-paderborn-07",
+        "summary": "Zvanična najava domaćina prenosi da Paderborn ima na raspolaganju cijeli tim. Pojedini agregatori navode drugačije stanje; potvrda sastava ima veću vrijednost.",
+        "checkedAt": "2026-12-04T22:03:43+00:00",
+        "players": []
+      }
+    },
+    "context": {
+      "source": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-bundesliga-fc-bayern-sc-paderborn-07",
+      "summary": "Bayern igra drugi domaći meč u četiri dana. Pobjeda protiv drugoligaša Herthe i Paderbornovih 8:1 protiv Schalkea izrazito utiču na kratke prosjeke. Gost je protiv jakog Leverkusena izgubio 0:4. Kompaktnost i kontranapadi gosta posebno su važni uz odsustvo domaćih golmana."
+    },
+    "optional": {
+      "referee": {
+        "source": "https://datencenter.dfb.de/matches/fc-bayern-muenchen-sc-paderborn-07-2419453/liveticker",
+        "summary": "DFB delegirao Christiana Dingerta. U tri prethodne ligaške utakmice ove sezone prosjek 3,33 žuta, bez crvenog i penala. Uzorak je premalen za korekciju vjerovatnoće.",
+        "statsSource": "https://kickoffhour.com/de/fussball/bundesliga/schiedsrichter/"
+      },
+      "advanced": {
+        "source": "https://fairxg.com/sport/football/match/bayern-munich-vs-paderborn",
+        "summary": "FairXG predviđa golove 3,08–0,83; to je prognoza, odvojena od izmjerenog xG na prethodnim utakmicama."
+      },
+      "lineups": {
+        "source": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-bundesliga-fc-bayern-sc-paderborn-07",
+        "summary": "Sastav prije zatvaranja liste nije zvaničan. Ko će braniti postaje važnije zbog izostanka Neuera i Urbiga."
+      },
+      "h2h": {
+        "source": "https://soccer24.mobi/football/germany/bundesliga/bayern-mnchen-vs-sc-paderborn-07/1575239/prediction",
+        "summary": "Posljednjih pet: Bayern–Paderborn 3:2 (2020), Paderborn–Bayern 2:3 (2019), 0:6 (2018), 0:6 (2015), Bayern–Paderborn 4:0 (2014). Ni najnoviji susret ne predstavlja sadašnje sastave."
+      }
+    },
+    "markets": {
+      "1": {
+        "probability": 0.81,
+        "for": [
+          "Bayernov domaći ligaški skor iz pet mečeva je 21:5, Paderborn u gostima još nema pobjedu."
+        ],
+        "against": [
+          "Kane, Musiala i Kimmich nedostaju. Domaćin ima duplo kraći razmak do prethodnog meča."
+        ],
+        "rationale": "Najvjerovatniji ishod, ali kratka cijena precjenjuje sigurnost.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      },
+      "X": {
+        "probability": 0.12,
+        "for": [
+          "Gost ima tri remija u pet gostovanja; Bayern kod kuće ima dva remija."
+        ],
+        "against": [
+          "Dvije od pet domaćih utakmica Bayern je dobio sa šest ili više golova razlike."
+        ],
+        "rationale": "Povećavam remi u odnosu na glavni procenat zbog izostanaka, ali to ostaje nestabilan rep raspodjele.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      },
+      "2": {
+        "probability": 0.07,
+        "for": [
+          "Domaći nedostaci na golu povećavaju rizik greške; gost dolazi poslije visoke pobjede."
+        ],
+        "against": [
+          "Paderborn je u gostima postigao samo dva ligaška gola, oba u Bremenu."
+        ],
+        "rationale": "Izostanci mijenjaju raspodjelu, ali 8:1 ne prenosim na gostovanje u Minhenu.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      },
+      "3+": {
+        "probability": 0.69,
+        "for": [
+          "Četiri od pet Bayern domaćih ligaških utakmica prešla su granicu; Paderborn je u Leverkusenu primio četiri."
+        ],
+        "against": [
+          "Među posljednjih pet Bayernovih rezultata su 0:0 i 1:1, a nedostaju Kane i Musiala."
+        ],
+        "rationale": "Tržišna vjerovatnoća potrebna za malu kvotu previsoka je i za optimističnu projekciju.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      },
+      "GG": {
+        "probability": 0.49,
+        "for": [
+          "Bayern ostaje bez dva golmana, a gost može izaći u kontru."
+        ],
+        "against": [
+          "Paderborn nije dao gol na četiri od pet ligaških gostovanja."
+        ],
+        "rationale": "Gostujuća efikasnost i promjene u domaćoj odbrani daju suprotne signale; ponuđena cijena ne pokriva rizik.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      }
+    },
+    "coverage": {
+      "home": "all-competitive",
+      "away": "all-competitive"
+    },
+    "audit": {
+      "recordedAt": "2026-12-04T22:03:43+00:00",
+      "usage": "RETROSPECTIVE MIGRATION TEST ONLY. Prior-to-kickoff sources and data only. Analyst assessments recorded after kickoff. No result or live score used. This archived assessment cannot be used for a new publication."
+    }
+  }
+}

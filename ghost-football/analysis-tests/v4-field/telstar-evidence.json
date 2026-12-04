@@ -1,0 +1,307 @@
+{
+  "2026-12-04-telstar-fc-groningen": {
+    "coverage": {
+      "home": "all-competitive",
+      "away": "all-competitive"
+    },
+    "history": {
+      "home": [
+        {
+          "date": "2026-11-28",
+          "opponent": "Excelsior",
+          "venue": "away",
+          "gf": 0,
+          "ga": 1,
+          "competition": "Eredivisie",
+          "source": "https://sctelstar.nl/mannen/programma-uitslagen"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "PEC Zwolle",
+          "venue": "home",
+          "gf": 1,
+          "ga": 3,
+          "competition": "Eredivisie",
+          "source": "https://sctelstar.nl/mannen/programma-uitslagen"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Fortuna Sittard",
+          "venue": "away",
+          "gf": 2,
+          "ga": 2,
+          "competition": "Eredivisie",
+          "source": "https://sctelstar.nl/mannen/programma-uitslagen"
+        },
+        {
+          "date": "2026-11-01",
+          "opponent": "FC Utrecht",
+          "venue": "home",
+          "gf": 4,
+          "ga": 2,
+          "competition": "Eredivisie",
+          "source": "https://sctelstar.nl/mannen/programma-uitslagen"
+        },
+        {
+          "date": "2026-10-27",
+          "opponent": "Almere City",
+          "venue": "home",
+          "gf": 0,
+          "ga": 2,
+          "competition": "KNVB Beker",
+          "source": "https://sctelstar.nl/mannen/programma-uitslagen"
+        },
+        {
+          "date": "2026-10-23",
+          "opponent": "Go Ahead Eagles",
+          "venue": "away",
+          "gf": 2,
+          "ga": 3,
+          "competition": "Eredivisie",
+          "source": "https://sctelstar.nl/mannen/programma-uitslagen"
+        },
+        {
+          "date": "2026-10-17",
+          "opponent": "Feyenoord",
+          "venue": "home",
+          "gf": 3,
+          "ga": 4,
+          "competition": "Eredivisie",
+          "source": "https://sctelstar.nl/mannen/programma-uitslagen"
+        },
+        {
+          "date": "2026-10-11",
+          "opponent": "ADO Den Haag",
+          "venue": "home",
+          "gf": 2,
+          "ga": 2,
+          "competition": "Eredivisie",
+          "source": "https://statz.ai/team/telstar/fixtures"
+        }
+      ],
+      "away": [
+        {
+          "date": "2026-11-27",
+          "opponent": "Willem II",
+          "venue": "home",
+          "gf": 1,
+          "ga": 1,
+          "competition": "Eredivisie",
+          "source": "https://thefootballtube.com/nl/matches/telstar-vs-groningen-8809"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "SC Heerenveen",
+          "venue": "home",
+          "gf": 1,
+          "ga": 3,
+          "competition": "Eredivisie",
+          "source": "https://thefootballtube.com/nl/matches/telstar-vs-groningen-8809"
+        },
+        {
+          "date": "2026-11-08",
+          "opponent": "AZ Alkmaar",
+          "venue": "away",
+          "gf": 3,
+          "ga": 4,
+          "competition": "Eredivisie",
+          "source": "https://thefootballtube.com/nl/matches/telstar-vs-groningen-8809"
+        },
+        {
+          "date": "2026-11-01",
+          "opponent": "Sparta Rotterdam",
+          "venue": "home",
+          "gf": 2,
+          "ga": 3,
+          "competition": "Eredivisie",
+          "source": "https://thefootballtube.com/nl/matches/telstar-vs-groningen-8809"
+        },
+        {
+          "date": "2026-10-29",
+          "opponent": "Emmen",
+          "venue": "home",
+          "gf": 0,
+          "ga": 2,
+          "competition": "KNVB Beker",
+          "source": "https://thefootballtube.com/nl/matches/telstar-vs-groningen-8809"
+        },
+        {
+          "date": "2026-10-25",
+          "opponent": "NEC Nijmegen",
+          "venue": "away",
+          "gf": 2,
+          "ga": 2,
+          "competition": "Eredivisie",
+          "source": "https://statz.ai/team/fc-groningen/fixtures"
+        },
+        {
+          "date": "2026-10-11",
+          "opponent": "Excelsior",
+          "venue": "away",
+          "gf": 5,
+          "ga": 1,
+          "competition": "Eredivisie",
+          "source": "https://statz.ai/team/fc-groningen/fixtures"
+        },
+        {
+          "date": "2026-09-12",
+          "opponent": "Go Ahead Eagles",
+          "venue": "away",
+          "gf": 1,
+          "ga": 1,
+          "competition": "Eredivisie",
+          "source": "https://statz.ai/team/fc-groningen/fixtures"
+        },
+        {
+          "date": "2026-08-23",
+          "opponent": "PSV",
+          "venue": "away",
+          "gf": 1,
+          "ga": 5,
+          "competition": "Eredivisie",
+          "source": "https://statz.ai/team/fc-groningen/fixtures"
+        }
+      ]
+    },
+    "absences": {
+      "home": {
+        "checkedAt": "2026-12-04T13:50:31Z",
+        "source": "https://opstellingvandaag.nl/eredivisie/telstar-fc-groningen-04-12-2026/",
+        "summary": "Owusu je upitan poslije izostanka protiv Excelsiora. Dva dodatna igrača su upitna; trener nije objavio konačan sastav.",
+        "players": [
+          {
+            "name": "Tyrone Owusu",
+            "reason": "nedovoljna spremnost; pet prvenstvenih golova",
+            "status": "doubtful"
+          },
+          {
+            "name": "Rojendro Oudsten",
+            "reason": "spremnost",
+            "status": "doubtful"
+          },
+          {
+            "name": "Jelani Seedorf",
+            "reason": "povreda",
+            "status": "doubtful"
+          }
+        ]
+      },
+      "away": {
+        "checkedAt": "2026-12-04T13:50:31Z",
+        "source": "https://opstellingvandaag.nl/eredivisie/telstar-fc-groningen-04-12-2026/",
+        "summary": "Dva izvora vode štopera Csingera, vezistu Hernesa i golmana Jansea kao odsutne. Izvori se razilaze o dijagnozi Hernesa; tip povrede nije korišten.",
+        "sources": [
+          "https://opstellingvandaag.nl/eredivisie/telstar-fc-groningen-04-12-2026/",
+          "https://www.blessuresenschorsingen.nl/fc-groningen"
+        ],
+        "players": [
+          {
+            "name": "Márk Csinger",
+            "reason": "fizičke tegobe, očekuje se izmjena štoperskog para",
+            "status": "confirmed"
+          },
+          {
+            "name": "Rijk Janse",
+            "reason": "povreda koljena",
+            "status": "confirmed"
+          },
+          {
+            "name": "Travis Hernes",
+            "reason": "povreda",
+            "status": "confirmed"
+          },
+          {
+            "name": "Malcolm Jeng",
+            "reason": "dugotrajna povreda; naveden kod dva dodatna izvora",
+            "status": "confirmed"
+          }
+        ]
+      }
+    },
+    "context": {
+      "summary": "Telstar ima šest dana odmora, a Groningen sedam. Domaćin je u posljednjih pet igrao sa Utrechtom i ekipom iz nižeg ranga u kupu, dok je gost na strani postigao tri gola kod AZ-a. Owusuov neizvjestan nastup slabi osnovu za domaći gol; Groningen je primio gol u svakom od pet posljednjih gostovanja. Posljednja dva direktna susreta pripala su Groningenu sa po 2:0.",
+      "source": "https://news.bet365.nl/nl-nl/article/telstar-fc-groningen-vorm-opstellingen-voorspellingen-tv-en-odds/2026120217033846056"
+    },
+    "optional": {
+      "h2h": {
+        "summary": "Groningen je u oba prvenstvena susreta prošle sezone pobijedio rezultatom 2:0. Uzorak od dvije novije utakmice je slabiji od sadašnje forme.",
+        "source": "https://news.bet365.nl/nl-nl/article/telstar-fc-groningen-vorm-opstellingen-voorspellingen-tv-en-odds/2026120217033846056"
+      },
+      "advanced": {
+        "summary": "FairXG predviđa 1,49 prema 1,77 golova. FootyPulse za svoju posljednju petorku navodi xG 1,50/2,01 i xGA 1,40/1,47. Njihov uzorak može odstupati od mješovite kup/prvenstvo serije.",
+        "source": "https://footypulse.org/matches/eredivisie/telstar-vs-fc-groningen-2026-12-04"
+      },
+      "referee": {
+        "summary": "KNVB je delegirao Marca Nagtegaala. FootyPulse na 54 utakmice navodi 2,98 žutih, 0,07 crvenih, 23,5 faulova i 0,31 penala po meču. Nadoknada nedostupna; bez korekcije gol-prognoze.",
+        "source": "https://www.knvb.nl/downloads/bestand/30409/aanstellingen4-8december2026",
+        "additionalSource": "https://footypulse.org/matches/eredivisie/telstar-vs-fc-groningen-2026-12-04"
+      },
+      "lineups": {
+        "summary": "Očekivana izmjena uz Blokzijla u sredini odbrane Groningena zbog Csingera. Uloga Owusua otvorena. Projekcije nijesu konačni sastavi.",
+        "source": "https://opstellingvandaag.nl/eredivisie/telstar-fc-groningen-04-12-2026/"
+      }
+    },
+    "markets": {
+      "1": {
+        "probability": 0.31,
+        "for": [
+          "Telstar je kod kuće dao četiri Utrechtu i tri Feyenoordu."
+        ],
+        "against": [
+          "U pet najnovijih domaćih rezultata samo je jednom pobijedio. Upitan je Owusu."
+        ],
+        "uncertainty": "medium",
+        "rationale": "31% je u ravni s FairXG i alternativnim modelom.",
+        "selected": false
+      },
+      "2": {
+        "probability": 0.44,
+        "for": [
+          "Groningen je igrao 3:4 u Alkmaaru i pobijedio na posljednja dva međusobna susreta."
+        ],
+        "against": [
+          "Na pet gostovanja dobio je samo jednom, a štoper Csinger izostaje."
+        ],
+        "uncertainty": "medium",
+        "rationale": "44% prati FairXG, ispod praga rentabilnosti od oko 44,6% za 2,24.",
+        "selected": false
+      },
+      "X": {
+        "probability": 0.25,
+        "for": [
+          "Groningen ima dva remija u pet najnovijih gostovanja."
+        ],
+        "against": [
+          "Četiri od posljednjih pet Telstarovih domaćih mečeva imala su pobjednika."
+        ],
+        "uncertainty": "medium",
+        "rationale": "Procjena oko jedne četvrtine ostavlja vrlo širok raspon rezultata.",
+        "selected": false
+      },
+      "3+": {
+        "probability": 0.64,
+        "for": [
+          "Četiri od posljednjih pet domaćih utakmica Telstara i četiri od pet gostovanja Groningena imale su tri ili više golova."
+        ],
+        "against": [
+          "Posljednja dva H2H završila su sa samo dva gola; Telstar je protiv Excelsiora i Almerea ostao bez gola."
+        ],
+        "uncertainty": "medium",
+        "rationale": "Mala korekcija sa FairXG 63% prema 64% alternativnog modela ne nadmašuje prag za 1,53.",
+        "selected": false
+      },
+      "GG": {
+        "probability": 0.65,
+        "for": [
+          "Groningen je postigao i primio gol na svakom od posljednjih pet gostovanja."
+        ],
+        "against": [
+          "Dva prethodna H2H bez Telstarovog gola. Owusu je upitan; kvota 1,44 traži oko 69,4%."
+        ],
+        "uncertainty": "medium",
+        "rationale": "FairXG 65%, blizu alternative 67%; cijena ne nadoknađuje neizvjesnost.",
+        "selected": false
+      }
+    }
+  }
+}
