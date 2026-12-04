@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T21:01:08.390Z",
+  "updatedAt": "2026-12-04T21:02:11.133Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -755,8 +755,8 @@
             "awayId": "160"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "57'",
-          "updatedAt": "2026-12-04T21:01:08.390Z"
+          "clock": "58'",
+          "updatedAt": "2026-12-04T21:02:11.133Z"
         },
         {
           "home": "Bologna",
@@ -923,8 +923,8 @@
             "awayId": "552"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "43'",
-          "updatedAt": "2026-12-04T21:01:08.390Z"
+          "clock": "45'",
+          "updatedAt": "2026-12-04T21:02:11.133Z"
         }
       ]
     }
