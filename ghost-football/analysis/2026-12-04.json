@@ -317,16 +317,39 @@
         "xg": 2.6,
         "checkedAt": "2026-12-04T09:56:12+01:00"
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "summary": "Ligaških pet Alaves: 28.11 Real Madrid 2:1, 21.11 Deportivo 3:1, 6.11 Sevilla 0:0, 31.10 Barcelona 1:6, 23.10 Malaga 1:1 (2W2D1L, 7:9, 3+ 3/5, GG 4/5); Espanyol 30.11 Getafe 0:0, 20.11 Athletic 1:0, 7.11 Deportivo 0:0, 30.10 Villarreal 1:0, 24.10 Racing 1:2 (2W2D1L, 3:2, 3+ 1/5 GG 1/5). Alaves domaćih 5 prosjek 2:1.4; Espanyol gostujućih 5 1:1. H2H 30.1.2026 Espanyol 1:2 Alaves, 2.11.2025 Alaves 2:1 Espanyol. Domaćin dva dana više odmora, Sports Mole navodi 4 pobjede u svim takmičenjima (ligaški uzorak nije all-comp). Espanyol Kike Garcia i Alex Calatrava povrijeđeni, Urko Gonzalez upitan. 1: domaći teren i H2H/izjednačena forma; X: slaba realizacija gosta/domaći napad; 2: gostujuća disciplina/domaća prednost; 3+: domaći trend/gost 4/5 under; GG: H2H/izostanak napadača gosta. Radna procjena 50/28/22/43/46%. MatchHints agregatorske kvote 1.95/3.41/4.15/2.22/1.92. Nedostaje provjera domaćih izostanaka i all-comp.",
+        "checkedAt": "2026-12-04T14:28:18+01:00",
+        "subjectiveProbabilities": {
+          "1": 50,
+          "2": 22,
+          "X": 28,
+          "3+": 43,
+          "GG": 46
+        },
+        "aggregatorOdds": {
+          "1": 1.95,
+          "2": 4.15,
+          "X": 3.41,
+          "3+": 2.22,
+          "GG": 1.92
+        },
+        "oddsNote": "aggregator snapshot, not refreshed for publication"
+      },
       "missing": [
-        "individual analysis",
-        "verified bookmaker odds"
+        "all competitions last five verified",
+        "Alaves absences",
+        "referee",
+        "fresh selected odds"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://matchhints.com/match/alaves-vs-espanyol-prediction-2026-12-04.html",
+        "https://www.sportsmole.co.uk/football/espanyol/preview/alaves-vs-espanyol-prediction-team-news-lineups_610324.html",
+        "https://footballedgeuk.co.uk/board/2026-12-04/alaves-v-espanyol/"
       ]
     },
     {
