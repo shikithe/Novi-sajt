@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T09:47:53.428Z",
+  "updatedAt": "2026-12-04T14:36:20+01:00",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -685,6 +685,230 @@
           "current": "won",
           "oldProfit": null,
           "newProfit": 366.86
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-fixevi",
+      "date": "2026-12-04",
+      "name": "Fixevi",
+      "publishedAt": "2026-12-04T14:36:20+01:00",
+      "bankBasis": 9329.62,
+      "stake": 606.42,
+      "analysisBasis": "Nepotpuna pokrivenost: 4/8 utakmica. Svih osam pregledano, četiri zadovoljavaju ključne kriterije; rezervni režim 14–15h. FairXG i odvojena subjektivna, nekalibrisana procjena. Kvote iz javnih agregatora imenovanih kladionica; nisu direktni feed. Samo virtuelna simulacija.",
+      "legs": [
+        {
+          "home": "Toulouse",
+          "away": "PSG",
+          "league": "Ligue 1",
+          "kickoff": "2026-12-04T20:45:00+01:00",
+          "tip": "2",
+          "odds": 1.45,
+          "bookmaker": "bet365",
+          "oddsSource": "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football",
+            "probabilities": {
+              "1": 0.13,
+              "2": 0.7,
+              "X": 0.17,
+              "3+": 0.58,
+              "GG": 0.58
+            },
+            "fairOdds": {
+              "1": 7.54,
+              "2": 1.43,
+              "X": 5.89,
+              "3+": null,
+              "GG": 1.71
+            },
+            "xg": 3,
+            "checkedAt": "2026-12-04T09:56:12+01:00"
+          },
+          "modelProbability": 0.7,
+          "analystProbability": 0.64,
+          "analysis": "Svih pet Toulouse: 29.11 Rennes 3:2 D,21.11 Lens 1:1 G,6.11 Strasbourg 3:1 D,1.11 Marseille 0:2 G,25.10 Troyes 0:0 D; 2W2D1L 7:6 3+2/5 GG3/5. PSG: 28.11 Lorient 2:0 D,25.11 Roma 2:2 D,21.11 Nice 3:2 G,7.11 Troyes 1:0 D,3.11 Villarreal 6:0 G; 4W1D 14:4 3+3/5 GG2/5. Toulouse domaćih pet 3W1D1L; PSG gostujućih pet 5W, ligaški uzorak 5/6 3+ i GG. Odmor 5/6 dana. PSG dobio zadnja četiri H2H, zadnji 3:1 3.4.2026. PSG bez Douéa,Kvaratskhelije,Ruiza, Mendes povratak u kadar; Toulouse Nicolaisen i Messali nedostupni prema izvještajima. Sastavi nisu službeni. Sudija Vernice, puni statistički uzorak nije potvrđen. 1: domaća forma ali razlika kvaliteta; X: kompaktan domaćin ali PSG niz; 2: PSG gostovanja, 14 golova u pet i H2H, kontra izostanci i dobra forma domaćina; 3+: gostujući trend, kontra odsutni napadači; GG: domaća forma, kontra PSG čiste mreže. FairXG 70% za 2, subjektivno 64%, kvota 1.45 zahtijeva 69%; nema jasnog value po konzervativnoj procjeni.",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://matchhints.com/match/toulouse-vs-paris-saint-germain-prediction-2026-12-04.html",
+            "https://www.psg.fr/content/point-medical-avant-toulouse-psg-ligue-1-2026-2027",
+            "https://www.culturepsg.com/fr/news/match/les-compositions-de-toulouse-psg-selon-la-presse/61765",
+            "https://ligue1.com/fr/articles/l1_article_6159-",
+            "https://www.referee.observer/match/78191",
+            "https://footballedgeuk.co.uk/board/2026-12-04/toulouse-v-paris-saint-germain/",
+            "https://match.bookieverdict.com/ligue-1/toulouse-vs-paris-saint-germain-prediction-04-12-2026-1552844",
+            "https://www.fotmob.com/en/matches/paris-saint-germain-vs-toulouse/38kq0z",
+            "https://www.psg.fr/en/content/paris-squad-for-toulouse-clash-psg-ligue-1-2026-2027",
+            "https://www.toulousefc.com/play/blog/2026/12/le-groupe-toulousain-pour-tefece-psg-13eme-journee-de-ligue-1-mcdonald-s",
+            "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "Bologna",
+          "away": "Roma",
+          "league": "Serie A",
+          "kickoff": "2026-12-04T20:45:00+01:00",
+          "tip": "2",
+          "odds": 1.82,
+          "bookmaker": "SportyBet",
+          "oddsSource": "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football",
+            "probabilities": {
+              "1": 0.18,
+              "2": 0.58,
+              "X": 0.23,
+              "3+": 0.51,
+              "GG": 0.54
+            },
+            "fairOdds": {
+              "1": 5.46,
+              "2": 1.72,
+              "X": 4.27,
+              "3+": null,
+              "GG": 1.85
+            },
+            "xg": 2.7,
+            "checkedAt": "2026-12-04T09:56:12+01:00"
+          },
+          "modelProbability": 0.58,
+          "analystProbability": 0.59,
+          "analysis": "Bologna zadnjih pet: 27.11 Venezia 0:0 G,22.11 Udinese 1:1 D,7.11 Parma 2:1 G,31.10 Monza 2:1 D,28.10 Milan 4:2 G; 3W2D 9:5 3+3/5 GG4/5. Roma: 29.11 Monza 4:0 D,25.11 PSG 2:2 G,21.11 Parma 5:1 G,7.11 Sassuolo 3:0 D,3.11 Man United 2:3 G; 3W1D1L 16:6, 3+5/5 GG3/5. Bologna domaćih pet 1W3D1L, prosjek 1.4:1.6; Roma pet ligaških gostovanja 3W2D 3:1.2, sedam pobjeda u devet gostovanja prema preview. Odmor 7/5 dana. H2H zadnji ligaški Bologna 0:2 Roma 25.4.2026; neusklađene starije rezultate ne koristim. Bologna Holm,Enem,El Azzouzi,De Silvestri,Happonen prijavljeni odsutni, Miranda povratak. Roma službeni spisak 3.12 uključuje Malena i Konea, ranije upitni, nije garancija starta; Rensch i Pellegrini nisu u spisku. Sudija Marcenaro, prethodni uzorak 10 mečeva/4 žuta prosječno; bez kauzalne korekcije. 1: Bologna niz protiv slabijeg domaćeg učinka; X: Bologna otporna protiv Roma napadačke forme; 2: 16 golova, ligaški niz, gostujuća forma, kontra Bologna šest ligaških bez poraza; 3+: Roma 5/5 kontra Bologna zadnja dva ispod; GG: Bologna 4/5 kontra Roma čiste mreže. FairXG 58% za 2, subjektivno 59%, 1.82 prag 54.95%.",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top",
+            "https://pitchlabstats.com/match/2026-12-04-bologna-roma",
+            "https://football-fixtures.co.uk/match/bologna-vs-as-roma-2026-12-04",
+            "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-roma-prediction-team-news-lineups_610339.html",
+            "https://www.statstobucks.com/match/bologna-vs-roma-2026-12-04",
+            "https://www.repubblica.it/en/sport/football/2026/12/04/news/bologna_v_roma_where_to_watch_it_live_on_tv_and_via_streaming_probable_line-ups-425770543/",
+            "https://www.asroma.com/en/news/76326/the-giallorossi-squad-for-bologna-v-roma",
+            "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-golovi",
+      "date": "2026-12-04",
+      "name": "Golovi",
+      "publishedAt": "2026-12-04T14:36:20+01:00",
+      "bankBasis": 9329.62,
+      "stake": 326.54,
+      "analysisBasis": "Nepotpuna pokrivenost: 4/8 utakmica. Svih osam pregledano, četiri zadovoljavaju ključne kriterije; rezervni režim 14–15h. FairXG i odvojena subjektivna, nekalibrisana procjena. Kvote iz javnih agregatora imenovanih kladionica; nisu direktni feed. Samo virtuelna simulacija.",
+      "legs": [
+        {
+          "home": "Telstar",
+          "away": "Groningen",
+          "league": "Eredivisie",
+          "kickoff": "2026-12-04T20:00:00+01:00",
+          "tip": "3+",
+          "odds": 1.57,
+          "bookmaker": "Betano",
+          "oddsSource": "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football",
+            "probabilities": {
+              "1": 0.31,
+              "2": 0.44,
+              "X": 0.25,
+              "3+": 0.63,
+              "GG": 0.65
+            },
+            "fairOdds": {
+              "1": 3.21,
+              "2": 2.26,
+              "X": 4.07,
+              "3+": null,
+              "GG": 1.54
+            },
+            "xg": 3.3,
+            "checkedAt": "2026-12-04T09:56:12+01:00"
+          },
+          "modelProbability": 0.63,
+          "analystProbability": 0.66,
+          "analysis": "Posljednjih pet svih takmičenja, rezultat iz perspektive ekipe: Telstar 28.11 Excelsior 0:1 G, 21.11 Zwolle 1:3 D, 7.11 Fortuna 2:2 G, 1.11 Utrecht 4:2 D, 27.10 Almere 0:2 D (kup); 1W1D3L 7:10, 3+ 3/5, GG 3/5. Groningen 27.11 Willem II 1:1 D, 21.11 Heerenveen 1:3 D, 8.11 AZ 3:4 G, 1.11 Sparta 2:3 D, 29.10 Emmen 0:2 D (kup); 0W1D4L 7:13, 3+ 3/5, GG 4/5. Telstar sedam domaćih 1W2D4L 13:20, 3+ 7/7, GG 6/7; Groningen šest gostujućih 2W2D2L 16:14, 3+ 5/6, GG 6/6. xG/xGA 1.91/1.76 i 1.41/2.52 za domaći/gostujući uzorak. Odmor 6/7 dana. H2H zadnjih pet 0:2,0:2,1:1,0:2,0:3 (stariji uzorak uključuje 2008); kontra za golove. FotMob Groningen Janse,Jeng,Hernes povrijeđeni, Telstar bez navedenih; Seedorf ranije nepotvrđen, ne računati kao siguran izostanak. Nagtegaal prema FotMob, statistika u prethodnom zapisu; nema opravdane korekcije. 1: domaća gol-produkcija protiv 4/7 poraza; X: obje slabe protiv otvorenih odbrana; 2: H2H protiv niza bez pobjede; 3+: 12/13 ukupno domaćih/gostujućih uzoraka preko granice protiv četiri H2H ispod i dvije kup utakmice 0:2; GG: 12/13 uzoraka protiv Telstar slabog učinka u H2H. FairXG 63% 3+, subjektivno 66%, kvota 1.57 (63.7% prag).",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://oddsbook.com/football/netherlands/eredivisie/telstar-vs-groningen/1552250/?tab=odds",
+            "https://tactix.football/eredivisie/telstar-vs-groningen-2026-12-04",
+            "https://forepitch.com/football/match/telstar-fc-groningen-2026-12-04/",
+            "https://statedge.pl/en/mecze/21115?tab=kursy",
+            "https://soccerstats.ie/match/telstar-groningen-2026-12-04/",
+            "https://match.bookieverdict.com/eredivisie/telstar-vs-groningen-prediction-04-12-2026-1552250",
+            "https://www.oddalerts.com/livescores/fc-groningen-vs-telstar/6590-3994",
+            "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
+        },
+        {
+          "home": "Sporting CP",
+          "away": "Maritimo",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-04T21:15:00+01:00",
+          "tip": "3+",
+          "odds": 1.55,
+          "bookmaker": "Betano",
+          "oddsSource": "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+            "probabilities": {
+              "1": 0.86,
+              "2": 0.04,
+              "X": 0.09,
+              "3+": 0.64,
+              "GG": 0.5
+            },
+            "fairOdds": {
+              "1": 1.16,
+              "2": 22.52,
+              "X": 10.68,
+              "3+": null,
+              "GG": 2.02
+            },
+            "xg": 3.3,
+            "checkedAt": "2026-12-04T14:28:18+01:00"
+          },
+          "modelProbability": 0.64,
+          "analystProbability": 0.65,
+          "analysis": "Sporting posljednjih pet svih takmičenja: 29.11 Porto 0:2 G,25.11 Man United 2:2 D,21.11 UD Serra 4:0 D (kup, izostavljen iz TipsterArea liste),7.11 Moreirense 1:0 D,3.11 Shakhtar 1:0 G; 3W1D1L 8:4, 3+2/5 GG1/5. Maritimo 27.11 Nacional 1:2 D,21.11 Chaves 0:0 D (90 min kup),1.11 Santa Clara 0:2 D,27.10 Sporting 1:2 G (kup),23.10 Vitoria 0:5 G; 0W1D4L 2:11, 3+3/5 GG2/5. Domaćih pet po TipsterArea 2W1D2L, gostujućih pet Maritimo 1D4L; MatchHints prosjeci 1.8:1 i 1:2.4 (različit uzorak). Odmor 5/7 dana. H2H 27.10.26 2:1,13.5.23 2:1,8.1.23 0:1,13.12.22 5:0,26.2.22 1:1 iz perspektive Sportinga. Sporting Ioannidis prijavljen odsutan, Nuno Santos povratak treningu; Maritimo Correia i Guzzo suspendovani, Yellu upitan. Novi trener Fonseca, rizik promjene stila. Luis Godinho prijavljen, statistika 59 mečeva 4.47 žutih, 0.12 crvenih, 26.4 faulova, 0.20 penala, bez korekcije. 1: kvalitet protiv preniske kvote; X: promjena trenera protiv loše forme gosta; 2: moguće iznenađenje protiv 4 poraza; 3+: Maritimo 11 primljenih u pet, suspenzije, posljednji H2H 2:1, kontra Sporting samo 2/5 preko; GG: prethodni H2H kontra slaba realizacija gosta. FairXG 64% za 3+, subjektivno 65%, kvota 1.55 prag 64.52%.",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+            "https://matchhints.com/match/sporting-cp-vs-maritimo-prediction-2026-12-04.html",
+            "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-maritimo-prediction-team-news-lineups_610338.html",
+            "https://compactstats.com/match/2026-12-04/sporting-cp-v-maritimo/",
+            "https://mygoal90.com/en/analysis/2026-12-04",
+            "https://tipsterarea.com/match/sporting-cp-maritimo-primeira-liga-portugal-958316",
+            "https://sporting.pt/noticias/paulo-fonseca-a-ambicao-de-vencer-cada-jogo-nao-diminui",
+            "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
+          ],
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null
         }
       ]
     }
