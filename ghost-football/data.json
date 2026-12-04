@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T20:53:48.590Z",
+  "updatedAt": "2026-12-04T20:54:52.334Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -755,8 +755,8 @@
             "awayId": "160"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "50'",
-          "updatedAt": "2026-12-04T20:53:48.590Z"
+          "clock": "51'",
+          "updatedAt": "2026-12-04T20:54:52.334Z"
         },
         {
           "home": "Bologna",
@@ -915,7 +915,7 @@
           ],
           "status": "live",
           "homeScore": 1,
-          "awayScore": 0,
+          "awayScore": 1,
           "espn": {
             "league": "por.1",
             "eventId": "401885376",
@@ -923,8 +923,8 @@
             "awayId": "552"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "36'",
-          "updatedAt": "2026-12-04T20:53:48.590Z"
+          "clock": "37'",
+          "updatedAt": "2026-12-04T20:54:52.334Z"
         }
       ]
     }
