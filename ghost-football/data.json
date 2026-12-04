@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T21:41:56.430Z",
+  "updatedAt": "2026-12-04T21:42:59.058Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -916,7 +916,7 @@
             "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
           ],
           "status": "live",
-          "homeScore": 2,
+          "homeScore": 3,
           "awayScore": 2,
           "espn": {
             "league": "por.1",
@@ -925,8 +925,8 @@
             "awayId": "552"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "60'",
-          "updatedAt": "2026-12-04T21:41:56.430Z"
+          "clock": "62'",
+          "updatedAt": "2026-12-04T21:42:59.058Z"
         }
       ]
     }
