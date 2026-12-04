@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T20:32:51.529Z",
+  "updatedAt": "2026-12-04T20:33:55.894Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -745,7 +745,7 @@
             "https://www.toulousefc.com/play/blog/2026/12/le-groupe-toulousain-pour-tefece-psg-13eme-journee-de-ligue-1-mcdonald-s",
             "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/"
           ],
-          "status": "live",
+          "status": "half",
           "homeScore": 0,
           "awayScore": 2,
           "espn": {
@@ -756,7 +756,7 @@
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
           "clock": "45'+3'",
-          "updatedAt": "2026-12-04T20:32:51.529Z"
+          "updatedAt": "2026-12-04T20:33:55.894Z"
         },
         {
           "home": "Bologna",
@@ -923,8 +923,8 @@
             "awayId": "552"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "15'",
-          "updatedAt": "2026-12-04T20:32:51.529Z"
+          "clock": "16'",
+          "updatedAt": "2026-12-04T20:33:55.894Z"
         }
       ]
     }
