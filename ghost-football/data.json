@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T22:17:24.652Z",
+  "updatedAt": "2026-12-04T22:18:27.600Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -915,7 +915,7 @@
             "https://sporting.pt/noticias/paulo-fonseca-a-ambicao-de-vencer-cada-jogo-nao-diminui",
             "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
           ],
-          "status": "live",
+          "status": "final",
           "homeScore": 3,
           "awayScore": 2,
           "espn": {
@@ -926,7 +926,9 @@
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-12-04T22:17:24.652Z"
+          "updatedAt": "2026-12-04T22:18:27.600Z",
+          "endedAt": "2026-12-04T22:18:27.600Z",
+          "endedAtBasis": "first-confirmed-observation"
         }
       ]
     }
