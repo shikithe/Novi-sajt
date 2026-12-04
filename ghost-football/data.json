@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T21:35:40.570Z",
+  "updatedAt": "2026-12-04T21:36:43.419Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -755,8 +755,8 @@
             "awayId": "160"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "90'+2'",
-          "updatedAt": "2026-12-04T21:35:40.570Z"
+          "clock": "90'+3'",
+          "updatedAt": "2026-12-04T21:36:43.419Z"
         },
         {
           "home": "Bologna",
@@ -914,7 +914,7 @@
             "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
           ],
           "status": "live",
-          "homeScore": 1,
+          "homeScore": 2,
           "awayScore": 2,
           "espn": {
             "league": "por.1",
@@ -923,8 +923,8 @@
             "awayId": "552"
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
-          "clock": "54'",
-          "updatedAt": "2026-12-04T21:35:40.570Z"
+          "clock": "55'",
+          "updatedAt": "2026-12-04T21:36:43.419Z"
         }
       ]
     }
