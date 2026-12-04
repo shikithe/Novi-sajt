@@ -419,22 +419,58 @@
       "league": "Ekstraklasa",
       "kickoff": "2026-12-04T18:00:00+01:00",
       "fairxg": {
-        "source": null,
-        "probabilities": null,
-        "fairOdds": null,
-        "xg": null,
-        "checkedAt": "2026-12-04T09:56:12+01:00"
+        "source": "https://fairxg.com/sport/football/match/wieczysta-krakow-vs-korona-kielce",
+        "probabilities": {
+          "1": 38,
+          "2": 36,
+          "X": 26,
+          "3+": 47,
+          "GG": 52
+        },
+        "fairOdds": {
+          "1": 2.62,
+          "2": 2.76,
+          "X": 3.9,
+          "3+": null,
+          "GG": 1.94
+        },
+        "xg": 2.5,
+        "checkedAt": "2026-12-04T14:28:18+01:00"
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "summary": "Wieczysta zadnjih pet prema OddsFilter: 29.11 Legia 0:2, 23.11 Motor 2:1, 7.11 Gornik 1:2, 31.10 Jagiellonia 1:3, 25.10 Slask 0:2 (1W4L 4:10, 3+ 3/5 GG 3/5). Korona 30.11 Cracovia 0:1, 20.11 Piast 0:2, 7.11 Radomiak 0:2, 2.11 Zaglebie 0:1, 29.10 Polonia 1:2 (5L 1:8, 3+ 1/5 GG 1/5). Korona posljednja tri gostovanja 0:2,0:1,1:6. H2H nije evidentiran u OddsFilter. Korona bez Ameyawa, Lingra, Dlugosza (Radio Kielce), WmR ne navodi poznate izostanke domaćina. Sudija Mateusz Jenda prema PZPN indeksu. 1: Korona 5L/slab domaćin; X: obje ekipe slabe/defanzivni propusti; 2: bolji plasman/izostanci i pet poraza; 3+: slaba odbrana domaćina/Korona četiri bez gola; GG: domaća odbrana/Korona neefikasna. Radna procjena 40/28/32/45/46%. OddsFilter prosjeci 2.46/3.52/2.53 i GG 1.48. Nema potvrđene svježe O2.5 kvote, punog domaćeg uzorka.",
+        "checkedAt": "2026-12-04T14:28:18+01:00",
+        "subjectiveProbabilities": {
+          "1": 40,
+          "2": 32,
+          "X": 28,
+          "3+": 45,
+          "GG": 46
+        },
+        "aggregatorOdds": {
+          "1": 2.46,
+          "2": 2.53,
+          "X": 3.52,
+          "3+": null,
+          "GG": 1.48
+        },
+        "oddsNote": "aggregator snapshot, not refreshed for publication"
+      },
       "missing": [
-        "individual analysis",
-        "verified bookmaker odds",
-        "FairXG data"
+        "full home sample",
+        "confirmed all competitions scope",
+        "referee stats",
+        "fresh selected odds"
       ],
       "sources": [
-        "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+        "https://fairxg.com/sport/football/match/wieczysta-krakow-vs-korona-kielce",
+        "https://oddsfilter.com/event/1001553251-wieczysta-krakow-korona-kielce",
+        "https://radiokielce.pl/1462479/kolendowicz-industria-kielce-pokazala-ze-mimo-przeciwnosci-losu-mozna-walczyc-do-konca/",
+        "https://wmrtips.com/pl/analiza/wieczysta-krakow-korona-kielce-2026-12-04/",
+        "https://ekstraklasa.org/kalendarz/?day=2026-12-04&entry=match-131e25e0-003b-49fa-892e-0b2d2f467ba3&month=12&year=2026"
       ]
     },
     {
