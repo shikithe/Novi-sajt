@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "timezone": "Europe/Berlin",
   "mode": "production",
-  "updatedAt": "2026-12-04T09:56:12+01:00",
+  "updatedAt": "2026-12-04T10:55:37+01:00",
   "coverage": [
     {
       "league": "Premier League",
@@ -104,16 +104,28 @@
         "xg": 3.3,
         "checkedAt": "2026-12-04T09:56:12+01:00"
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "summary": "Telstar 1W/1D/3L, Groningen 0W/1D/4L; 16. i 11. mjesto, 10 i 16 bodova. H2H dva susreta oba Groningen, posljednji 0:2 04.04.2026. Telstar jedna pobjeda u sedam domaćih. TACTIX zadnjih osam: golovi 1.75/2.38 i 2.25/2.50 dati/primljeni. Forepitch xG/xGA 1.27/1.96 i 1.81/2.12 (uzorak nije preciziran). Groningen Janse, Jeng, Hernes povrijeđeni; za Telstar izvori kontradiktorni (Seedorf ili bez izostanaka). Sudija Marc Nagtegaal, Forepitch 54 meča, 2.48 žutih, 0.09 crvenih, 19.9 prekršaja; nema osnova za korekciju golova. 1: slaba domaća forma; X: obje ekipe slabe; 2: bolji plasman i H2H, ali bez pobjede u pet; 3+ i GG: slabe odbrane, ali H2H prosjek dva gola. FairXG 31/25/44/63/65%; tržišne kvote 1 3.10 Bet365, X 3.90 Pinnacle, 2 2.24 1xBet; agregator StatEdge 3+ 1.49 GG 1.43, pojedinačni bookmaker nije identifikovan. Nema jasne prednosti prema FairXG.",
+        "checkedAt": "2026-12-04T10:55:37+01:00"
+      },
       "missing": [
-        "individual analysis",
-        "verified bookmaker odds"
+        "dated last five results both teams",
+        "full home/away sample",
+        "official referee confirmation and penalties",
+        "confirmed absences and lineups",
+        "independent probability estimates"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://oddsbook.com/football/netherlands/eredivisie/telstar-vs-groningen/1552250/?tab=odds",
+        "https://tactix.football/eredivisie/telstar-vs-groningen-2026-12-04",
+        "https://forepitch.com/football/match/telstar-fc-groningen-2026-12-04/",
+        "https://statedge.pl/en/mecze/21115?tab=kursy",
+        "https://soccerstats.ie/match/telstar-groningen-2026-12-04/",
+        "https://match.bookieverdict.com/eredivisie/telstar-vs-groningen-prediction-04-12-2026-1552250"
       ]
     },
     {
