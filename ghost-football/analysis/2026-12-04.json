@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "timezone": "Europe/Berlin",
+  "mode": "production",
+  "updatedAt": "2026-12-04T09:56:12+01:00",
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "no_matches",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 0
+    },
+    {
+      "league": "Bundesliga",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 1
+    },
+    {
+      "league": "La Liga",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 1
+    },
+    {
+      "league": "Serie A",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 1
+    },
+    {
+      "league": "Ligue 1",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 1
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 1
+    },
+    {
+      "league": "Eredivisie",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 1
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Niké liga",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": 2
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "no_matches",
+      "source": "https://www.superliga.rs/sezona/raspored-i-rezultati/",
+      "matchCount": 0
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+      "matchCount": null
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "2026-12-04-telstar-groningen",
+      "home": "Telstar",
+      "away": "Groningen",
+      "league": "Eredivisie",
+      "kickoff": "2026-12-04T20:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 31,
+          "2": 44,
+          "X": 25,
+          "3+": 63,
+          "GG": 65
+        },
+        "fairOdds": {
+          "1": 3.21,
+          "2": 2.26,
+          "X": 4.07,
+          "3+": null,
+          "GG": 1.54
+        },
+        "xg": 3.3,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-04-bayern-munich-paderborn",
+      "home": "Bayern Munich",
+      "away": "Paderborn",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-04T20:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 87,
+          "2": 5,
+          "X": 8,
+          "3+": 75,
+          "GG": 54
+        },
+        "fairOdds": {
+          "1": 1.15,
+          "2": 20.04,
+          "X": 11.98,
+          "3+": null,
+          "GG": 1.85
+        },
+        "xg": 3.9,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-04-bologna-roma",
+      "home": "Bologna",
+      "away": "Roma",
+      "league": "Serie A",
+      "kickoff": "2026-12-04T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 18,
+          "2": 58,
+          "X": 23,
+          "3+": 51,
+          "GG": 54
+        },
+        "fairOdds": {
+          "1": 5.46,
+          "2": 1.72,
+          "X": 4.27,
+          "3+": null,
+          "GG": 1.85
+        },
+        "xg": 2.7,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-04-toulouse-psg",
+      "home": "Toulouse",
+      "away": "PSG",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-04T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 13,
+          "2": 70,
+          "X": 17,
+          "3+": 58,
+          "GG": 58
+        },
+        "fairOdds": {
+          "1": 7.54,
+          "2": 1.43,
+          "X": 5.89,
+          "3+": null,
+          "GG": 1.71
+        },
+        "xg": 3,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-04-alaves-espanyol",
+      "home": "Alaves",
+      "away": "Espanyol",
+      "league": "La Liga",
+      "kickoff": "2026-12-04T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 51,
+          "2": 22,
+          "X": 27,
+          "3+": 48,
+          "GG": 49
+        },
+        "fairOdds": {
+          "1": 1.96,
+          "2": 4.49,
+          "X": 3.73,
+          "3+": null,
+          "GG": 2.02
+        },
+        "xg": 2.6,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-04-sporting-cp-maritimo",
+      "home": "Sporting CP",
+      "away": "Maritimo",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-04T21:15:00+01:00",
+      "fairxg": {
+        "source": null,
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds",
+        "FairXG data"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-04-wieczysta-krakow-korona-kielce",
+      "home": "Wieczysta Krakow",
+      "away": "Korona Kielce",
+      "league": "Ekstraklasa",
+      "kickoff": "2026-12-04T18:00:00+01:00",
+      "fairxg": {
+        "source": null,
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds",
+        "FairXG data"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-04-zaglebie-lubin-wisla-krakow",
+      "home": "Zaglebie Lubin",
+      "away": "Wisla Krakow",
+      "league": "Ekstraklasa",
+      "kickoff": "2026-12-04T20:30:00+01:00",
+      "fairxg": {
+        "source": null,
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null,
+        "checkedAt": "2026-12-04T09:56:12+01:00"
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "individual analysis",
+        "verified bookmaker odds",
+        "FairXG data"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-04/?tz=1"
+      ]
+    }
+  ],
+  "publication": {
+    "status": "pending"
+  }
+}
