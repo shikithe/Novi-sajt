@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-04T22:11:08.826Z",
+  "updatedAt": "2026-12-04T22:12:11.922Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -550,7 +550,7 @@
           },
           "mappedAt": "2026-12-02T14:46:35.677Z",
           "clock": "90'+7'",
-          "updatedAt": "2026-12-04T22:06:58.792Z",
+          "updatedAt": "2026-12-04T22:12:11.922Z",
           "endedAt": "2026-12-02T22:28:43.015Z",
           "endedAtBasis": "first-confirmed-observation"
         }
