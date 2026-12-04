@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "timezone": "Europe/Berlin",
   "mode": "production",
-  "updatedAt": "2026-12-04T10:55:37+01:00",
+  "updatedAt": "2026-12-04T12:00:00+01:00",
   "coverage": [
     {
       "league": "Premier League",
@@ -153,16 +153,28 @@
         "xg": 3.9,
         "checkedAt": "2026-12-04T09:56:12+01:00"
       },
-      "status": "pending",
-      "attempts": 0,
-      "analysis": null,
+      "status": "partial",
+      "attempts": 1,
+      "analysis": {
+        "checkedAt": "2026-12-04T12:00:00+01:00",
+        "summary": "Bayern 2. (23 boda), SCP 11. (13, 16:16). Bayern posljednjih pet uključujući kup: 02.12? Hertha 6:1 (klub navodi utorak, 01.12), 28.11 Hamburg 0:0, 25.11 Lille 1:2, 20.11 Köln 1:1, 07.11 Mainz 2:1; 2W2D1L, 10:5, 3+ 3/5, GG 4/5. SCP 28.11 Schalke 8:1, 21.11 Leverkusen 0:4, 07.11 Frankfurt 2:2, 31.10 Gladbach 0:0, 24.10 Hamburg 1:0; 2W2D1L, 11:7, 3+ 3/5, GG 2/5. Bayern 20 domaćih bez poraza u svim takmičenjima; SCP 13 bundesligaških gostovanja bez pobjede. H2H šest pobjeda Bayerna, četiri dostupna rezultata 3:2, 3:2, 6:0, 4:0 (2014–2020, star uzorak). Bayern igrao kup 01.12, SCP odmara od 28.11. Klub potvrđuje izostanke Kane, Saibari, Neuer, Musiala, Laimer, Urbig, Davies, Gnabry, Kimmich (suspenzija), Upamecano upitan. Klub navodi svi SCP spremni, sekundarni izvori kontradiktorni. Predviđene formacije 4-2-3-1 i 3-4-2-1; SCP kompaktan i opasan u tranziciji. Sudija Christian Dingert prema Pitchlab, 5 mečeva, 3.8 žutih, 0 crvenih, 1 penal; bez pouzdane korekcije. 1: domaća dominacija protiv povreda; X: umor i kompaktni gost protiv razlike kvaliteta; 2: tranzicija i oslabljena odbrana protiv lošeg gostujućeg niza; 3+: istorija i nedavni rezultati protiv izostanka napadača; GG: rezervni golman i tranzicija protiv slabe gostujuće forme. FairXG 87/8/5/75/54, xG 3.9. Bez potvrđenih tržišnih kvota ne rangirati."
+      },
       "missing": [
-        "individual analysis",
-        "verified bookmaker odds"
+        "verified bookmaker odds",
+        "official referee appointment and fouls",
+        "full home/away results",
+        "team xG/xGA",
+        "independent probability estimates",
+        "confirmed lineups"
       ],
       "sources": [
         "https://www.livescore.mobi/football/2026-12-04/?tz=1",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-bundesliga-fc-bayern-sc-paderborn-07",
+        "https://fcbayern.com/kidsclub/de/news/2026/12/vorbericht-12.-bundesliga-spieltag-fc-bayern---sc-paderborn-07",
+        "https://football-fixtures.co.uk/match/bayern-munchen-vs-sc-paderborn-07-2026-12-04",
+        "https://pitchlabstats.com/match/2026-12-04-bayern-munich-paderborn",
+        "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12/fc-bayern-muenchen-vs-sc-paderborn-07/liveticker"
       ]
     },
     {
