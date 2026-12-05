@@ -108,11 +108,29 @@ test('available funds respect unresolved pre-existing stake when using copied pr
   const x=input(), local=path.join(__dirname,'..','data.json');
   x.data=JSON.parse(fs.readFileSync(local,'utf8'));
   // Use a simulated later date only; historical accounts may gain tickets after this code ships.
-  const open=Ghost.totals(x.data,date);const nonColliding=input();
-  const base=structuredClone(x.data);
-  for (const t of base.tickets) if(t.date===date) t.date='2000-01-01';
-  const p=proposal({...nonColliding,data:base});
-  assert.equal(p.bankBefore.available,Ghost.totals(base,date).available);
-  assert.equal(p.bankBefore.reserved,open.reserved);
+  const base={...x.data,tickets:x.data.tickets.filter(t=>t.date<date)};
+  const opening=Ghost.totals(base,date);
+  const p=proposal({...x,data:base});
+  assert.equal(p.bankBefore.available,opening.available);
+  assert.equal(p.bankBefore.reserved,opening.reserved);
   for(const t of p.tickets) assert.equal(t.stake,Ghost.allocation(p.bankBefore.available)[t.name]);
+});
+
+test('only matched as-of official evidence blocks production; ranked simulation remains available',()=>{
+  const x=input();
+  x.checkpoint.mode='production';
+  const last='2026-12-03T18:00:00+01:00';
+  const prior={id:'2026-12-03-fixevi',date:'2026-12-03',name:'Fixevi',bankBasis:10000,stake:650,
+    legs:[{home:'Old',away:'Visit',league:'Test league',kickoff:last,tip:'1',odds:1.5,status:'scheduled'},
+      {home:'Other',away:'Away',league:'Test league',kickoff:last,tip:'GG',odds:1.5,status:'scheduled'}]};
+  x.data.tickets.push(prior);
+  const fact={ticketId:prior.id,home:'Old',away:'Visit',kickoff:last,status:'final',homeScore:3,awayScore:0,source,checkedAt:now};
+  assert.equal(proposal({...x,phase:'publish'},[]).tickets.length,2);
+  assert.equal(proposal({...x,phase:'publish'},[{...fact,home:'Different team'}]).tickets.length,2);
+  assert.equal(proposal({...x,phase:'publish'},[{...fact,checkedAt:date+'T12:00:00+01:00'}]).tickets.length,2);
+  const held=proposal({...x,phase:'publish'},[fact]);
+  assert.equal(held.tickets.length,0);assert.equal(held.financialHold,true);assert.equal(held.ledgerConflicts.length,1);
+  assert.equal(proposal(x,[fact]).tickets.length,2);assert.equal(proposal({...x,phase:'rank'},[fact]).ranked.length,2);
+  Object.assign(prior.legs[0],{status:'final',homeScore:3,awayScore:0});
+  assert.equal(proposal({...x,phase:'publish'},[fact]).tickets.length,2);
 });

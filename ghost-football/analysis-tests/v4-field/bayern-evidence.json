@@ -133,7 +133,7 @@
       "home": {
         "source": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-bundesliga-fc-bayern-sc-paderborn-07",
         "summary": "Bez prvog strijelca, dva golmana i Kimmicha u sredini; Upamecano je pod znakom pitanja.",
-        "checkedAt": "2026-12-04T22:03:43+00:00",
+        "checkedAt": "2026-12-04T22:05:18+00:00",
         "players": [
           {
             "name": "Harry Kane",
@@ -190,7 +190,7 @@
       "away": {
         "source": "https://fcbayern.com/de/news/vorberichte/2026/12/vorschau-bundesliga-fc-bayern-sc-paderborn-07",
         "summary": "Zvanična najava domaćina prenosi da Paderborn ima na raspolaganju cijeli tim. Pojedini agregatori navode drugačije stanje; potvrda sastava ima veću vrijednost.",
-        "checkedAt": "2026-12-04T22:03:43+00:00",
+        "checkedAt": "2026-12-04T22:05:18+00:00",
         "players": []
       }
     },
@@ -284,7 +284,7 @@
       "away": "all-competitive"
     },
     "audit": {
-      "recordedAt": "2026-12-04T22:03:43+00:00",
+      "recordedAt": "2026-12-04T22:05:18+00:00",
       "usage": "RETROSPECTIVE MIGRATION TEST ONLY. Prior-to-kickoff sources and data only. Analyst assessments recorded after kickoff. No result or live score used. This archived assessment cannot be used for a new publication."
     }
   }

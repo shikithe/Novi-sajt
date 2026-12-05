@@ -1,0 +1,280 @@
+{
+  "2026-12-04-bologna-as-roma": {
+    "identity": {
+      "source": "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top"
+    },
+    "history": {
+      "home": [
+        {
+          "date": "2026-11-27",
+          "opponent": "Venezia",
+          "venue": "away",
+          "gf": 0,
+          "ga": 0,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-11-22",
+          "opponent": "Udinese",
+          "venue": "home",
+          "gf": 1,
+          "ga": 1,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Parma",
+          "venue": "away",
+          "gf": 2,
+          "ga": 1,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-10-31",
+          "opponent": "Monza",
+          "venue": "home",
+          "gf": 2,
+          "ga": 1,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-10-28",
+          "opponent": "Milan",
+          "venue": "away",
+          "gf": 4,
+          "ga": 2,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        }
+      ],
+      "away": [
+        {
+          "date": "2026-11-29",
+          "opponent": "Monza",
+          "venue": "home",
+          "gf": 4,
+          "ga": 0,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "PSG",
+          "venue": "away",
+          "gf": 2,
+          "ga": 2,
+          "competition": "UEFA Champions League",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Parma",
+          "venue": "away",
+          "gf": 5,
+          "ga": 1,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Sassuolo",
+          "venue": "home",
+          "gf": 3,
+          "ga": 0,
+          "competition": "Serie A",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        },
+        {
+          "date": "2026-11-03",
+          "opponent": "Manchester United",
+          "venue": "away",
+          "gf": 2,
+          "ga": 3,
+          "competition": "UEFA Champions League",
+          "source": "https://www.skysports.com/football/bologna-vs-roma/stats/556376"
+        }
+      ]
+    },
+    "venue": {
+      "home": {
+        "sample": 4,
+        "gf": 5,
+        "ga": 6,
+        "over25": 2,
+        "btts": 4,
+        "w": 1,
+        "d": 2,
+        "l": 1,
+        "from": "2026-09-19",
+        "to": "2026-11-22",
+        "source": "https://tipsterarea.com/match/bologna-roma-serie-a-italy-958309",
+        "competition": "Serie A"
+      },
+      "away": {
+        "sample": 5,
+        "gf": 17,
+        "ga": 11,
+        "over25": 5,
+        "btts": 5,
+        "w": 2,
+        "d": 2,
+        "l": 1,
+        "from": "2026-10-24",
+        "to": "2026-11-25",
+        "source": "https://tipsterarea.com/match/bologna-roma-serie-a-italy-958309",
+        "competition": "Serie A + Champions League"
+      }
+    },
+    "absences": {
+      "home": {
+        "source": "https://www.calciobologna.it/2026/12/04/bologna-roma-convocati-palladino-serie-a-2026-27/",
+        "summary": "Destri bok oslabljen je izostankom Holma. Miranda i De Silvestri vratili su se u kadar.",
+        "checkedAt": "2026-12-04T22:05:18+00:00",
+        "players": [
+          {
+            "name": "Emil Holm",
+            "status": "confirmed",
+            "reason": "oporavak nakon operacije"
+          },
+          {
+            "name": "El Azzouzi",
+            "status": "confirmed",
+            "reason": "nije se oporavio"
+          },
+          {
+            "name": "Happonen",
+            "status": "confirmed",
+            "reason": "nije se oporavio"
+          },
+          {
+            "name": "Enem",
+            "status": "confirmed",
+            "reason": "nije se oporavio"
+          }
+        ]
+      },
+      "away": {
+        "source": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-14/bologna-roma/formazioni",
+        "summary": "Rensch i Pellegrini nedostaju. Klupska lista potvrđuje Malena i Konéa u kadru. Malenovih 13 golova u 13 kola povećava važnost odluke o tome hoće li startovati.",
+        "checkedAt": "2026-12-04T22:05:18+00:00",
+        "players": [
+          {
+            "name": "Devyne Rensch",
+            "status": "confirmed",
+            "reason": "naveden kao indisponibile"
+          },
+          {
+            "name": "Lorenzo Pellegrini",
+            "status": "confirmed",
+            "reason": "naveden kao indisponibile"
+          },
+          {
+            "name": "Donyell Malen",
+            "status": "doubtful",
+            "reason": "u kadru; minutaža i početni sastav otvoreni"
+          }
+        ],
+        "additionalSources": [
+          "https://www.asroma.com/it/notizie/76325/i-convocati-giallorossi-per-bologna-roma",
+          "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top"
+        ]
+      }
+    },
+    "context": {
+      "source": "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top",
+      "summary": "Roma ima 40 golova u 13 kola. Bolonja je uzela samo šest bodova kod kuće. S druge strane, domaćin je odmarao dva dana duže i ima pobjedu u gostima kod Milana. Gosti su u gostima kod PSG-a i Manchester Uniteda postigli po dva gola; ubjedljive pobjede protiv Monze i Parme slabiji su test protiv ovako odmornog rivala."
+    },
+    "optional": {
+      "referee": {
+        "source": "https://www.aia-figc.it/dettaglio.asp?ID=28895",
+        "summary": "Matteo Marcenaro je zvanično delegiran. Nisu potvrđeni kompletni sezonski uzorci za penale i nadoknadu; nema korekcije za golove."
+      },
+      "h2h": {
+        "source": "https://tipsterarea.com/match/bologna-roma-serie-a-italy-958309",
+        "summary": "U regularnom vremenu: Bologna–Roma 0:2 (25.4.26), Roma–Bologna 3:3 (19.3.26), Bologna–Roma 1:1 (12.3.26), Roma–Bologna 1:0 (23.8.25), Bologna–Roma 2:2 (12.1.25). Dva remija bila su u eliminacionom dvomeču."
+      },
+      "lineups": {
+        "source": "https://www.asroma.com/it/notizie/76325/i-convocati-giallorossi-per-bologna-roma",
+        "summary": "Roma je objavila širi spisak sa Malenom, Castrom, Souléom i Dybalom; predviđeno učešće svih četvorice nije dokaz da će svi početi."
+      },
+      "advanced": {
+        "source": "https://statcaddie.co.uk/matches/bologna-vs-roma-04-dec-2026",
+        "summary": "U 12 prethodnih ligaških nastupa na odgovarajućem terenu, šest po klubu, GG je bio 8/12, 3+ 7/12. Roma je sačuvala mrežu na tri od šest ligaških gostovanja."
+      }
+    },
+    "markets": {
+      "1": {
+        "probability": 0.2,
+        "for": [
+          "Domaćin je bez poraza u svojih pet utakmica i u tom nizu je pobijedio Milan u gostima."
+        ],
+        "against": [
+          "Lošiji učinak na domaćem terenu i širina napada gostiju ograničavaju šansu jedinice."
+        ],
+        "rationale": "Dajem mali prostor za iznenađenje zbog odmora i Malenove neizvjesne minutaže.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      },
+      "X": {
+        "probability": 0.23,
+        "for": [
+          "Bologna dolazi iz dva uzastopna remija i imala je duži odmor."
+        ],
+        "against": [
+          "Roma je postigla najmanje dva gola i na dva zahtjevna evropska gostovanja."
+        ],
+        "rationale": "Remi ima smisla kao scenario ako je intenzitet domaćina održiv; cijena ne daje dovoljnu prednost.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      },
+      "2": {
+        "probability": 0.57,
+        "for": [
+          "Roma je postigla 16 golova u pet posljednjih nastupa, 40 u prvih 13 kola; ligaško gostovanje kod Parme dobila je 5:1."
+        ],
+        "against": [
+          "Bologna je bez poraza u pet i odmornija. Malen nije siguran starter."
+        ],
+        "rationale": "Blaga procijenjena prednost na arhiviranoj kvoti 1,84. Pogodno samo za test kombinacije uz redovnu ponovnu provjeru igrača i cijene.",
+        "uncertainty": "srednja do visoka",
+        "selected": true
+      },
+      "3+": {
+        "probability": 0.59,
+        "for": [
+          "Svih pet posljednjih Rominih utakmica prešlo je granicu; 7/12 ligaških nastupa iz odgovarajućih splitova takođe je završilo sa tri ili više."
+        ],
+        "against": [
+          "Dva najnovija susreta Bologne imala su nula i dva gola; njen domaći uzorak bio je mirniji od Rominih gostovanja."
+        ],
+        "rationale": "U arhiviranoj ponudi 1,93 iznad je procijenjene fer cijene. Smatram opravdanim testnim kandidatom čak i uz neizvjesnu minutažu Malena.",
+        "uncertainty": "srednja do visoka",
+        "selected": true
+      },
+      "GG": {
+        "probability": 0.56,
+        "for": [
+          "Bologna je pogađala u sve četiri posmatrane domaće utakmice, a Roma u svih pet posmatranih gostovanja."
+        ],
+        "against": [
+          "Roma je sačuvala mrežu u tri od šest ligaških gostovanja; evropski dio uzorka povećava udio otvorenih mečeva."
+        ],
+        "rationale": "Granica je blizu procjene. Za ovaj selekcijski krug prednost dajem 3+ i pobjedi Rome.",
+        "uncertainty": "srednja do visoka",
+        "selected": false
+      }
+    },
+    "coverage": {
+      "home": "all-competitive",
+      "away": "all-competitive"
+    },
+    "audit": {
+      "recordedAt": "2026-12-04T22:05:18+00:00",
+      "usage": "RETROSPECTIVE MIGRATION TEST ONLY. Prior-to-kickoff sources and data only. Analyst assessments recorded after kickoff. No result or live score used. This archived assessment cannot be used for a new publication."
+    }
+  }
+}

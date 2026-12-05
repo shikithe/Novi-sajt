@@ -1,0 +1,242 @@
+{
+  "checkedAt": "2026-12-04T22:04:35.806441+00:00",
+  "source": "https://github.com/shikithe/Novi-sajt",
+  "observedHead": "5c8b0905da69f7774a993435d7cfbb862262017e",
+  "publicSite": {
+    "url": "https://shikithe.github.io/Novi-sajt/ghost-football/",
+    "httpStatus": 200,
+    "archiveUrl": "https://shikithe.github.io/Novi-sajt/ghost-football/archive.html",
+    "archiveHttpStatus": 200,
+    "observedRendering": "The four financial fields loaded, along with today’s two tickets. Expanding older tickets showed the 30 November Golovi still waiting on Benfica–Famalicão. On the afternoon visit the available balance was EUR 8396.66 and the older stake EUR 326.11.",
+    "publicLedgerUpdatedAt": "2026-12-04T22:01:45.403Z"
+  },
+  "workflow": {
+    "active": true,
+    "source": "https://github.com/shikithe/Novi-sajt/blob/master/.github/workflows/ghost-live.yml",
+    "declaredSchedule": "2-57/5 * * * *",
+    "activeMatchPollSeconds": 60,
+    "browserRefreshSeconds": 30,
+    "observedRuns": [
+      {
+        "id": 47402255850,
+        "event": "workflow_dispatch",
+        "created_at": "2026-12-04T18:52:01Z",
+        "updated_at": "2026-12-04T18:52:07Z",
+        "status": "in_progress",
+        "conclusion": null,
+        "html_url": "https://github.com/shikithe/Novi-sajt/actions/runs/47402255850"
+      },
+      {
+        "id": 47397653860,
+        "event": "schedule",
+        "created_at": "2026-12-04T18:25:58Z",
+        "updated_at": "2026-12-04T18:52:03Z",
+        "status": "completed",
+        "conclusion": "cancelled",
+        "html_url": "https://github.com/shikithe/Novi-sajt/actions/runs/47397653860"
+      },
+      {
+        "id": 47345501938,
+        "event": "push",
+        "created_at": "2026-12-04T13:36:56Z",
+        "updated_at": "2026-12-04T18:52:04Z",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/shikithe/Novi-sajt/actions/runs/47345501938"
+      }
+    ],
+    "earlierSuccessfulScheduleRun": "https://github.com/shikithe/Novi-sajt/actions/runs/47309855650",
+    "interpretation": "A scheduled completion and a separate live run were observed. The cron specification does not guarantee a five-minute dispatch interval; a green run can contain per-leg mapping failures."
+  },
+  "ledgerEvaluation": {
+    "ledgerUpdatedAt": "2026-12-04T22:02:47.912Z",
+    "accountingDate": "2026-12-04",
+    "totalsFromCore": {
+      "bank": 9655.73,
+      "available": 8396.66,
+      "reserved": 1259.07,
+      "daily": 0,
+      "monthly": 944.08,
+      "stake": 932.96
+    },
+    "ticketStates": {
+      "won": 3,
+      "lost": 4,
+      "pending": 3
+    },
+    "settledStake": 3479.42,
+    "realizedProfit": -344.27,
+    "realizedRoi": -0.098945,
+    "finalMarketOutcomes": {
+      "1": {
+        "won": 3
+      },
+      "GG": {
+        "lost": 1
+      },
+      "3+": {
+        "lost": 2,
+        "won": 4
+      },
+      "2": {
+        "won": 4,
+        "lost": 2
+      }
+    },
+    "selectedForecasts": {
+      "n": 9,
+      "brier": 0.157621,
+      "meanProbability": 0.686522,
+      "observedRate": 0.777778
+    },
+    "forecastExclusions": {
+      "missingSourcedFractionalForecast": 7,
+      "notFinalOrVoid": 4
+    },
+    "byMarket": {
+      "2": {
+        "n": 4,
+        "brier": 0.14555,
+        "meanProbability": 0.7,
+        "observedRate": 0.75
+      },
+      "3+": {
+        "n": 4,
+        "brier": 0.188071,
+        "meanProbability": 0.667175,
+        "observedRate": 0.75
+      },
+      "1": {
+        "n": 1,
+        "brier": 0.0841,
+        "meanProbability": 0.71,
+        "observedRate": 1.0
+      }
+    },
+    "bySourceHost": {
+      "fairxg.com": {
+        "n": 9,
+        "brier": 0.157621,
+        "meanProbability": 0.686522,
+        "observedRate": 0.777778
+      }
+    },
+    "calibration": [
+      {
+        "lower": 0.0,
+        "upper": 0.2,
+        "n": 0,
+        "brier": null,
+        "meanProbability": null,
+        "observedRate": null
+      },
+      {
+        "lower": 0.2,
+        "upper": 0.4,
+        "n": 0,
+        "brier": null,
+        "meanProbability": null,
+        "observedRate": null
+      },
+      {
+        "lower": 0.4,
+        "upper": 0.6,
+        "n": 0,
+        "brier": null,
+        "meanProbability": null,
+        "observedRate": null
+      },
+      {
+        "lower": 0.6,
+        "upper": 0.8,
+        "n": 8,
+        "brier": 0.172811,
+        "meanProbability": 0.671087,
+        "observedRate": 0.75
+      },
+      {
+        "lower": 0.8,
+        "upper": 1.0,
+        "n": 1,
+        "brier": 0.0361,
+        "meanProbability": 0.81,
+        "observedRate": 1.0
+      }
+    ],
+    "scope": "Published selections only, across historical rule versions. ROI uses settled stakes. Binary Brier uses source-attributed pre-match model probabilities and recorded final outcomes, excluding VOID. Small samples do not establish calibration or profitability."
+  },
+  "discrepancies": [
+    {
+      "ticketId": "2026-11-30-golovi",
+      "home": "Benfica",
+      "away": "Famalicão",
+      "kickoff": "2026-11-30T21:15:00+01:00",
+      "status": "final",
+      "homeScore": 4,
+      "awayScore": 0,
+      "source": "https://www.fcfamalicao.pt/noticias/resultado-pesado/",
+      "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=20261130&limit=100",
+      "checkedAt": "2026-12-04T22:03:58.232537+00:00",
+      "espn": {
+        "league": "por.1",
+        "eventId": "401885386",
+        "homeId": "1929",
+        "awayId": "12698"
+      }
+    },
+    {
+      "ticketId": "2026-12-04-golovi",
+      "home": "Telstar",
+      "away": "Groningen",
+      "kickoff": "2026-12-04T20:00:00+01:00",
+      "status": "final",
+      "homeScore": 1,
+      "awayScore": 1,
+      "source": "https://www.espn.com/soccer/match/_/gameId/401875522",
+      "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=20261204&limit=100",
+      "checkedAt": "2026-12-04T22:03:58.230666+00:00",
+      "espn": {
+        "league": "ned.1",
+        "eventId": "401875522",
+        "homeId": "3735",
+        "awayId": "145"
+      }
+    },
+    {
+      "ticketId": "2026-12-04-fixevi",
+      "home": "Bologna",
+      "away": "Roma",
+      "kickoff": "2026-12-04T20:45:00+01:00",
+      "status": "final",
+      "homeScore": 1,
+      "awayScore": 0,
+      "source": "https://www.espn.com/soccer/match/_/gameId/401874984",
+      "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261204&limit=100",
+      "checkedAt": "2026-12-04T22:03:58.202942+00:00",
+      "espn": {
+        "league": "ita.1",
+        "eventId": "401874984",
+        "homeId": "107",
+        "awayId": "104"
+      }
+    }
+  ],
+  "reproduction": {
+    "failedInMemoryAliasCheck": "Original live.resolveMapping against ESPN 401885386 returns Verified fixture candidates: 0 for Famalicão vs FC Famalicao. ESPN home/away IDs and time agree. The noon nextPollDelay had returned null because old kickoff was outside the tracking window.",
+    "historicalInMemoryCase": {
+      "ticketId": "2026-11-30-golovi",
+      "assumeVerifiedEventMapping": true,
+      "bothOversWon": true,
+      "stake": 326.11,
+      "payout": 689.72,
+      "netProfit": 363.61
+    },
+    "publishedLedgerChangedByAudit": false
+  },
+  "archiveAndAccounting": {
+    "winOrLoss": "Separate core markets for live GG and 3+; 1/X/2 only after a final regular-time status. Official cancellation becomes void, interruption is delayed. A VOID leg uses multiplier 1. Core calculates net profit and chronological reservation from ticket records; duplicate date/type raises.",
+    "timing": "archiveAt takes the latest endedAt + 1 hour. Existing live sets endedAt to the first final observation; a delayed poll can move archive time past one hour from the actual whistle. Totals realize early when all outcomes resolve, even if other fixtures are still in progress, and their settlement date is the observed transition.",
+    "corrections": "Live recomputes state, updates unsettled/settled date and logs ticket-state or profit changes. A goal correction leaving ticket state and profit unchanged need not create a history record. Checks beyond 48h from endedAt are skipped.",
+    "bankDiscrepancy": "The replay does not rewrite historical stake bases. New production needs reconciliation of affected legs. Daily profit and archive timing require a defensible settlement time; an actual official end timestamp was not independently obtained."
+  }
+}

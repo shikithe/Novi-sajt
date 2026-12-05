@@ -301,7 +301,8 @@ function proposal({data,checkpoint:cp,now:time=new Date().toISOString(),phase='d
   const summary=p=>({type:p.type,choices:p.legs.map(l=>({fixture:l.fixtureId,tip:l.tip})),
     probability:p.probability,odds:p.odds,ev:p.ev});
   return {phase,tickets,validation,bankBefore,bankAfter,coverage,issues,excluded,ledgerConflicts:conflicts,
-    ledgerVerified:conflicts.length===0,
+    financialHold:conflicts.length>0,
+    ledgerNotice:conflicts.length ? 'Službeni rezultat se razlikuje od evidencije. Obračun je privremen do usklađivanja.' : null,
     ranked:chosen.map(summary),alternatives:Object.fromEntries(types.map(type=>[type,
       pairs[type].filter(p=>!chosen.includes(p)).slice(0,5).map(summary)])),
     combinations:Object.fromEntries(types.map(type=>[type,pairs[type].length])),

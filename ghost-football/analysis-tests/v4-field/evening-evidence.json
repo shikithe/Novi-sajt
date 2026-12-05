@@ -1,0 +1,538 @@
+{
+  "2026-12-04-sporting-cp-maritimo": {
+    "observedAt": "2026-12-04T22:05:20Z",
+    "retrospective": true,
+    "publicationEligibility": false,
+    "retrospectiveNote": "Naknadno testiranje strukture podataka na izvorima objavljenim prije početka. Uvedeni procenti su retrospektivni i isključeni su iz rangiranja, objave i kalibracije prognoza.",
+    "coverage": {
+      "home": "all-competitive",
+      "away": "all-competitive"
+    },
+    "history": {
+      "home": [
+        {
+          "date": "2026-11-29",
+          "opponent": "FC Porto",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "competition": "Primeira Liga",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "Manchester United",
+          "venue": "home",
+          "gf": 2,
+          "ga": 2,
+          "competition": "UEFA Champions League",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "União da Serra",
+          "venue": "home",
+          "gf": 4,
+          "ga": 0,
+          "competition": "Taça de Portugal",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Moreirense",
+          "venue": "home",
+          "gf": 1,
+          "ga": 0,
+          "competition": "Primeira Liga",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        },
+        {
+          "date": "2026-11-03",
+          "opponent": "Shakhtar Donetsk",
+          "venue": "away",
+          "gf": 1,
+          "ga": 0,
+          "competition": "UEFA Champions League",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        },
+        {
+          "date": "2026-10-30",
+          "opponent": "Casa Pia",
+          "venue": "away",
+          "gf": 2,
+          "ga": 0,
+          "competition": "Primeira Liga",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        },
+        {
+          "date": "2026-10-27",
+          "opponent": "Marítimo",
+          "venue": "home",
+          "gf": 2,
+          "ga": 1,
+          "competition": "Taça da Liga",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        },
+        {
+          "date": "2026-10-25",
+          "opponent": "Académico Viseu",
+          "venue": "home",
+          "gf": 1,
+          "ga": 2,
+          "competition": "Primeira Liga",
+          "source": "https://www.goal.com/en/team/sporting-cp/fixtures-results/7catg5lpivcmpf4xhggh6d8rk"
+        }
+      ],
+      "away": [
+        {
+          "date": "2026-11-27",
+          "opponent": "Nacional",
+          "venue": "home",
+          "gf": 1,
+          "ga": 2,
+          "competition": "Primeira Liga",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Chaves",
+          "venue": "home",
+          "gf": 0,
+          "ga": 0,
+          "competition": "Taça de Portugal",
+          "source": "https://diadejogo.pt/maritimo/resultados",
+          "note": "0:0 u igri, Marítimo je prošao na penale (3:2)."
+        },
+        {
+          "date": "2026-11-01",
+          "opponent": "Santa Clara",
+          "venue": "home",
+          "gf": 0,
+          "ga": 2,
+          "competition": "Primeira Liga",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "date": "2026-10-27",
+          "opponent": "Sporting CP",
+          "venue": "away",
+          "gf": 1,
+          "ga": 2,
+          "competition": "Taça da Liga",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "date": "2026-10-23",
+          "opponent": "Vitória de Guimarães",
+          "venue": "away",
+          "gf": 0,
+          "ga": 5,
+          "competition": "Primeira Liga",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "date": "2026-10-18",
+          "opponent": "Alcochetense",
+          "venue": "away",
+          "gf": 2,
+          "ga": 1,
+          "competition": "Taça de Portugal",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "date": "2026-10-10",
+          "opponent": "FC Porto",
+          "venue": "home",
+          "gf": 1,
+          "ga": 2,
+          "competition": "Primeira Liga",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "date": "2026-09-19",
+          "opponent": "Gil Vicente",
+          "venue": "away",
+          "gf": 1,
+          "ga": 1,
+          "competition": "Primeira Liga",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        },
+        {
+          "date": "2026-09-14",
+          "opponent": "Moreirense",
+          "venue": "away",
+          "gf": 1,
+          "ga": 3,
+          "competition": "Primeira Liga",
+          "source": "https://diadejogo.pt/maritimo/resultados"
+        }
+      ]
+    },
+    "absences": {
+      "home": {
+        "source": "https://leonino.pt/sporting-maritimo-202627-transmissao-onze-provavel-horarios-e",
+        "summary": "Prije početka su kao povrijeđeni navedeni Fotis Ioannidis i Nuno Santos. Odsustvo napadača umanjuje izbor pri rotaciji.",
+        "players": [
+          {
+            "name": "Fotis Ioannidis",
+            "reason": "povreda",
+            "status": "confirmed"
+          },
+          {
+            "name": "Nuno Santos",
+            "reason": "ponovne fizičke tegobe",
+            "status": "confirmed"
+          }
+        ],
+        "checkedAt": "2026-12-04T22:05:20Z"
+      },
+      "away": {
+        "source": "https://diadejogo.pt/noticias/van-der-gaag-mexe-no-maritimo-para-alvalade-2026-12-04",
+        "summary": "Suspenzije štopera Correije i veziste Guzza prisilile su Marítimo da promijeni sastav pred gostovanje u Lisabonu.",
+        "players": [
+          {
+            "name": "Romain Correia",
+            "reason": "suspenzija",
+            "status": "confirmed"
+          },
+          {
+            "name": "Raphael Guzzo",
+            "reason": "suspenzija",
+            "status": "confirmed"
+          }
+        ],
+        "checkedAt": "2026-12-04T22:05:20Z"
+      }
+    },
+    "context": {
+      "source": "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-maritimo-prediction-team-news-lineups_610338.html",
+      "summary": "Sporting je izgubio u Portu nakon četiri uzastopne takmičarske utakmice bez poraza, uključujući Evropu i kup protiv niželigaša. Marítimo je uoči puta imao devet kola bez pobjede. Domaći su imali pet, gosti sedam dana od posljednjeg nastupa. Promjena trenera Sportinga smanjuje težinu starijih uzoraka."
+    },
+    "optional": {
+      "h2h": {
+        "source": "https://soccerstats.ie/match/sporting-cp-maritimo-2026-12-04/",
+        "summary": "Sporting je 27. oktobra dobio kup-meč 2:1 na istom stadionu. Prethodna četiri starija susreta završila su 2:1, 1:0 za Marítimo, 5:0 i 1:1; tri sezone razmaka ograničavaju poređenje."
+      },
+      "advanced": {
+        "source": "https://forepitch.com/football/match/sporting-cp-maritimo-2026-12-04/",
+        "summary": "U deset prethodnih utakmica Forepitch daje 1,81/1,30 xG/xGA za Sporting, a 0,96/1,37 za Marítimo. Nezavisni meč-modeli u dnevnoj ponudi projektuju 3,3 do 3,35 ukupnih golova."
+      },
+      "referee": {
+        "source": "https://forepitch.com/football/match/sporting-cp-maritimo-2026-12-04/",
+        "summary": "Luís Godinho je imao 4,51 žutih, 0,17 crvenih i 27,5 faulova po meču na 82 prethodne utakmice od 2023. godine. Bez korekcije konačnog ishoda na toj osnovi."
+      },
+      "lineups": {
+        "source": "https://diadejogo.pt/noticias/sporting-muda-o-onze-para-receber-o-maritimo-2026-12-04",
+        "summary": "Jutarnja prognoza predviđala je izmjene u početnom timu Sportinga nakon poraza od Porta, uključujući Doumbiju i Zalazara. To je prije meča predstavljalo moguću rotaciju."
+      }
+    },
+    "markets": {
+      "1": {
+        "probability": 0.85,
+        "for": [
+          "Domaći su u zadnjih pet kod kuće imali tri pobjede, uključujući kup protiv istog rivala."
+        ],
+        "against": [
+          "Najubjedljivija pobjeda u posljednjih pet bila je protiv slabijeg kup-rivala. Kvota 1,14 zahtijevala je preko 87%."
+        ],
+        "uncertainty": "medium",
+        "rationale": "Predmeč modeli 85–86%, bez prednosti pri zabilježenoj cijeni.",
+        "selected": false
+      },
+      "2": {
+        "probability": 0.05,
+        "for": [
+          "Sporting je kod kuće izgubio od Académica, što pokazuje rizik favorita."
+        ],
+        "against": [
+          "Marítimo dugo bez prvenstvene pobjede, gostovanje sa dva suspendovana startera."
+        ],
+        "uncertainty": "medium",
+        "rationale": "Mala učestalost i velika neizvjesnost.",
+        "selected": false
+      },
+      "X": {
+        "probability": 0.1,
+        "for": [
+          "Sporting je 2:2 sa Unitedom pokazao da se njegova odbrana može probiti."
+        ],
+        "against": [
+          "Marítimo je izgubio tri posljednje međusobne utakmice u Lisabonu navedene u uzorku."
+        ],
+        "uncertainty": "medium",
+        "rationale": "Procjena unutar raspona dva ranije zabilježena modela.",
+        "selected": false
+      },
+      "3+": {
+        "probability": 0.62,
+        "for": [
+          "Četiri od pet prethodnih domaćih Sportinga i četiri od pet gostovanja Marítima dostigli su tri gola."
+        ],
+        "against": [
+          "Sporting je dva od posljednjih pet završio 1:0, a protiv Porta 0:2. Marítimo je dva puta ostao bez gola u posljednjih pet."
+        ],
+        "uncertainty": "medium",
+        "rationale": "Konzervativno ispod 63–64% predmeč modela; prag 67,6% za 1,48.",
+        "selected": false
+      },
+      "GG": {
+        "probability": 0.46,
+        "for": [
+          "Marítimo je postigao gol u oktobarskom kup-gostovanju u Lisabonu."
+        ],
+        "against": [
+          "Sporting je sačuvao mrežu na tri od pet takmičarskih utakmica. Velika razlika u procijenjenoj napadačkoj snazi."
+        ],
+        "uncertainty": "medium",
+        "rationale": "Među predmeč modelima postoji raspon 42–50%, što ne opravdava precizniju tvrdnju.",
+        "selected": false
+      }
+    }
+  },
+  "2026-12-04-toulouse-paris-saint-germain": {
+    "observedAt": "2026-12-04T22:05:20Z",
+    "retrospective": true,
+    "publicationEligibility": false,
+    "retrospectiveNote": "Predmeč izvori i model/kvote dostupni su za tehnički test. Tokom naknadne pretrage istorije prikazan je i rezultat uživo. Subjektivne vjerovatnoće i selekcije namjerno nisu unesene kako bi se izbjeglo curenje ishoda.",
+    "coverage": {
+      "home": "all-competitive",
+      "away": "all-competitive"
+    },
+    "history": {
+      "home": [
+        {
+          "date": "2026-11-29",
+          "opponent": "Rennes",
+          "venue": "home",
+          "gf": 3,
+          "ga": 2,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Lens",
+          "venue": "away",
+          "gf": 1,
+          "ga": 1,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-11-06",
+          "opponent": "Strasbourg",
+          "venue": "home",
+          "gf": 3,
+          "ga": 1,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-11-01",
+          "opponent": "Marseille",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-10-25",
+          "opponent": "Troyes",
+          "venue": "home",
+          "gf": 0,
+          "ga": 0,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-09-19",
+          "opponent": "Le Havre",
+          "venue": "home",
+          "gf": 3,
+          "ga": 2,
+          "competition": "Ligue 1",
+          "source": "https://statz.ai/team/toulouse/fixtures"
+        },
+        {
+          "date": "2026-09-03",
+          "opponent": "Lille",
+          "venue": "home",
+          "gf": 0,
+          "ga": 1,
+          "competition": "Ligue 1",
+          "source": "https://statz.ai/team/toulouse/fixtures"
+        }
+      ],
+      "away": [
+        {
+          "date": "2026-11-28",
+          "opponent": "Lorient",
+          "venue": "home",
+          "gf": 2,
+          "ga": 0,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "Roma",
+          "venue": "home",
+          "gf": 2,
+          "ga": 2,
+          "competition": "UEFA Champions League",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-11-21",
+          "opponent": "Nice",
+          "venue": "away",
+          "gf": 3,
+          "ga": 2,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-11-07",
+          "opponent": "Troyes",
+          "venue": "home",
+          "gf": 1,
+          "ga": 0,
+          "competition": "Ligue 1",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-11-03",
+          "opponent": "Villarreal",
+          "venue": "away",
+          "gf": 6,
+          "ga": 0,
+          "competition": "UEFA Champions League",
+          "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/"
+        },
+        {
+          "date": "2026-10-30",
+          "opponent": "Le Havre",
+          "venue": "away",
+          "gf": 5,
+          "ga": 1,
+          "competition": "Ligue 1",
+          "source": "https://statz.ai/team/paris-saint-germain/fixtures"
+        },
+        {
+          "date": "2026-10-17",
+          "opponent": "Strasbourg",
+          "venue": "away",
+          "gf": 3,
+          "ga": 1,
+          "competition": "Ligue 1",
+          "source": "https://statz.ai/team/paris-saint-germain/fixtures"
+        },
+        {
+          "date": "2026-10-14",
+          "opponent": "Manchester City",
+          "venue": "away",
+          "gf": 4,
+          "ga": 2,
+          "competition": "UEFA Champions League",
+          "source": "https://statz.ai/team/paris-saint-germain/fixtures"
+        }
+      ]
+    },
+    "absences": {
+      "home": {
+        "source": "https://www.lestitisdupsg.fr/a-la-une/%F0%9F%9A%A813j-l1-le-groupe-du-toulouse-fc-pour-la-reception-du-psg-officiel/",
+        "summary": "Dva igrača nedostaju na spisku: Nicolaisen zbog koljena i Messali uprkos povratku na trening. To utiče na izbor u posljednjoj liniji.",
+        "players": [
+          {
+            "name": "Rasmus Nicolaisen",
+            "reason": "povreda lijevog koljena",
+            "status": "confirmed"
+          },
+          {
+            "name": "Rafik Messali",
+            "reason": "izostavljen iz grupe nakon povratka na trening",
+            "status": "confirmed"
+          }
+        ],
+        "checkedAt": "2026-12-04T22:05:20Z"
+      },
+      "away": {
+        "source": "https://www.culturepsg.com/en/news/match/un-gros-retour-et-5-absents-dans-le-groupe-pour-toulouse-psg/61767",
+        "summary": "U grupu se vratio Nuno Mendes. Izostali su napadači Doué i Kvaratskhelia te Fabián Ruiz zbog mišićnih tegoba, uz rezervnog golmana Longonija.",
+        "players": [
+          {
+            "name": "Khvicha Kvaratskhelia",
+            "reason": "duža povreda",
+            "status": "confirmed"
+          },
+          {
+            "name": "Désiré Doué",
+            "reason": "duža povreda",
+            "status": "confirmed"
+          },
+          {
+            "name": "Fabián Ruiz",
+            "reason": "predostrožnost zbog tegoba u lijevoj butini",
+            "status": "confirmed"
+          },
+          {
+            "name": "Alessandro Longoni",
+            "reason": "oporavak od povrede butine",
+            "status": "confirmed"
+          }
+        ],
+        "checkedAt": "2026-12-04T22:05:20Z"
+      }
+    },
+    "context": {
+      "source": "https://ligue1.com/fr/articles/l1_article_6159-",
+      "summary": "Toulouse je uoči meča vezao dvije domaće pobjede, dok je PSG stigao poslije devet uzastopnih pobjeda u ligi. Lista posljednjih pet uključuje i evropske utakmice PSG-a protiv Rome i Villarreala."
+    },
+    "optional": {
+      "h2h": {
+        "source": "https://bet.ax/toulouse-vs-paris-saint-germain-preview/",
+        "summary": "PSG je pobijedio u četiri najnovija duela (3:1, 6:3, 1:0, 3:0), dok je Toulouse dobio peti 3:1 u maju 2024. Rotacije i promjene igrača smanjuju značaj starijih ishoda."
+      },
+      "advanced": {
+        "source": "https://fairxg.com/sport/football/match/toulouse-vs-paris-sg",
+        "summary": "Prije meča sačuvane projekcije FairXG dale su 1,17–1,84 golova, alternativni model 1,11–2,46. To su predviđanja, odvojena od stvarnih šansi stvorenih na utakmici."
+      },
+      "referee": {
+        "source": "https://predictstats.com/en/stats/ligue-1/referees",
+        "summary": "Mathieu Vernice je do 3. decembra pokazao 34 kartona na sedam sezonskih mečeva. Mali uzorak, bez prilagođavanja prognoze."
+      },
+      "lineups": {
+        "source": "https://www.psg.fr/content/le-groupe-parisien-pour-le-deplacement-a-toulouse-psg-ligue-1-2026-2027",
+        "summary": "PSG je objavio spisak 21 pozvanog igrača sa Mendesom. Spisak potvrđuje da je bio u konkurenciji bez pretpostavke o minutaži."
+      }
+    },
+    "markets": {
+      "1": {
+        "selected": false,
+        "probability": null,
+        "rationale": "Samostalna slijepa procjena nedostupna zbog vremena obrade. Ranije preuzeti FairXG i Verdict su pohranjeni odvojeno."
+      },
+      "2": {
+        "selected": false,
+        "probability": null,
+        "rationale": "Samostalna slijepa procjena nedostupna zbog vremena obrade. Ranije preuzeti FairXG i Verdict su pohranjeni odvojeno."
+      },
+      "X": {
+        "selected": false,
+        "probability": null,
+        "rationale": "Samostalna slijepa procjena nedostupna zbog vremena obrade. Ranije preuzeti FairXG i Verdict su pohranjeni odvojeno."
+      },
+      "3+": {
+        "selected": false,
+        "probability": null,
+        "rationale": "Samostalna slijepa procjena nedostupna zbog vremena obrade. Ranije preuzeti FairXG i Verdict su pohranjeni odvojeno."
+      },
+      "GG": {
+        "selected": false,
+        "probability": null,
+        "rationale": "Samostalna slijepa procjena nedostupna zbog vremena obrade. Ranije preuzeti FairXG i Verdict su pohranjeni odvojeno."
+      }
+    }
+  }
+}

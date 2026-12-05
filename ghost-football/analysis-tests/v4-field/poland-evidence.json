@@ -1,0 +1,661 @@
+{
+  "2026-12-04-wieczysta-krakow-korona-kielce": {
+    "checkedAt": "2026-12-05T07:45:27.237481+00:00",
+    "replay": {
+      "kind": "retrospective-prematch-facts",
+      "productionEligible": false,
+      "subjectiveForecastRecordedBeforeKickoff": false,
+      "note": "Pretraživanje obavljeno nakon utakmice. Izbori i subjektivni procenti nisu retrospektivno popunjeni. Datumi izvještaja odvojeni su od vremena ovog preuzimanja."
+    },
+    "history": {
+      "home": [
+        {
+          "date": "2026-11-29",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Legia Warszawa",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-11-23",
+          "venue": "home",
+          "gf": 2,
+          "ga": 1,
+          "opponent": "Motor Lublin",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "away",
+          "gf": 1,
+          "ga": 2,
+          "opponent": "Górnik Zabrze",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "home",
+          "gf": 1,
+          "ga": 3,
+          "opponent": "Jagiellonia Białystok",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-25",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Śląsk Wrocław",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "home",
+          "gf": 1,
+          "ga": 2,
+          "opponent": "Raków Częstochowa",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-12",
+          "venue": "away",
+          "gf": 1,
+          "ga": 2,
+          "opponent": "GKS Katowice",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-09",
+          "venue": "home",
+          "gf": 3,
+          "ga": 0,
+          "opponent": "Wisła Płock",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "away",
+          "gf": 2,
+          "ga": 2,
+          "opponent": "Widzew Łódź",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        }
+      ],
+      "away": [
+        {
+          "date": "2026-11-30",
+          "venue": "home",
+          "gf": 0,
+          "ga": 1,
+          "opponent": "Cracovia",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-11-20",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Piast Gliwice",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-11-07",
+          "venue": "home",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Radomiak Radom",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-11-02",
+          "venue": "away",
+          "gf": 0,
+          "ga": 1,
+          "opponent": "Zagłębie Lubin",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-29",
+          "venue": "away",
+          "gf": 1,
+          "ga": 2,
+          "opponent": "Polonia Warszawa",
+          "competition": "Puchar Polski",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "home",
+          "gf": 1,
+          "ga": 0,
+          "opponent": "GKS Katowice",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "away",
+          "gf": 1,
+          "ga": 6,
+          "opponent": "Lech Poznań",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-10-11",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Pogoń Szczecin",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-09-19",
+          "venue": "home",
+          "gf": 3,
+          "ga": 2,
+          "opponent": "Raków Częstochowa",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        },
+        {
+          "date": "2026-09-15",
+          "venue": "home",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Górnik Zabrze",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        }
+      ]
+    },
+    "coverage": {
+      "home": "all-competitive",
+      "away": "all-competitive"
+    },
+    "optional": {
+      "referee": {
+        "source": "https://pzpn.pl/public/system/files/articles/14278/7702-Komunikat-%20Ex.pdf",
+        "summary": "Mateusz Jenda prema delegiranju PZPN. Bez provjerenog uzorka kartona i penala nije izvršena korekcija tržišta."
+      },
+      "advanced": {
+        "source": "https://fairxg.com/sport/football/match/wieczysta-krakow-vs-korona-kielce",
+        "summary": "FairXG očekivani golovi prije meča: domaćin 1.47, gost 1.08. Ovo je projekcija, istorijski xGA i šutevi nisu potvrđeni."
+      },
+      "h2h": {
+        "attemptedSources": [
+          "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+        ],
+        "missingReason": "Izvor nema međusobnih utakmica.",
+        "impact": "H2H nije korišten za procjenu."
+      },
+      "lineups": {
+        "attemptedSources": [
+          "https://kielce.tvp.pl/96856971/wieczysta-krakow-korona-kielce-walka-o-przelamanie",
+          "https://injuriesandsuspensions.com/reports/ekstraklasa-2026-12-04-wieczysta-krakow-vs-korona-kielce"
+        ],
+        "missingReason": "Početne postave u času prvobitnog dnevnog presjeka nisu potvrđene.",
+        "impact": "Ostaje nesigurnost u vezi s rotacijama domaćina."
+      }
+    },
+    "attempts": [
+      {
+        "source": "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343",
+        "status": "reviewed",
+        "purpose": "All-competition history, excluding friendlies, and H2H."
+      }
+    ],
+    "absences": {
+      "home": {
+        "attemptedSources": [
+          "https://betora.app/team/wieczysta-krakow/injuries",
+          "https://injuriesandsuspensions.com/reports/ekstraklasa-2026-12-04-wieczysta-krakow-vs-korona-kielce"
+        ],
+        "summary": "Betora iz 22.11. odnosi se na prethodni meč, a trenutna lista je dostupna samo pretplatnicima; status ključnih domaćih igrača nije potvrđen.",
+        "players": []
+      },
+      "away": {
+        "source": "https://radiokielce.pl/1462479/kolendowicz-industria-kielce-pokazala-ze-mimo-przeciwnosci-losu-mozna-walczyc-do-konca/",
+        "summary": "Trener je potvrdio da zbog povreda izostaju Ameyaw, Lingr i Długosz. Najavljene prehlade nemaju imenovane igrače.",
+        "sourcePublishedAt": "2026-12-03T19:06:00+01:00",
+        "checkedAt": "2026-12-05T07:45:27.237481+00:00",
+        "players": [
+          {
+            "name": "Michael Ameyaw",
+            "status": "confirmed",
+            "reason": "Povreda prema konferenciji trenera."
+          },
+          {
+            "name": "Ondřej Lingr",
+            "status": "confirmed",
+            "reason": "Povreda prema konferenciji trenera."
+          },
+          {
+            "name": "Wiktor Długosz",
+            "status": "confirmed",
+            "reason": "Povreda prema konferenciji trenera."
+          }
+        ]
+      }
+    },
+    "context": {
+      "source": "https://radiokielce.pl/1462479/kolendowicz-industria-kielce-pokazala-ze-mimo-przeciwnosci-losu-mozna-walczyc-do-konca/",
+      "summary": "Wieczysta je posljednja, četiri boda od sigurne zone; Korona tri iznad zone ispadanja. Korona ima dan manje odmora. Jacek Zieliński je ranije vodio Koronu.",
+      "additionalSources": [
+        "https://kielce.tvp.pl/96856971/wieczysta-krakow-korona-kielce-walka-o-przelamanie",
+        "https://tipsterarea.com/match/wieczysta-krakow-korona-kielce-ekstraklasa-poland-958343"
+      ]
+    },
+    "markets": {
+      "1": {
+        "selected": false,
+        "for": [
+          "Korona četiri vezana takmičarska meča bez gola."
+        ],
+        "against": [
+          "Domaćin izgubio četiri od pet."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Visoka; oba tima loša forma."
+      },
+      "X": {
+        "selected": false,
+        "for": [
+          "Oba FairXG i alternativni model procjenjuju remi na 26%."
+        ],
+        "against": [
+          "Bez remija u posljednjih pet mečeva oba kluba."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Visoka zbog malog uzorka."
+      },
+      "2": {
+        "selected": false,
+        "for": [
+          "Domaćin je primio gol u svakom od pet mečeva."
+        ],
+        "against": [
+          "Korona izgubila pet uzastopno; tri potvrđena izostanka."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Visoka."
+      },
+      "3+": {
+        "selected": false,
+        "for": [
+          "Tri od posljednjih pet domaćina imala su najmanje tri gola."
+        ],
+        "against": [
+          "Kod gosta samo jedna od pet, i to u kupu."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Modeli se razilaze 47% i 60%."
+      },
+      "GG": {
+        "selected": false,
+        "for": [
+          "Obje ekipe su pogodile u tri od pet utakmica domaćina."
+        ],
+        "against": [
+          "Korona je dala samo jedan gol u pet."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "FairXG 52%, alternativni model 63%."
+      }
+    }
+  },
+  "2026-12-04-zaglebie-lubin-wisla-krakow": {
+    "checkedAt": "2026-12-05T07:45:27.237481+00:00",
+    "replay": {
+      "kind": "retrospective-prematch-facts",
+      "productionEligible": false,
+      "subjectiveForecastRecordedBeforeKickoff": false,
+      "note": "Pretraživanje obavljeno nakon utakmice. Izbori i subjektivni procenti nisu retrospektivno popunjeni. Datumi izvještaja odvojeni su od vremena ovog preuzimanja."
+    },
+    "history": {
+      "home": [
+        {
+          "date": "2026-11-28",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Widzew Łódź",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "home",
+          "gf": 2,
+          "ga": 0,
+          "opponent": "Górnik Zabrze",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-11-08",
+          "venue": "away",
+          "gf": 2,
+          "ga": 2,
+          "opponent": "Lech Poznań",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-11-02",
+          "venue": "home",
+          "gf": 1,
+          "ga": 0,
+          "opponent": "Korona Kielce",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-10-23",
+          "venue": "away",
+          "gf": 2,
+          "ga": 2,
+          "opponent": "Motor Lublin",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-10-18",
+          "venue": "home",
+          "gf": 1,
+          "ga": 0,
+          "opponent": "Jagiellonia Białystok",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-10-10",
+          "venue": "away",
+          "gf": 1,
+          "ga": 3,
+          "opponent": "Cracovia",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-09-20",
+          "venue": "home",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Wisła Płock",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-09-15",
+          "venue": "away",
+          "gf": 3,
+          "ga": 2,
+          "opponent": "Raków Częstochowa",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        }
+      ],
+      "away": [
+        {
+          "date": "2026-11-28",
+          "venue": "home",
+          "gf": 1,
+          "ga": 1,
+          "opponent": "Motor Lublin",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-11-21",
+          "venue": "away",
+          "gf": 0,
+          "ga": 0,
+          "opponent": "Radomiak Radom",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-11-06",
+          "venue": "home",
+          "gf": 2,
+          "ga": 1,
+          "opponent": "Cracovia",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-10-31",
+          "venue": "away",
+          "gf": 1,
+          "ga": 3,
+          "opponent": "Lech Poznań",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-10-24",
+          "venue": "home",
+          "gf": 2,
+          "ga": 1,
+          "opponent": "Raków Częstochowa",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-10-16",
+          "venue": "away",
+          "gf": 0,
+          "ga": 0,
+          "opponent": "Widzew Łódź",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-10-11",
+          "venue": "away",
+          "gf": 0,
+          "ga": 2,
+          "opponent": "Legia Warszawa",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-09-18",
+          "venue": "home",
+          "gf": 2,
+          "ga": 1,
+          "opponent": "Śląsk Wrocław",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        },
+        {
+          "date": "2026-09-11",
+          "venue": "home",
+          "gf": 2,
+          "ga": 0,
+          "opponent": "Jagiellonia Białystok",
+          "competition": "Ekstraklasa",
+          "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344"
+        }
+      ]
+    },
+    "coverage": {
+      "home": "all-competitive",
+      "away": "all-competitive"
+    },
+    "optional": {
+      "referee": {
+        "source": "https://pzpn.pl/public/system/files/articles/14278/7702-Komunikat-%20Ex.pdf",
+        "summary": "Bartosz Frankowski prema delegiranju PZPN. Bez provjerenog uzorka kartona i penala nije izvršena korekcija tržišta."
+      },
+      "advanced": {
+        "source": "https://fairxg.com/sport/football/match/zaglebie-vs-wisla",
+        "summary": "FairXG očekivani golovi prije meča: domaćin 1.43, gost 1.01. Ovo je projekcija, istorijski xGA i šutevi nisu potvrđeni."
+      },
+      "h2h": {
+        "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344",
+        "summary": "11.12.2021 Lubin–Wisła 2:1; 26.07.2021 Wisła–Lubin 3:0; 21.04.2021 Lubin–Wisła 4:1; 28.11.2020 Wisła–Lubin 1:2; 14.07.2020 Lubin–Wisła 3:1. Razmak od gotovo pet godina umanjuje njihovu vrijednost."
+      },
+      "lineups": {
+        "source": "https://www.goal.pl/artykuly/5bdcc081-c3e3-44b2-8ecd-5e7bef5772de-zag-ebie-lubin-wis-a-krakow-sk-ady-sytuacja-kadrowa-i-statystyki/",
+        "summary": "U pretpostavljenim formacijama domaćin 3-4-2-1 i gost 4-2-3-1. Zvanične postave objavljene u 19:30 po lokalnom vremenu, poslije roka za tiket.",
+        "latePrematchSource": "https://www.zaglebie.com/Aktualnosci/Pierwszy-zespol/kghm-zaglebie-lubin---wisla-krakow-sklady_n20529",
+        "lateSourcePublishedAt": "2026-12-04T19:30:00+01:00"
+      }
+    },
+    "attempts": [
+      {
+        "source": "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344",
+        "status": "reviewed",
+        "purpose": "All-competition history, excluding friendlies, and H2H."
+      }
+    ],
+    "absences": {
+      "home": {
+        "source": "https://www.goal.pl/artykuly/5bdcc081-c3e3-44b2-8ecd-5e7bef5772de-zag-ebie-lubin-wis-a-krakow-sk-ady-sytuacja-kadrowa-i-statystyki/",
+        "summary": "Reguła prijavljen kao odsutan, Burić, Kosmalski i Nalepa upitni prije dnevnog roka. Zvanična lista u 19:30 kasnije je pokazala da je Reguła na klupi; rana procjena o sigurnom izostanku nije pouzdana.",
+        "sourcePublishedAt": "2026-12-03T20:44:00+01:00",
+        "checkedAt": "2026-12-05T07:45:27.237481+00:00",
+        "players": [
+          {
+            "name": "Marcel Reguła",
+            "status": "unconfirmed",
+            "reason": "Opisana povreda koljena u najavi; klub ga u sastavu nešto kasnije navodi kao rezervu."
+          },
+          {
+            "name": "Jasmin Burić",
+            "status": "doubtful",
+            "reason": "Mišićni problemi u najavi prije meča."
+          },
+          {
+            "name": "Paweł Kosmalski",
+            "status": "doubtful",
+            "reason": "Mišićni problemi u najavi prije meča."
+          },
+          {
+            "name": "Michał Nalepa",
+            "status": "doubtful",
+            "reason": "Mišićni problemi u najavi prije meča."
+          }
+        ],
+        "additionalSources": [
+          "https://www.zaglebie.com/Aktualnosci/Pierwszy-zespol/kghm-zaglebie-lubin---wisla-krakow-sklady_n20529",
+          "https://injuriesandsuspensions.com/reports/ekstraklasa-2026-12-04-wieczysta-krakow-vs-korona-kielce"
+        ]
+      },
+      "away": {
+        "source": "https://www.goal.pl/artykuly/5bdcc081-c3e3-44b2-8ecd-5e7bef5772de-zag-ebie-lubin-wis-a-krakow-sk-ady-sytuacja-kadrowa-i-statystyki/",
+        "summary": "Igbekeme i Guillemenot bili su upitni zbog bola. Kasniji izvještaj od 11:21 UTC navodi Igbekemea kao odsutnog, a službeni sastav u 19:30 uključuje Guillemenota na klupi.",
+        "sourcePublishedAt": "2026-12-03T20:44:00+01:00",
+        "checkedAt": "2026-12-05T07:45:27.237481+00:00",
+        "players": [
+          {
+            "name": "James Igbekeme",
+            "status": "doubtful",
+            "reason": "Različit stepen sigurnosti u dvije najave."
+          },
+          {
+            "name": "Jérémy Guillemenot",
+            "status": "doubtful",
+            "reason": "Ranija najava; potvrđena kasnija nominacija na klupu."
+          }
+        ],
+        "additionalSources": [
+          "https://www.zaglebie.com/Aktualnosci/Pierwszy-zespol/kghm-zaglebie-lubin---wisla-krakow-sklady_n20529",
+          "https://injuriesandsuspensions.com/reports/ekstraklasa-2026-12-04-wieczysta-krakow-vs-korona-kielce"
+        ]
+      }
+    },
+    "context": {
+      "source": "https://www.goal.pl/artykuly/5bdcc081-c3e3-44b2-8ecd-5e7bef5772de-zag-ebie-lubin-wis-a-krakow-sk-ady-sytuacja-kadrowa-i-statystyki/",
+      "summary": "Oba tima ušla su s 26 bodova. Wisła još traži prvu ligašku pobjedu u gostima; ostvarila je jedan gol u četiri posljednja gostovanja. Zagłębie je pobjedom bez primljenog gola završilo tri od četiri posljednja takmičarska meča kod kuće.",
+      "additionalSources": [
+        "https://tipsterarea.com/match/zaglebie-lubin-wisla-krakow-ekstraklasa-poland-958344",
+        "https://pogonsportnet.pl/aktualnosci/zapowiedz-17-kolejki-ekstraklasy-pogon-podejmuje-wicelidera/"
+      ]
+    },
+    "markets": {
+      "1": {
+        "selected": false,
+        "for": [
+          "Tri domaće prvenstvene pobjede bez primljenog gola u novijem uzorku."
+        ],
+        "against": [
+          "Po FairXG ponudi domaćinu pripada 28%."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Malen uzorak."
+      },
+      "X": {
+        "selected": false,
+        "for": [
+          "Dva remija u pet za svaki tim."
+        ],
+        "against": [
+          "Oba modela daju ispod 30% na remi."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Rijetkost u davnim H2H nije prenosiva na sadašnjost."
+      },
+      "2": {
+        "selected": false,
+        "for": [
+          "FairXG 43%, a alternativni model 42%."
+        ],
+        "against": [
+          "Gošći nijedna ligaška pobjeda na gostovanjima; samo jedan pogodak u posljednja četiri."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Modeli i domaća/gostujuća forma daju različite signale."
+      },
+      "3+": {
+        "selected": false,
+        "for": [
+          "Wisła je imala tri takva rezultata u pet utakmica."
+        ],
+        "against": [
+          "Lubin je u tri domaće pobjede sačuvao mrežu."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Uzorke gostovanja i domaćinstava valja odvojiti."
+      },
+      "GG": {
+        "selected": false,
+        "for": [
+          "Dvije od posljednjih pet utakmica Lubina i četiri od pet Wisłe sa golovima oba tima."
+        ],
+        "against": [
+          "Wisła samo jednom pogodila u četiri gostovanja."
+        ],
+        "probability": null,
+        "rationale": "Retrospektivna evidencija prije meča. Vlastita vjerovatnoća nije zabilježena prije saznanja rezultata.",
+        "uncertainty": "Projekcije oko 50%; važan efekat mjesta odigravanja."
+      }
+    }
+  }
+}

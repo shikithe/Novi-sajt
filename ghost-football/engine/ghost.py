@@ -114,7 +114,7 @@ def merge_offer(cp, offer):
             by_id[new["id"]] = new
             continue
         old["sourceIneligible"] = bool(new.get("ineligibleForPublication"))
-        for key in ("fairxg", "odds", "alternatives", "tipUrl", "fairUrl", "liveUrl", "espn", "espnId", "leagueCode", "homeId", "awayId", "sources", "scheduleSource", "matchStatus", "scheduleConflicts", "scheduleCheckedAt", "homeTeam", "awayTeam"):
+        for key in ("fairxg", "odds", "alternatives", "tipUrl", "fairUrl", "liveUrl", "espn", "espnId", "leagueCode", "homeId", "awayId", "sources", "scheduleSource", "sourceEvidence", "matchStatus", "scheduleConflicts", "scheduleCheckedAt", "homeTeam", "awayTeam"):
             value = new.get(key)
             if value:
                 if isinstance(value,dict) and isinstance(old.get(key),dict):
@@ -139,7 +139,7 @@ def merge_offer(cp, offer):
 def decide(fixture, evidence):
     from research import prepare_evidence, analyze_fixture
     f = copy.deepcopy(fixture)
-    cached = f.get("researchEvidence", {})
+    cached = overlay(f.get("sourceEvidence", {}), f.get("researchEvidence", {}))
     acquired = {} if all(cached.get("history",{}).get(k) or evidence.get("history",{}).get(k)
                          for k in ("home","away")) else prepare_evidence(f)
     # Work-sourced records carry their actual observation times.
@@ -238,8 +238,15 @@ def main():
             if not cp: raise ValueError("checkpoint missing")
             if opt.command=="validate": return proposals(data,cp)
             return publish_tickets(store,cp,now=iso() if test else None,production_enabled=not test,test=test)
-        if not test and (len([t for t in data["tickets"] if t["date"]==opt.date])>=2 or (cp and inspect_window(cp,clock())=="closed") or not 9<=clock().hour<15):
-            return {"status":"closed","publishedIds":[t["id"] for t in data["tickets"] if t["date"]==opt.date]}
+        if not test:
+            observed=clock()
+            ids=[t["id"] for t in data["tickets"] if t["date"]==opt.date]
+            if len(ids)>=2 or not 9<=observed.hour<15 or (cp and inspect_window(cp,observed)=="closed"):
+                if cp and (len(ids)>=2 or observed.hour>=15):
+                    cp["publication"].update(status="closed", publishedIds=ids,
+                        reason="Both tickets exist" if len(ids)>=2 else "Daily publication deadline passed")
+                    save()
+                return {"status":"closed","publishedIds":ids}
         from collect import collect_day
         started=time.monotonic()
         if opt.offer:
@@ -290,8 +297,17 @@ def main():
             f["ineligibleForPublication"]=bool(f.get("scheduleConflicts") or f.get("sourceIneligible")) or now.hour>=15 or now.date().isoformat()!=opt.date or (kickoff-now).total_seconds()<3600 or f.get("matchStatus", "scheduled") not in {"scheduled","pre"}
         cp["runs"][-1].update(finishedAt=iso(),elapsedSeconds=round(time.monotonic()-started,2),processed=len(queue))
         window=inspect_window(cp,now)
+        result=proposals(data,cp)
+        if (now.date().isoformat() > opt.date or (now.date().isoformat() == opt.date and now.hour>=15)):
+            cp["publication"].update(status="closed",reason="Daily publication deadline passed",
+                                     closedAt=cp["publication"].get("closedAt",iso()))
+        cp["lastInspection"]={"at":iso(), "window":window, "counts":progress(cp),
+                              "publishedIdsInLedger":[t["id"] for t in data["tickets"] if t["date"]==opt.date],
+                              "bank":result["bankBefore"], "financialHold":result.get("financialHold",False),
+                              "ledgerConflicts":result.get("ledgerConflicts",[]),
+                              "validationIssues":result.get("issues",[])}
         save()
-        return {"mode":mode,"window":window,"progress":progress(cp),"proposal":proposals(data,cp)}
+        return {"mode":mode,"window":window,"progress":progress(cp),"proposal":result}
 
 if __name__=="__main__":
     try: print(json.dumps(main(),ensure_ascii=False,indent=2))

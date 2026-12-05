@@ -62,6 +62,27 @@ ALIASES = {
     'famalicao':['FC Famalicão','Famalicão'],'toulouse':['Toulouse FC'], 'bologna':['Bologna FC 1909'], 'wieczysta-krakow':['KS Wieczysta Krakow'],
     'zaglebie-lubin':['Zaglebie','KGHM Zaglebie Lubin'], 'wisla-krakow':['Wisla','Wisla Krakow SA'],
 }
+# Names confirmed against the paired teams, competition and UTC kickoff on 5 Dec.
+# Senior, reserve and age-group names remain separate.
+ALIASES.update({
+    'racing-santander':['Santander'], 'deportivo-la-coruna':['La Coruna','Deportivo A Coruna','Deportivo'],
+    'cracovia':['Cracovia Krakow'], 'como':['Como 1907'], 'augsburg':['FC Augsburg'],
+    'fc-koln':['FC Cologne','1. FC Köln'], 'bayer-leverkusen':['Leverkusen'],
+    'borussia-monchengladbach':["M'gladbach","Borussia M'gladbach",'Borussia Mönchengladbach'],
+    'freiburg':['SC Freiburg'], 'hoffenheim':['TSG Hoffenheim'], 'mainz':['Mainz 05'],
+    'union-berlin':['1. FC Union Berlin'], 'hamburger-sv':['Hamburg SV','Hamburg','Hamburger'],
+    'bournemouth':['AFC Bournemouth'], 'hull-city':['Hull'], 'leeds-united':['Leeds'],
+    'ipswich-town':['Ipswich'], 'coventry-city':['Coventry'], 'st-johnstone':['Saint Johnstone'],
+    'dundee':['Dundee FC'], 'crvena-zvezda':['Crvena zvezda Belgrade','FK Crvena Zvezda'],
+    'rayo-vallecano':['Vallecano'], 'willem-ii':['Willem II Tilburg'], 'feyenoord':['Feyenoord Rotterdam'],
+    'nacional':['C.D. Nacional'], 'auxerre':['AJ Auxerre'], 'eintracht-frankfurt':['Ein Frankfurt'],
+    'real-sociedad':['Sociedad'], 'nottingham-forest':["Nott'm Forest",'Nottingham'],
+    'brighton':['Brighton & Hove Albion'], 'st-mirren':['Saint Mirren'], 'hearts':['Heart of Midlothian'],
+    'nec-nijmegen':['Nijmegen'], 'fc-porto':['Porto'], 'legia-warszawa':['Legia'],
+    'monaco':['AS Monaco'], 'le-havre':['Le Havre AC'], 'fortuna-sittard':['For Sittard'],
+    'pec-zwolle':['FC Zwolle','Zwolle'], 'celta-vigo':['Celta'], 'manchester-city':['Man City'],
+    'braga':['SC Braga','Sp Braga'],
+})
 ALIAS_KEY = {normal(alias): key for key, aliases in ALIASES.items() for alias in aliases+[key]}
 
 
@@ -147,11 +168,11 @@ def tip_index(page, day):
     for m in parts:
         if m[1]: league=TIP_NAMES.get(clean(m[1])); continue
         if not league: continue
-        body=m[3]; clock=pick(r'class="time">([^<]+)',body)
-        home=pick(r'class="home"><span>(.*?)</span>',body);away=pick(r'class="away"><span>(.*?)</span>',body)
+        body=m[3]; clock=pick(r'class="time(?: [^"]*)?">([^<]+)',body)
+        home=pick(r'class="home"><span(?: [^>]*)?>(.*?)</span>',body);away=pick(r'class="away"><span(?: [^>]*)?>(.*?)</span>',body)
         if not re.fullmatch(r'\d{1,2}:\d{2}',clock) or not home or not away: raise ValueError('unrecognized schedule row')
         when=datetime.combine(day,wall_time.fromisoformat(clock),UTC)
-        state=pick(r'<span class="status ([^" ]+)',body) or 'unknown'
+        state=pick(r'<span class="status ([^" ]+)',body) or ('started' if 'notime started' in body else 'unknown')
         rows.append({'league':league,'home':home,'away':away,'kickoff':when.isoformat(),'matchStatus':state,'tipUrl':urljoin(TIP,attr(m[2],'href'))})
     if 'class="game' not in page or 'class="league-name"' not in page: raise ValueError('unrecognized TipsterArea listing')
     return rows
@@ -193,7 +214,7 @@ def tip_detail(page, fixture, url, when):
         for row in re.findall(r'<tr>(.*?)</tr>',table,re.S):
             book=pick(r'<img[^>]+alt="([^"]+)"',row)
             if not book: continue
-            prices=[odds_value(x) for x in re.findall(r'<td class="odd">([^<]+)</td>',row)]
+            prices=[odds_value(x) for x in re.findall(r'<td class="odd(?: [^"]*)?">([^<]+)</td>',row)]
             choices=[]
             if kind=='Standard 1X2' and headers[1:]==['1','X','2'] and len(prices)==3: choices=zip(MARKETS[:3],prices)
             if kind=='Over/Under' and headers[1:]==['Goals','Under','Over'] and len(prices)==2 and pick(r'<td class="center">([^<]+)',row)=='2.5': choices=[('3+',prices[1])]
@@ -202,6 +223,54 @@ def tip_detail(page, fixture, url, when):
                 if price and price>offers.get(market,{}).get('value',0):
                     offers[market]={'value':price,'provider':book,'source':url,'checkedAt':when,'sourceUpdatedAt':updated,'type':'bookmaker'}
     return offers
+
+
+def team_histories(page, fixture, url, when):
+    """Read the two all-competition Last Matches tables and the separate H2H sample."""
+    evidence = {'history': {}, 'coverage': {}, 'optional': {}}
+    tables = re.findall(r'<h2>([^<]+)</h2>\s*</div>\s*<table class="games-stat">(.*?)</table>', page, re.S)
+    for title, table in tables:
+        h2h = title.strip() == 'Head to Head'
+        team = clean(title).removesuffix(' - Last Matches')
+        side = next((s for s in ('home','away') if team_key(team)==team_key(fixture[s])), None)
+        if not h2h and (not side or not title.endswith(' - Last Matches')):
+            continue
+        rows=[]; complete=True
+        for raw in re.findall(r'<tr[^>]*>(.*?)</tr>', table, re.S):
+            cells={classes.split()[0]:clean(value) for classes,value in re.findall(
+                r'<td class="([^"]+)"[^>]*>(.*?)</td>',raw,re.S)}
+            if not cells: continue
+            try:
+                played=datetime.strptime(cells['date'],'%d.%m.%Y').date()
+                if played >= instant(fixture['kickoff']).astimezone(BERLIN).date(): continue
+                comp=cells['tourn']
+                if any(x in comp.casefold() for x in ('friendly','friendlies','testspiel','amical')):continue
+                score=re.fullmatch(r'(\d+)\s*-\s*(\d+)',cells['result'])
+                if not score: raise ValueError('no regulation score')
+                h,a=int(score[1]),int(score[2])
+                names=[team_key(cells[k]) for k in ('hteam','ateam')]
+                if h2h:
+                    if sorted(names)!=sorted(team_key(fixture[k]) for k in ('home','away')):raise ValueError('wrong pair')
+                    rows.append({'date':played.isoformat(),'home':cells['hteam'],'away':cells['ateam'],
+                                 'homeScore':h,'awayScore':a,'competition':comp,'source':url})
+                else:
+                    match=team_key(fixture[side])
+                    if names.count(match)!=1: raise ValueError('wrong team')
+                    at_home=names[0]==match
+                    rows.append({'date':played.isoformat(),'opponent':cells['ateam' if at_home else 'hteam'],
+                                 'venue':'home' if at_home else 'away','gf':h if at_home else a,
+                                 'ga':a if at_home else h,'competition':comp,'source':url})
+            except (KeyError,ValueError):
+                complete=False
+        rows.sort(key=lambda x:x['date'],reverse=True)
+        if h2h and rows:
+            evidence['optional']['h2h']={'source':url,'checkedAt':when,'matches':rows[:5],
+                'summary':'Posljednji međusobni rezultati: '+', '.join(
+                    f"{r['date']} {r['home']} {r['homeScore']}–{r['awayScore']} {r['away']}" for r in rows[:5])}
+        elif side and rows:
+            evidence['history'][side]=rows
+            evidence['coverage'][side]='all-competitive' if complete and len(rows)>=5 else 'partial'
+    return evidence
 
 
 def fair_detail(page, fx, url, when):
@@ -242,7 +311,9 @@ def enrich_fixture(fixture, fetcher=fetch):
                 model,quotes=fair_detail(page,fx,url,when)
                 if model: fx['fairxg']=model
                 fx['aggregatedMarketOdds']=quotes
-            else: prices.update(tip_detail(page,fx,url,when))
+            else:
+                prices.update(tip_detail(page,fx,url,when))
+                fx['sourceEvidence']=team_histories(page,fx,url,when)
             fx['kickoffRecheckedAt']=when
         except (OSError,ValueError,TypeError,KeyError) as e: fx['collectorErrors'].append({'source':url,'error':str(e),'checkedAt':stamp()})
     fx['odds']=prices;return fx
