@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T18:37:20.796Z",
+  "updatedAt": "2026-12-06T18:38:22.745Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1059,7 +1059,7 @@
           "fairXgProbability": 0.69,
           "analysis": "Juventus ima tri pobjede u pet, a Udinese dopušta 2,06 xG po utakmici u dostupnom uzorku. Yıldız izostaje, pa spuštam procjenu domaće pobjede na 67%; cijena traži 66,2%. Sudija Rosario Abisso.",
           "status": "live",
-          "homeScore": 3,
+          "homeScore": 4,
           "awayScore": 0,
           "espn": {
             "league": "ita.1",
@@ -1069,8 +1069,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "80'",
-          "updatedAt": "2026-12-06T18:37:20.796Z"
+          "clock": "81'",
+          "updatedAt": "2026-12-06T18:38:22.745Z"
         }
       ],
       "publicationReview": {
@@ -1116,7 +1116,7 @@
           "fairXgProbability": 0.55,
           "analysis": "Pet posljednjih utakmica Juventusa i četiri od pet u domaćem uzorku prešli su granicu. Izostanak Yıldıza smanjuje očekivanje golova; moja procjena 56%, uz rizik da Udinese ostane bez gola. Sudija Rosario Abisso.",
           "status": "live",
-          "homeScore": 3,
+          "homeScore": 4,
           "awayScore": 0,
           "espn": {
             "league": "ita.1",
@@ -1126,8 +1126,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "80'",
-          "updatedAt": "2026-12-06T18:37:20.796Z"
+          "clock": "81'",
+          "updatedAt": "2026-12-06T18:38:22.745Z"
         },
         {
           "home": "Milan",
