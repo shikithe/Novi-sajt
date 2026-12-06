@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T18:08:18.957Z",
+  "updatedAt": "2026-12-06T18:09:20.875Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1027,7 +1027,7 @@
           "analysis": "Elversberg ima četiri poraza u pet i slabiji učinak u šansama. Chabot i Spalt nedostaju, Jeltsch je upitan, pa pobjedu gosta dajem 54%. Sudija Max Burda.",
           "status": "live",
           "homeScore": 4,
-          "awayScore": 1,
+          "awayScore": 2,
           "espn": {
             "league": "ger.1",
             "eventId": "401884710",
@@ -1036,8 +1036,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "77'",
-          "updatedAt": "2026-12-06T18:08:18.957Z"
+          "clock": "78'",
+          "updatedAt": "2026-12-06T18:09:20.875Z"
         },
         {
           "home": "Juventus",
@@ -1057,7 +1057,7 @@
           "fairXgProbability": 0.69,
           "analysis": "Juventus ima tri pobjede u pet, a Udinese dopušta 2,06 xG po utakmici u dostupnom uzorku. Yıldız izostaje, pa spuštam procjenu domaće pobjede na 67%; cijena traži 66,2%. Sudija Rosario Abisso.",
           "status": "live",
-          "homeScore": 1,
+          "homeScore": 2,
           "awayScore": 0,
           "espn": {
             "league": "ita.1",
@@ -1067,8 +1067,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "51'",
-          "updatedAt": "2026-12-06T18:08:18.957Z"
+          "clock": "52'",
+          "updatedAt": "2026-12-06T18:09:20.875Z"
         }
       ],
       "publicationReview": {
@@ -1104,7 +1104,7 @@
           "fairXgProbability": 0.55,
           "analysis": "Pet posljednjih utakmica Juventusa i četiri od pet u domaćem uzorku prešli su granicu. Izostanak Yıldıza smanjuje očekivanje golova; moja procjena 56%, uz rizik da Udinese ostane bez gola. Sudija Rosario Abisso.",
           "status": "live",
-          "homeScore": 1,
+          "homeScore": 2,
           "awayScore": 0,
           "espn": {
             "league": "ita.1",
@@ -1114,8 +1114,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "51'",
-          "updatedAt": "2026-12-06T18:08:18.957Z"
+          "clock": "52'",
+          "updatedAt": "2026-12-06T18:09:20.875Z"
         },
         {
           "home": "Milan",
