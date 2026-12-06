@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T16:44:26.295Z",
+  "updatedAt": "2026-12-06T16:45:28.305Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1026,7 +1026,7 @@
           "fairXgProbability": 0.53,
           "analysis": "Elversberg ima četiri poraza u pet i slabiji učinak u šansama. Chabot i Spalt nedostaju, Jeltsch je upitan, pa pobjedu gosta dajem 54%. Sudija Max Burda.",
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 1,
           "awayScore": 0,
           "espn": {
             "league": "ger.1",
@@ -1036,8 +1036,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "13'",
-          "updatedAt": "2026-12-06T16:44:26.295Z"
+          "clock": "15'",
+          "updatedAt": "2026-12-06T16:45:28.305Z"
         },
         {
           "home": "Juventus",
@@ -1066,7 +1066,9 @@
             "awayId": "118"
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
-          "mappedAt": "2026-12-06T14:10:54.068Z"
+          "mappedAt": "2026-12-06T14:10:54.068Z",
+          "clock": "0'",
+          "updatedAt": "2026-12-06T16:45:28.305Z"
         }
       ],
       "publicationReview": {
@@ -1111,7 +1113,9 @@
             "awayId": "118"
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
-          "mappedAt": "2026-12-06T14:10:54.068Z"
+          "mappedAt": "2026-12-06T14:10:54.068Z",
+          "clock": "0'",
+          "updatedAt": "2026-12-06T16:45:28.305Z"
         },
         {
           "home": "Milan",
