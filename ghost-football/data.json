@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T17:19:39.761Z",
+  "updatedAt": "2026-12-06T17:20:41.678Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1067,8 +1067,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "19'",
-          "updatedAt": "2026-12-06T17:19:39.761Z"
+          "clock": "20'",
+          "updatedAt": "2026-12-06T17:20:41.678Z"
         }
       ],
       "publicationReview": {
@@ -1114,8 +1114,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "19'",
-          "updatedAt": "2026-12-06T17:19:39.761Z"
+          "clock": "20'",
+          "updatedAt": "2026-12-06T17:20:41.678Z"
         },
         {
           "home": "Milan",
