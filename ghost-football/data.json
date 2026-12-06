@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T19:44:22.181Z",
+  "updatedAt": "2026-12-06T19:47:02.431Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1151,9 +1151,9 @@
           "analystProbability": 0.63,
           "fairXgProbability": 0.56,
           "analysis": "Tri gola ili više u 10 od 12 relevantnih utakmica Milan kod kuće i Parma u gostima. Milan može prelomiti meč, ali posljednjih 10 Parma je stvarala manje od 1 xG po nastupu; rizik rezultata 2:0. Sudija Daniele Chiffi.",
-          "status": "scheduled",
-          "homeScore": null,
-          "awayScore": null,
+          "status": "live",
+          "homeScore": 0,
+          "awayScore": 0,
           "espn": {
             "league": "ita.1",
             "eventId": "401874995",
@@ -1162,8 +1162,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "0'",
-          "updatedAt": "2026-12-06T19:44:22.181Z"
+          "clock": "1'",
+          "updatedAt": "2026-12-06T19:47:02.431Z"
         }
       ],
       "publicationReview": {
