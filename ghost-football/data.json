@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T20:09:49.090Z",
+  "updatedAt": "2026-12-06T20:10:51.334Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -779,7 +779,7 @@
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-12-06T20:05:39.708Z",
+          "updatedAt": "2026-12-06T20:10:51.334Z",
           "endedAt": "2026-12-04T21:38:49.045Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -840,7 +840,7 @@
           "clock": "90'+5'",
           "endedAt": "2026-12-04T22:58:00+01:00",
           "endedAtBasis": "first-confirmed-observation",
-          "updatedAt": "2026-12-06T20:05:39.708Z",
+          "updatedAt": "2026-12-06T20:10:51.334Z",
           "resultSource": "https://www.bolognafc.it/bologna-roma-1-0/"
         }
       ],
@@ -924,7 +924,7 @@
           "clock": "90'+5'",
           "endedAt": "2026-12-04T23:59:59+01:00",
           "endedAtBasis": "first-confirmed-observation",
-          "updatedAt": "2026-12-06T20:05:39.708Z",
+          "updatedAt": "2026-12-06T20:10:51.334Z",
           "resultSource": "https://datencenter.dfb.de/en/data-center/eredivisie/2026-2027/15-matchday/2422529"
         },
         {
@@ -982,7 +982,7 @@
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-12-06T20:05:39.708Z",
+          "updatedAt": "2026-12-06T20:10:51.334Z",
           "endedAt": "2026-12-04T22:18:27.600Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -1037,7 +1037,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-06T20:05:39.708Z",
+          "updatedAt": "2026-12-06T20:10:51.334Z",
           "endedAt": "2026-12-06T18:26:58.809Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -1070,7 +1070,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+1'",
-          "updatedAt": "2026-12-06T20:05:39.708Z",
+          "updatedAt": "2026-12-06T20:10:51.334Z",
           "endedAt": "2026-12-06T18:48:43.254Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -1129,7 +1129,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+1'",
-          "updatedAt": "2026-12-06T20:05:39.708Z",
+          "updatedAt": "2026-12-06T20:10:51.334Z",
           "endedAt": "2026-12-06T18:48:43.254Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -1162,8 +1162,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "24'",
-          "updatedAt": "2026-12-06T20:09:49.090Z"
+          "clock": "25'",
+          "updatedAt": "2026-12-06T20:10:51.334Z"
         }
       ],
       "publicationReview": {
