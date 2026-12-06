@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T18:25:56.600Z",
+  "updatedAt": "2026-12-06T18:26:58.809Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1025,7 +1025,7 @@
           "analystProbability": 0.54,
           "fairXgProbability": 0.53,
           "analysis": "Elversberg ima četiri poraza u pet i slabiji učinak u šansama. Chabot i Spalt nedostaju, Jeltsch je upitan, pa pobjedu gosta dajem 54%. Sudija Max Burda.",
-          "status": "live",
+          "status": "final",
           "homeScore": 5,
           "awayScore": 2,
           "espn": {
@@ -1037,7 +1037,9 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-06T18:25:56.600Z"
+          "updatedAt": "2026-12-06T18:26:58.809Z",
+          "endedAt": "2026-12-06T18:26:58.809Z",
+          "endedAtBasis": "first-confirmed-observation"
         },
         {
           "home": "Juventus",
@@ -1067,8 +1069,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "69'",
-          "updatedAt": "2026-12-06T18:25:56.600Z"
+          "clock": "70'",
+          "updatedAt": "2026-12-06T18:26:58.809Z"
         }
       ],
       "publicationReview": {
@@ -1076,7 +1078,17 @@
         "dailyCutoffException": true,
         "approvedAt": "2026-12-06T14:10:54.068Z",
         "sourceTestCommit": "2654d05ce27827c8340a90d54a9ebfa0b39fedf9"
-      }
+      },
+      "settledAt": "2026-12-06T18:26:58.809Z",
+      "history": [
+        {
+          "at": "2026-12-06T18:26:58.809Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -590.62
+        }
+      ]
     },
     {
       "id": "2026-12-06-golovi",
@@ -1114,8 +1126,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "69'",
-          "updatedAt": "2026-12-06T18:25:56.600Z"
+          "clock": "70'",
+          "updatedAt": "2026-12-06T18:26:58.809Z"
         },
         {
           "home": "Milan",
