@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T13:52:06.893Z",
+  "updatedAt": "2026-12-06T14:10:54.068Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1000,6 +1000,154 @@
           "settlementDate": "2026-12-04"
         }
       ]
+    },
+    {
+      "id": "2026-12-06-fixevi",
+      "date": "2026-12-06",
+      "name": "Fixevi",
+      "publishedAt": "2026-12-06T14:10:54.068Z",
+      "bankBasis": 9086.38,
+      "stake": 590.62,
+      "legs": [
+        {
+          "home": "Elversberg",
+          "away": "Stuttgart",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-06T17:30:00+01:00",
+          "tip": "2",
+          "odds": 1.95,
+          "bookmaker": "bet-at-home",
+          "oddsSource": "https://www.oddsmeter.com/soccer/germany/bundesliga/sv-07-elversberg-vs-vfb-stuttgart/",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/professionals/2627/pressekonferenz-vor-sv-elversberg-gegen-vfb-stuttgart/?data=&mobile="
+          ],
+          "analystProbability": 0.54,
+          "fairXgProbability": 0.53,
+          "analysis": "Elversberg ima četiri poraza u pet i slabiji učinak u šansama. Chabot i Spalt nedostaju, Jeltsch je upitan, pa pobjedu gosta dajem 54%. Sudija Max Burda.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": {
+            "league": "ger.1",
+            "eventId": "401884710",
+            "homeId": "10388",
+            "awayId": "134"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z"
+        },
+        {
+          "home": "Juventus",
+          "away": "Udinese",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T18:00:00+01:00",
+          "tip": "1",
+          "odds": 1.51,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://oddseek.com/football/juventus-vs-udinese-13683243",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.juventus.com/en/news/articles/squad-list-juventus-udinese-06-12-26",
+            "https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94012&lang=ita"
+          ],
+          "analystProbability": 0.67,
+          "fairXgProbability": 0.69,
+          "analysis": "Juventus ima tri pobjede u pet, a Udinese dopušta 2,06 xG po utakmici u dostupnom uzorku. Yıldız izostaje, pa spuštam procjenu domaće pobjede na 67%; cijena traži 66,2%. Sudija Rosario Abisso.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401875006",
+            "homeId": "111",
+            "awayId": "118"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z"
+        }
+      ],
+      "publicationReview": {
+        "mode": "manual",
+        "dailyCutoffException": true,
+        "approvedAt": "2026-12-06T14:10:54.068Z",
+        "sourceTestCommit": "2654d05ce27827c8340a90d54a9ebfa0b39fedf9"
+      }
+    },
+    {
+      "id": "2026-12-06-golovi",
+      "date": "2026-12-06",
+      "name": "Golovi",
+      "publishedAt": "2026-12-06T14:10:54.068Z",
+      "bankBasis": 9086.38,
+      "stake": 318.02,
+      "legs": [
+        {
+          "home": "Juventus",
+          "away": "Udinese",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T18:00:00+01:00",
+          "tip": "3+",
+          "odds": 1.8,
+          "bookmaker": "bet365",
+          "oddsSource": "https://www.singlebet.net/odds/juventus-vs-udinese-2026-12-06-3860175/",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.juventus.com/en/news/articles/squad-list-juventus-udinese-06-12-26",
+            "https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94012&lang=ita"
+          ],
+          "analystProbability": 0.56,
+          "fairXgProbability": 0.55,
+          "analysis": "Pet posljednjih utakmica Juventusa i četiri od pet u domaćem uzorku prešli su granicu. Izostanak Yıldıza smanjuje očekivanje golova; moja procjena 56%, uz rizik da Udinese ostane bez gola. Sudija Rosario Abisso.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401875006",
+            "homeId": "111",
+            "awayId": "118"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z"
+        },
+        {
+          "home": "Milan",
+          "away": "Parma",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T20:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.64,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://oddseek.com/football/ac-milan-vs-parma-13683201",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.acmilan.com/en/news/articles/serie-a/2026-12-06/ac-milan-vs-parma-match-preview",
+            "https://www.parmacalcio1913.com/news/serie-a-enilive-i-convocati-per-milan-parma/",
+            "https://statcaddie.co.uk/matches/milan-vs-parma-06-dec-2026"
+          ],
+          "analystProbability": 0.63,
+          "fairXgProbability": 0.56,
+          "analysis": "Tri gola ili više u 10 od 12 relevantnih utakmica Milan kod kuće i Parma u gostima. Milan može prelomiti meč, ali posljednjih 10 Parma je stvarala manje od 1 xG po nastupu; rizik rezultata 2:0. Sudija Daniele Chiffi.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874995",
+            "homeId": "103",
+            "awayId": "115"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z"
+        }
+      ],
+      "publicationReview": {
+        "mode": "manual",
+        "dailyCutoffException": true,
+        "approvedAt": "2026-12-06T14:10:54.068Z",
+        "sourceTestCommit": "2654d05ce27827c8340a90d54a9ebfa0b39fedf9"
+      }
     }
   ]
 }
