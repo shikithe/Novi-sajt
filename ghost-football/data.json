@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T20:36:39.206Z",
+  "updatedAt": "2026-12-06T20:37:41.078Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1163,7 +1163,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "45'+1'",
-          "updatedAt": "2026-12-06T20:32:34.923Z"
+          "updatedAt": "2026-12-06T20:37:41.078Z"
         }
       ],
       "publicationReview": {
