@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T16:57:49.948Z",
+  "updatedAt": "2026-12-06T16:58:52.189Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1036,8 +1036,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "27'",
-          "updatedAt": "2026-12-06T16:57:49.948Z"
+          "clock": "28'",
+          "updatedAt": "2026-12-06T16:58:52.189Z"
         },
         {
           "home": "Juventus",
