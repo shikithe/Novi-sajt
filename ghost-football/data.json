@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T13:18:02.290Z",
+  "updatedAt": "2026-12-06T13:51:54.625Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -448,13 +448,36 @@
           "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
           "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
           "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni.",
-          "status": "scheduled",
-          "homeScore": null,
-          "awayScore": null,
-          "espn": null
+          "status": "final",
+          "homeScore": 4,
+          "awayScore": 0,
+          "espn": {
+            "league": "por.1",
+            "eventId": "401885386",
+            "homeId": "1929",
+            "awayId": "12698"
+          },
+          "clock": "FT",
+          "endedAt": "2026-11-30T23:59:59+01:00",
+          "endedAtBasis": "verified-match-day-cutoff",
+          "updatedAt": "2026-12-06T13:51:54.625Z",
+          "resultSource": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-famalicao-30-novembro-2026"
         }
       ],
-      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja."
+      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja.",
+      "settledAt": "2026-11-30T22:59:59.000Z",
+      "history": [
+        {
+          "at": "2026-12-06T13:51:54.625Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 363.61,
+          "reason": "Verified historical full-time result",
+          "source": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-famalicao-30-novembro-2026",
+          "settlementDate": "2026-11-30"
+        }
+      ]
     },
     {
       "name": "Fixevi",
@@ -805,10 +828,33 @@
             "https://www.asroma.com/en/news/76326/the-giallorossi-squad-for-bologna-v-roma",
             "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04"
           ],
-          "status": "scheduled",
-          "homeScore": null,
-          "awayScore": null,
-          "espn": null
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 0,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874984",
+            "homeId": "107",
+            "awayId": "104"
+          },
+          "clock": "FT",
+          "endedAt": "2026-12-04T22:58:00+01:00",
+          "endedAtBasis": "published-final-report-time",
+          "updatedAt": "2026-12-06T13:51:54.625Z",
+          "resultSource": "https://www.bolognafc.it/bologna-roma-1-0/"
+        }
+      ],
+      "settledAt": "2026-12-04T21:58:00.000Z",
+      "history": [
+        {
+          "at": "2026-12-06T13:51:54.625Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -606.42,
+          "reason": "Verified historical full-time result",
+          "source": "https://www.bolognafc.it/bologna-roma-1-0/",
+          "settlementDate": "2026-12-04"
         }
       ]
     },
@@ -866,10 +912,20 @@
             "https://www.oddalerts.com/livescores/fc-groningen-vs-telstar/6590-3994",
             "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/"
           ],
-          "status": "scheduled",
-          "homeScore": null,
-          "awayScore": null,
-          "espn": null
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 1,
+          "espn": {
+            "league": "ned.1",
+            "eventId": "401875522",
+            "homeId": "3735",
+            "awayId": "145"
+          },
+          "clock": "FT",
+          "endedAt": "2026-12-04T23:59:59+01:00",
+          "endedAtBasis": "verified-match-day-cutoff",
+          "updatedAt": "2026-12-06T13:51:54.625Z",
+          "resultSource": "https://datencenter.dfb.de/en/data-center/eredivisie/2026-2027/15-matchday/2422529"
         },
         {
           "home": "Sporting CP",
@@ -929,6 +985,19 @@
           "updatedAt": "2026-12-06T13:18:02.290Z",
           "endedAt": "2026-12-04T22:18:27.600Z",
           "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "settledAt": "2026-12-04T22:59:59.000Z",
+      "history": [
+        {
+          "at": "2026-12-06T13:51:54.625Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -326.54,
+          "reason": "Verified historical full-time result",
+          "source": "https://datencenter.dfb.de/en/data-center/eredivisie/2026-2027/15-matchday/2422529",
+          "settlementDate": "2026-12-04"
         }
       ]
     }
