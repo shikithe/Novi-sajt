@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T17:17:35.825Z",
+  "updatedAt": "2026-12-06T17:18:37.695Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -779,7 +779,7 @@
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
           "clock": "90'+5'",
-          "updatedAt": "2026-12-06T17:13:23.273Z",
+          "updatedAt": "2026-12-06T17:18:37.695Z",
           "endedAt": "2026-12-04T21:38:49.045Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -840,7 +840,7 @@
           "clock": "90'+5'",
           "endedAt": "2026-12-04T22:58:00+01:00",
           "endedAtBasis": "first-confirmed-observation",
-          "updatedAt": "2026-12-06T17:13:23.273Z",
+          "updatedAt": "2026-12-06T17:18:37.695Z",
           "resultSource": "https://www.bolognafc.it/bologna-roma-1-0/"
         }
       ],
@@ -924,7 +924,7 @@
           "clock": "90'+5'",
           "endedAt": "2026-12-04T23:59:59+01:00",
           "endedAtBasis": "first-confirmed-observation",
-          "updatedAt": "2026-12-06T17:13:23.273Z",
+          "updatedAt": "2026-12-06T17:18:37.695Z",
           "resultSource": "https://datencenter.dfb.de/en/data-center/eredivisie/2026-2027/15-matchday/2422529"
         },
         {
@@ -982,7 +982,7 @@
           },
           "mappedAt": "2026-12-04T13:37:09.257Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-12-06T17:13:23.273Z",
+          "updatedAt": "2026-12-06T17:18:37.695Z",
           "endedAt": "2026-12-04T22:18:27.600Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -1036,8 +1036,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "45'+2'",
-          "updatedAt": "2026-12-06T17:17:35.825Z"
+          "clock": "45'+3'",
+          "updatedAt": "2026-12-06T17:18:37.695Z"
         },
         {
           "home": "Juventus",
@@ -1057,7 +1057,7 @@
           "fairXgProbability": 0.69,
           "analysis": "Juventus ima tri pobjede u pet, a Udinese dopušta 2,06 xG po utakmici u dostupnom uzorku. Yıldız izostaje, pa spuštam procjenu domaće pobjede na 67%; cijena traži 66,2%. Sudija Rosario Abisso.",
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 1,
           "awayScore": 0,
           "espn": {
             "league": "ita.1",
@@ -1067,8 +1067,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "17'",
-          "updatedAt": "2026-12-06T17:17:35.825Z"
+          "clock": "18'",
+          "updatedAt": "2026-12-06T17:18:37.695Z"
         }
       ],
       "publicationReview": {
@@ -1104,7 +1104,7 @@
           "fairXgProbability": 0.55,
           "analysis": "Pet posljednjih utakmica Juventusa i četiri od pet u domaćem uzorku prešli su granicu. Izostanak Yıldıza smanjuje očekivanje golova; moja procjena 56%, uz rizik da Udinese ostane bez gola. Sudija Rosario Abisso.",
           "status": "live",
-          "homeScore": 0,
+          "homeScore": 1,
           "awayScore": 0,
           "espn": {
             "league": "ita.1",
@@ -1114,8 +1114,8 @@
           },
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
-          "clock": "17'",
-          "updatedAt": "2026-12-06T17:17:35.825Z"
+          "clock": "18'",
+          "updatedAt": "2026-12-06T17:18:37.695Z"
         },
         {
           "home": "Milan",
