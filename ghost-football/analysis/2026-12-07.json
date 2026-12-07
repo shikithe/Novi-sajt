@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "timezone": "Europe/Berlin",
+  "mode": "production",
+  "updatedAt": "2026-12-07T09:04:26+01:00",
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": null
+    },
+    {
+      "league": "Bundesliga",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": null
+    },
+    {
+      "league": "La Liga",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": 1
+    },
+    {
+      "league": "Serie A",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": 2
+    },
+    {
+      "league": "Ligue 1",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": null
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": 1
+    },
+    {
+      "league": "Eredivisie",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": null
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": 1
+    },
+    {
+      "league": "Niké liga",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": null
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": 1
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "covered",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": 2
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "unavailable",
+      "source": "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+      "matchCount": null
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "2026-12-07-venezia-sassuolo",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "league": "Serie A",
+      "kickoff": "2026-12-07T18:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 0.44,
+          "2": 0.29,
+          "X": 0.26,
+          "3+": 0.57,
+          "GG": 0.6
+        },
+        "fairOdds": {
+          "1": 2.25,
+          "2": 3.43,
+          "X": 3.78,
+          "3+": null,
+          "GG": 1.68
+        },
+        "xg": 3
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-07-fiorentina-cagliari",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "league": "Serie A",
+      "kickoff": "2026-12-07T20:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 0.6,
+          "2": 0.18,
+          "X": 0.22,
+          "3+": 0.52,
+          "GG": 0.55
+        },
+        "fairOdds": {
+          "1": 1.67,
+          "2": 5.6,
+          "X": 4.46,
+          "3+": null,
+          "GG": 1.81
+        },
+        "xg": 2.8
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-07-wisla-plock-slask-wroclaw",
+      "home": "Wisla Plock",
+      "away": "Slask Wroclaw",
+      "league": "Ekstraklasa",
+      "kickoff": "2026-12-07T19:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 0.51,
+          "2": 0.25,
+          "X": 0.24,
+          "3+": 0.47,
+          "GG": 0.52
+        },
+        "fairOdds": {
+          "1": 1.95,
+          "2": 4.07,
+          "X": 4.16,
+          "3+": null,
+          "GG": 1.92
+        },
+        "xg": 2.5
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-07-hibernian-rangers",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "league": "Scottish Premiership",
+      "kickoff": "2026-12-07T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 0.19,
+          "2": 0.6,
+          "X": 0.22,
+          "3+": 0.6,
+          "GG": 0.56
+        },
+        "fairOdds": {
+          "1": 5.31,
+          "2": 1.68,
+          "X": 4.64,
+          "3+": null,
+          "GG": 1.78
+        },
+        "xg": 3.1
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-07-sevilla-malaga",
+      "home": "Sevilla",
+      "away": "Malaga",
+      "league": "La Liga",
+      "kickoff": "2026-12-07T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 0.69,
+          "2": 0.12,
+          "X": 0.19,
+          "3+": 0.58,
+          "GG": 0.53
+        },
+        "fairOdds": {
+          "1": 1.44,
+          "2": 8.58,
+          "X": 5.26,
+          "3+": null,
+          "GG": 1.88
+        },
+        "xg": 3
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-07-alverca-moreirense",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "league": "Primeira Liga",
+      "kickoff": "2026-12-07T21:15:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": {
+          "1": 0.5,
+          "2": 0.23,
+          "X": 0.27,
+          "3+": 0.45,
+          "GG": 0.49
+        },
+        "fairOdds": {
+          "1": 1.99,
+          "2": 4.4,
+          "X": 3.71,
+          "3+": null,
+          "GG": 2.05
+        },
+        "xg": 2.5
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-07-radnicki-nis-imt-beograd",
+      "home": "Radnicki Nis",
+      "away": "IMT Beograd",
+      "league": "SuperLiga Srbije",
+      "kickoff": "2026-12-07T13:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    },
+    {
+      "id": "2026-12-07-ofk-beograd-cukaricki",
+      "home": "OFK Beograd",
+      "away": "Cukaricki",
+      "league": "SuperLiga Srbije",
+      "kickoff": "2026-12-07T17:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG"
+      ],
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-07/?tz=3",
+        "https://fairxg.com/sport/football"
+      ]
+    }
+  ],
+  "publication": {
+    "status": "pending"
+  }
+}
