@@ -2,7 +2,7 @@
   "version": 1,
   "initialBank": 10000,
   "timezone": "Europe/Berlin",
-  "updatedAt": "2026-12-06T21:39:32.910Z",
+  "updatedAt": "2026-12-07T02:40:42.901Z",
   "tickets": [
     {
       "id": "2026-11-28-fixevi",
@@ -1037,7 +1037,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+4'",
-          "updatedAt": "2026-12-06T21:38:30.978Z",
+          "updatedAt": "2026-12-07T02:40:42.901Z",
           "endedAt": "2026-12-06T18:26:58.809Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -1070,7 +1070,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+1'",
-          "updatedAt": "2026-12-06T21:38:30.978Z",
+          "updatedAt": "2026-12-07T02:40:42.901Z",
           "endedAt": "2026-12-06T18:48:43.254Z",
           "endedAtBasis": "first-confirmed-observation"
         }
@@ -1129,7 +1129,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+1'",
-          "updatedAt": "2026-12-06T21:38:30.978Z",
+          "updatedAt": "2026-12-07T02:40:42.901Z",
           "endedAt": "2026-12-06T18:48:43.254Z",
           "endedAtBasis": "first-confirmed-observation"
         },
@@ -1163,7 +1163,7 @@
           "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
           "mappedAt": "2026-12-06T14:10:54.068Z",
           "clock": "90'+6'",
-          "updatedAt": "2026-12-06T21:39:32.910Z",
+          "updatedAt": "2026-12-07T02:40:42.901Z",
           "endedAt": "2026-12-06T21:39:32.910Z",
           "endedAtBasis": "first-confirmed-observation"
         }
