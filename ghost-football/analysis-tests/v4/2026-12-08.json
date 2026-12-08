@@ -1,5 +1,321 @@
 {
-  "fixtures": [],
+  "fixtures": [
+    {
+      "league": "UEFA Champions League",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/viking-vs-feyenoord/1882867/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-viking-feyenoord",
+      "tipUrl": "https://tipsterarea.com/match/viking-stavanger-feyenoord-champions-league-group-stage-959179",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/viking-vs-feyenoord/1882867/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/viking-stavanger-feyenoord-champions-league-group-stage-959179",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Villarreal",
+      "away": "Sabah FK",
+      "kickoff": "2026-12-08T17:45:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/villarreal-vs-sabah-fk/1882831/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-villarreal-sabah-fk",
+      "tipUrl": "https://tipsterarea.com/match/villarreal-sabah-baku-champions-league-group-stage-959180",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/villarreal-vs-sabah-fk/1882831/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/villarreal-sabah-baku-champions-league-group-stage-959180",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "AEK Athens",
+      "away": "Galatasaray",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/aek-athens-vs-galatasaray/1882854/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-aek-athens-galatasaray",
+      "tipUrl": "https://tipsterarea.com/match/aek-athens-galatasaray-champions-league-group-stage-959181",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/aek-athens-vs-galatasaray/1882854/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/aek-athens-galatasaray-champions-league-group-stage-959181",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/as-roma-vs-sporting-cp/1882775/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-as-roma-sporting-cp",
+      "tipUrl": "https://tipsterarea.com/match/roma-sporting-cp-champions-league-group-stage-959182",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/as-roma-vs-sporting-cp/1882775/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/roma-sporting-cp-champions-league-group-stage-959182",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Aston Villa",
+      "away": "Paris Saint-Germain",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/aston-villa-vs-paris-saint-germain/1882782/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-aston-villa-paris-saint-germain",
+      "tipUrl": "https://tipsterarea.com/match/aston-villa-paris-saint-germain-champions-league-group-stage-959183",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/aston-villa-vs-paris-saint-germain/1882782/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/aston-villa-paris-saint-germain-champions-league-group-stage-959183",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/barcelona-vs-manchester-city/1882761/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-barcelona-manchester-city",
+      "tipUrl": "https://tipsterarea.com/match/barcelona-manchester-city-champions-league-group-stage-959184",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/barcelona-vs-manchester-city/1882761/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/barcelona-manchester-city-champions-league-group-stage-959184",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Bayern Munich",
+      "away": "Slavia Prague",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/bayern-munich-vs-slavia-prague/1882741/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-bayern-munich-slavia-prague",
+      "tipUrl": "https://tipsterarea.com/match/bayern-munchen-slavia-prague-champions-league-group-stage-959185",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/bayern-munich-vs-slavia-prague/1882741/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/bayern-munchen-slavia-prague-champions-league-group-stage-959185",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/manchester-united-vs-rb-leipzig/1882791/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-manchester-united-rb-leipzig",
+      "tipUrl": "https://tipsterarea.com/match/manchester-united-rb-leipzig-champions-league-group-stage-959186",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/manchester-united-vs-rb-leipzig/1882791/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/manchester-united-rb-leipzig-champions-league-group-stage-959186",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "kickoff": "2026-12-08T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/napoli-vs-club-brugge/1882821/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-08-napoli-club-brugge",
+      "tipUrl": "https://tipsterarea.com/match/napoli-club-brugge-champions-league-group-stage-959187",
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "scheduleCheckedAt": "2026-12-08T11:50:10.728Z",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/napoli-vs-club-brugge/1882821/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/napoli-club-brugge-champions-league-group-stage-959187",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        },
+        {
+          "provider": "UEFA",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+          "checkedAt": "2026-12-08T11:50:10.728Z"
+        }
+      ],
+      "missing": [],
+      "ineligibleForPublication": false
+    }
+  ],
   "coverage": [
     {
       "league": "Premier League",
@@ -220,6 +536,63 @@
         "https://fairxg.com/sport/football"
       ],
       "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Süper Lig",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026"
+      ],
+      "checkedAt": "2026-12-08T11:50:10.728Z"
+    },
+    {
+      "league": "UEFA Champions League",
+      "status": "covered",
+      "matchCount": 9,
+      "observedMatches": 9,
+      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-2174c9e9019d-f909a77bd77a-1000--2026-27-champions-league-all-the-league-phase-fixtures-and-results-a/"
+      ],
+      "checkedAt": "2026-12-08T11:50:10.728Z"
+    },
+    {
+      "league": "UEFA Europa League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026"
+      ],
+      "checkedAt": "2026-12-08T11:50:10.728Z"
+    },
+    {
+      "league": "UEFA Conference League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026"
+      ],
+      "checkedAt": "2026-12-08T11:50:10.728Z"
     }
   ],
   "version": 4,
@@ -227,9 +600,8 @@
   "timezone": "Europe/Berlin",
   "mode": "test",
   "publication": {
-    "status": "no_matches",
-    "reason": "Tri javna izvora i produkcijski raspored potvrđuju nula podobnih utakmica u 12 ciljnih liga unutar prozora.",
-    "testEngineResult": "no_candidates"
+    "status": "pending",
+    "reason": "Proširena ponuda od 16 takmičenja sadrži devet mečeva na čekanju; prethodna odluka odnosila se na 12 liga."
   },
   "errors": [],
   "collectionSources": [
@@ -298,22 +670,22 @@
   "runs": [
     {
       "startedAt": "2026-12-08T10:59:21+01:00",
-      "collectionSeconds": 0.0,
+      "collectionSeconds": 0,
       "command": "start",
       "finishedAt": "2026-12-08T10:59:21+01:00",
-      "elapsedSeconds": 0.0,
+      "elapsedSeconds": 0,
       "processed": 0
     },
     {
       "startedAt": "2026-12-08T10:59:22+01:00",
-      "collectionSeconds": 0.0,
+      "collectionSeconds": 0,
       "command": "resume",
       "finishedAt": "2026-12-08T10:59:22+01:00",
-      "elapsedSeconds": 0.0,
+      "elapsedSeconds": 0,
       "processed": 0
     }
   ],
-  "updatedAt": "2026-12-08T09:59:22.345603+00:00",
+  "updatedAt": "2026-12-08T11:50:10.728Z",
   "lastInspection": {
     "at": "2026-12-08T10:59:22+01:00",
     "window": "regular",
@@ -410,5 +782,15 @@
         "resumptionSource": "https://cadenaser.com/nacional/2026/10/29/el-rayo-athletic-ya-tiene-nueva-fecha-para-jugar-y-a-puerta-cerrada-9-de-diciembre-a-las-2000-horas-cadena-ser/"
       }
     ]
+  },
+  "scopeExpansion": {
+    "at": "2026-12-08T11:50:10.728Z",
+    "previousCoverageCount": 12,
+    "previousPublication": {
+      "status": "no_matches",
+      "reason": "Tri javna izvora i produkcijski raspored potvrđuju nula podobnih utakmica u 12 ciljnih liga unutar prozora.",
+      "testEngineResult": "no_candidates"
+    },
+    "observation": "Dopuna rasporeda. Devet utakmica Lige šampiona potvrđeno iz odvojenih rasporeda. Podaci o analizi, kvotama i odobrenjima čekaju analitičara."
   }
 }
