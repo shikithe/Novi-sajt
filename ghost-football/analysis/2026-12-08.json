@@ -3,7 +3,7 @@
   "date": "2026-12-08",
   "timezone": "Europe/Berlin",
   "mode": "production",
-  "updatedAt": "2026-12-08T09:08:00+01:00",
+  "updatedAt": "2026-12-08T10:04:19+01:00",
   "coverage": [
     {
       "league": "Premier League",
@@ -95,14 +95,15 @@
     },
     {
       "league": "Niké liga",
-      "status": "unavailable",
+      "status": "no_matches",
       "source": [
         "https://www.livescore.mobi/football/2026-12-08/?tz=1",
         "https://www.livescore.mobi/football/2026-12-09/?tz=1",
         "https://livescore24.mobi/scheduled/2026-12-08",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://www.futbalspravy.sk/rubriky/slovensko/nike-liga-program-tabulka-kalendar-vysledky-online_2124.html"
       ],
-      "matchCount": null
+      "matchCount": 0
     },
     {
       "league": "Ekstraklasa",
@@ -117,14 +118,17 @@
     },
     {
       "league": "SuperLiga Srbije",
-      "status": "unavailable",
+      "status": "no_matches",
       "source": [
         "https://www.livescore.mobi/football/2026-12-08/?tz=1",
         "https://www.livescore.mobi/football/2026-12-09/?tz=1",
         "https://livescore24.mobi/scheduled/2026-12-08",
-        "https://fairxg.com/sport/football"
+        "https://fairxg.com/sport/football",
+        "https://www.superliga.rs/en/",
+        "https://fss.rs/takmicenje/mozzart-bet-super-liga-srbije-26-27/",
+        "https://fbref.com/en/comps/54/schedule/"
       ],
-      "matchCount": null
+      "matchCount": 0
     },
     {
       "league": "Belgian Pro League",
@@ -140,10 +144,11 @@
   ],
   "fixtures": [],
   "publication": {
-    "status": "pending",
-    "reason": "No eligible fixtures found; independent league-specific confirmation still missing for Slovakia and Serbia."
+    "status": "no_matches",
+    "reason": "All 12 league schedules checked; no eligible fixtures in window."
   },
   "notes": [
-    "Rayo Vallecano–Athletic Club listed December 9 at 20:00 CET, outside window; excluded. Champions League and lower divisions excluded. Belgium next round December 11 per https://datencenter.dfb.de/en/competitions/2584/seasons/current/current_matchweek?datacenter_name=data-center"
+    "Rayo Vallecano–Athletic Club listed December 9 at 20:00 CET, outside window; excluded. Champions League and lower divisions excluded. Belgium next round December 11 per https://datencenter.dfb.de/en/competitions/2584/seasons/current/current_matchweek?datacenter_name=data-center",
+    "Slovakia: rounds December 5–6 and 12–13. Serbia: December 7 then December 10 at 13:00, confirmed by league and federation."
   ]
 }
