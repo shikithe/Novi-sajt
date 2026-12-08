@@ -1,0 +1,414 @@
+{
+  "fixtures": [],
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Bundesliga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "La Liga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Serie A",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Ligue 1",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Eredivisie",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Niké liga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football",
+        "https://www.futbalspravy.sk/rubriky/slovensko/nike-liga-program-tabulka-kalendar-vysledky-online_2124.html"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football",
+        "https://www.superliga.rs/en/",
+        "https://fss.rs/takmicenje/mozzart-bet-super-liga-srbije-26-27/",
+        "https://fbref.com/en/comps/54/schedule/"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "observedMatches": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-08-12-2026",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "checkedAt": "2026-12-08T09:58:42+00:00"
+    }
+  ],
+  "version": 4,
+  "date": "2026-12-08",
+  "timezone": "Europe/Berlin",
+  "mode": "test",
+  "publication": {
+    "status": "no_matches",
+    "reason": "Tri javna izvora i produkcijski raspored potvrđuju nula podobnih utakmica u 12 ciljnih liga unutar prozora.",
+    "testEngineResult": "no_candidates"
+  },
+  "errors": [],
+  "collectionSources": [
+    {
+      "provider": "live",
+      "source": "https://www.livescore.mobi/football/2026-12-08/?tz=0",
+      "checkedAt": "2026-12-08T09:58:36+00:00",
+      "status": "read",
+      "windowMatches": [],
+      "nextDayMatches": []
+    },
+    {
+      "provider": "live",
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "checkedAt": "2026-12-08T09:58:36+00:00",
+      "status": "read",
+      "windowMatches": [],
+      "nextDayMatches": [
+        {
+          "home": "Rayo Vallecano",
+          "away": "Athletic Club",
+          "league": "La Liga",
+          "kickoff": "2026-12-09T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "provider": "tip",
+      "source": "https://tipsterarea.com/matches/date-08-12-2026",
+      "checkedAt": "2026-12-08T09:58:39+00:00",
+      "status": "read",
+      "windowMatches": [],
+      "nextDayMatches": []
+    },
+    {
+      "provider": "tip",
+      "source": "https://tipsterarea.com/matches/date-09-12-2026",
+      "checkedAt": "2026-12-08T09:58:39+00:00",
+      "status": "read",
+      "windowMatches": [],
+      "nextDayMatches": [
+        {
+          "home": "Rayo Vallecano",
+          "away": "Athletic Bilbao",
+          "league": "La Liga",
+          "kickoff": "2026-12-09T19:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "provider": "fair",
+      "source": "https://fairxg.com/sport/football",
+      "checkedAt": "2026-12-08T09:58:42+00:00",
+      "status": "read",
+      "windowMatches": [],
+      "nextDayMatches": [
+        {
+          "home": "Vallecano",
+          "away": "Ath Bilbao",
+          "league": "La Liga",
+          "kickoff": "2026-12-09T19:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "startedAt": "2026-12-08T10:59:21+01:00",
+      "collectionSeconds": 0.0,
+      "command": "start",
+      "finishedAt": "2026-12-08T10:59:21+01:00",
+      "elapsedSeconds": 0.0,
+      "processed": 0
+    },
+    {
+      "startedAt": "2026-12-08T10:59:22+01:00",
+      "collectionSeconds": 0.0,
+      "command": "resume",
+      "finishedAt": "2026-12-08T10:59:22+01:00",
+      "elapsedSeconds": 0.0,
+      "processed": 0
+    }
+  ],
+  "updatedAt": "2026-12-08T09:59:22.345603+00:00",
+  "lastInspection": {
+    "at": "2026-12-08T10:59:22+01:00",
+    "window": "regular",
+    "counts": {
+      "fixtures": 0,
+      "pending": 0,
+      "partial": 0,
+      "complete": 0,
+      "ineligible": 0,
+      "startedPct": 0,
+      "completePct": 0,
+      "coverage": {
+        "Premier League": "no_matches",
+        "Bundesliga": "no_matches",
+        "La Liga": "no_matches",
+        "Serie A": "no_matches",
+        "Ligue 1": "no_matches",
+        "Primeira Liga": "no_matches",
+        "Eredivisie": "no_matches",
+        "Scottish Premiership": "no_matches",
+        "Niké liga": "no_matches",
+        "Ekstraklasa": "no_matches",
+        "SuperLiga Srbije": "no_matches",
+        "Belgian Pro League": "no_matches"
+      },
+      "updatedAt": "2026-12-08T09:59:22.269560+00:00"
+    },
+    "publishedIdsInLedger": [],
+    "bank": {
+      "bank": 8177.74,
+      "available": 8177.74,
+      "reserved": 0,
+      "daily": 0,
+      "monthly": -897.52,
+      "stake": 0
+    },
+    "financialHold": false,
+    "ledgerConflicts": [],
+    "validationIssues": []
+  },
+  "engineeringProof": {
+    "verifiedAt": "2026-12-08T10:59:22+01:00",
+    "window": {
+      "from": "2026-12-08T09:00:00+01:00",
+      "toExclusive": "2026-12-09T09:00:00+01:00"
+    },
+    "productionLedgerReadSha": "11a652481680b7343495efae9e85b939df3aa664",
+    "engineTests": {
+      "python": 14,
+      "node": 20
+    },
+    "commands": [
+      "start --offer",
+      "validate",
+      "publish",
+      "resume"
+    ],
+    "bankBefore": {
+      "bank": 8177.74,
+      "available": 8177.74,
+      "reserved": 0,
+      "daily": 0,
+      "monthly": -897.52,
+      "stake": 0
+    },
+    "bankAfter": {
+      "bank": 8177.74,
+      "available": 8177.74,
+      "reserved": 0,
+      "daily": 0,
+      "monthly": -897.52,
+      "stake": 0
+    },
+    "testPortfolioWritten": false,
+    "solHighConfigurationVerified": false,
+    "sourceFallback": [
+      {
+        "provider": "LiveScore",
+        "primary": "https://livescore.mobi/football/2026-12-08/?tz=0",
+        "replacement": "https://www.livescore.mobi/football/2026-12-08/",
+        "reason": "Prvi URL nije dostupan web integraciji."
+      },
+      {
+        "provider": "TipsterArea",
+        "source": "https://tipsterarea.com/matches/date-09-12-2026",
+        "reason": "Web integracija nije otvorila stranicu; direktno HTTP čitanje je uspjelo."
+      }
+    ],
+    "excludedOutsideWindow": [
+      {
+        "fixture": "Rayo Vallecano – Athletic Club",
+        "kickoff": "2026-12-09T20:00:00+01:00",
+        "source": "https://www.laliga.com/en-ES/clubs/rayo-vallecano/next-matches",
+        "resumptionSource": "https://cadenaser.com/nacional/2026/10/29/el-rayo-athletic-ya-tiene-nueva-fecha-para-jugar-y-a-puerta-cerrada-9-de-diciembre-a-las-2000-horas-cadena-ser/"
+      }
+    ]
+  }
+}
