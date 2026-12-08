@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "timezone": "Europe/Berlin",
+  "mode": "production",
+  "updatedAt": "2026-12-08T09:08:00+01:00",
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "Bundesliga",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "La Liga",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "Serie A",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "Ligue 1",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "Eredivisie",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "Niké liga",
+      "status": "unavailable",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": null
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "unavailable",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": null
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "no_matches",
+      "source": [
+        "https://www.livescore.mobi/football/2026-12-08/?tz=1",
+        "https://www.livescore.mobi/football/2026-12-09/?tz=1",
+        "https://livescore24.mobi/scheduled/2026-12-08",
+        "https://fairxg.com/sport/football"
+      ],
+      "matchCount": 0
+    }
+  ],
+  "fixtures": [],
+  "publication": {
+    "status": "pending",
+    "reason": "No eligible fixtures found; independent league-specific confirmation still missing for Slovakia and Serbia."
+  },
+  "notes": [
+    "Rayo Vallecano–Athletic Club listed December 9 at 20:00 CET, outside window; excluded. Champions League and lower divisions excluded. Belgium next round December 11 per https://datencenter.dfb.de/en/competitions/2584/seasons/current/current_matchweek?datacenter_name=data-center"
+  ]
+}
