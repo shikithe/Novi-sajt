@@ -23,7 +23,7 @@ Ti si samostalni Ghost V4 analitičar. Završavaj dnevni ciklus analizom cijele 
 | Provjera | `date, coverageDecision, fixtures`. Zapis para ima `odds` po tržištu (`value, provider, source, checkedAt, type=bookmaker`) i `publicationReview` (identitet, termin, status, vrijeme, izvor, izvori sastava i izostanaka). |
 | Checkpoint i obračun | `analysis-tests/v4/YYYY-MM-DD.json` i `analysis-tests/v4/YYYY-MM-DD-data.json`. Sačuvaj i čitaj SHA, ID-eve tiketa, rezervacije prije/poslije i status valjanosti. |
 
-Po potrebi koristi `python engine/ghost.py resume --fixture ID --evidence pregled.json`, `validate --review provjera.json` i `publish` iz `ghost-football/`. Provjera mečeva i odluka o tržištu ostaju posao analitičara. Ako pomoćni kolektor još vraća samo domaćih 12 liga, direktno dopuni raspored. U testnoj provjeri zabilježi eventualno ograničenje starog validatora za broj liga i poštuj ograničenje tržišta UEFA Conference League pri izboru. Za produkcijsku upotrebu novih parova odvojeno potvrdi da ih postojeći live servis prihvata i obračunava. Potvrda Sol High traži cjelovit stvarni dnevni ciklus u roku na modelu čija je konfiguracija izričito potvrđena.
+Po potrebi koristi `python engine/ghost.py resume --fixture ID --evidence pregled.json`, `validate --review provjera.json` i `publish` iz `ghost-football/`. Provjera mečeva i odluka o tržištu ostaju posao analitičara. Ako pomoćni kolektor još vraća samo domaćih 12 liga, direktno dopuni raspored. Za test proširenog obuhvata koristi izdvojenu ispravku i regresione testove opisane u nastavku. U produkciji je postojeći tok i dalje mjerodavan dok migracija ne dobije odobrenje. Za produkcijsku upotrebu novih parova odvojeno potvrdi da ih postojeći live servis prihvata i obračunava. Potvrda Sol High traži cjelovit stvarni dnevni ciklus u roku na modelu čija je konfiguracija izričito potvrđena.
 
 ## Terenski dokaz — 7. decembar 2026.
 
@@ -32,3 +32,20 @@ Po potrebi koristi `python engine/ghost.py resume --fixture ID --evidence pregle
 - Zasebno pokretanje `resume --fixture` dopunilo je projektovane sastave Hibernian – Rangers. V4 je zatim validirao dva tiketa. Prvi i drugi probni upis koristili su isti osnov banke 8.177,74 €, ukupno su rezervisali 817,77 € i ostavili raspoloživo 7.359,97 €. Cijene su očitane kod imenovanih kladionica preko agregatora. Vrijeme čitanja i dostupno vrijeme izmjene izvora čuvaju se zasebno.
 - Prošlo je 14 Python i 20 Node testova. Finansijske nesuglasice iz prethodnog izvještaja provjerene su na novom produkcijskom presjeku i više nisu aktivne. Testni obračun je zasebna kopija.
 - Sljedeći dokaz za završnu predaju je puni ciklus na eksplicitno potvrđenom Sol High, uključujući završetak svih analiza u radnom prozoru, trajni nastavak preko odvojenog pokretanja i potvrdu upisa. Ovaj dokaz ne daje odobrenje za produkcijsku migraciju.
+
+
+## Izdvojena provjera 16 takmičenja
+
+Na grani master ispravka je pohranjena kao testni patch. U privremenoj kopiji repozitorija primijeni `git apply --check ghost-football/analysis-tests/v4/validator-16.patch`, zatim `git apply ghost-football/analysis-tests/v4/validator-16.patch`. Iz direktorija `ghost-football` pokreni `python -m unittest discover -s engine` i `node --test core.test.js engine/test_tickets.cjs analysis-tests/v4/validator-16.test.cjs`. Potom pročitaj dnevni checkpoint i koristi `python engine/ghost.py validate --date YYYY-MM-DD`. Za stvarnu testnu predaju primijeni svjež pregled i pozovi izolovani `publish`, pa provjeri obračun i ponovljeni poziv. Patch u privremenoj kopiji ne pokreće se u produkciji.
+
+Validacija provjerava tačan skup 16 takmičenja, jedinstvene redove i broj mečeva po takmičenju. Zatečeni dnevni zapis sa 12 redova ne može potvrditi da nema utakmica u novom obuhvatu. Posebna Conference League pravila primjenjuju se na izbor, uz čuvanje svih pet analiza. Iznosi, vremenska pravila, provjera svježine i provjera duplikata ostaju u postojećem izvršnom ugovoru.
+
+## Terenski dokaz — 9. decembar 2026.
+
+Direktno su provjereni FairXG, oba dnevna rasporeda i službena UEFA ponuda. Nastalo je 16 provjerenih redova i deset mečeva. Grupe 4, 4 i 2 nastavile su iz ponovo pročitanog zapisa. Potvrđena su 50 mišljenja o tržištima. Rayo – Athletic vodi se kao nastavak ranije prekinutog meča i isključen je iz portfolija. Za ostale mečeve kvote imenovanih kladionica bile su iz presjeka ažuriranog u 09:01 po Berlinu. Javni izvori za sastave i sudiju razdvojeni su od izvora modela.
+
+Dnevni test je vratio `no_candidates` i 0,00 € novih rezervacija. Pozitivni tok je provjeren zasebnim lokalnim ponavljanjem stvarnih zapisa od 7. decembra, na njihovom sačuvanom predmečnom vremenu. Zasebna kopija potvrdila je oba ID-a i 817,77 € rezervacije. Ponovljeni poziv vratio je `already_present` s istim stanjem.
+
+Kopija knjige od 9. decembra nije pokazala aktivan konflikt prema registru pregledanih službenih rezultata. Kada postoji razlika, zabilježi ID tiketa i para, oba rezultata, izvor i vrijeme. Izračunaj uticaj isključivo u kopiji knjige, pribavi posebno odobrenje za ispravku pa nad svježim SHA upiši samo potvrđenu ispravku. Ponovno čitanje i obračun moraju pokazati tačan saldo bez dvostrukog knjiženja.
+
+Status ostaje za potvrdu na GPT‑6.2 Sol High. Današnji radni zapis potvrđuje cijelu istraženu ponudu i obrazložen izostanak objave. Ponovljeni test iz arhive dokazuje izolovani tehnički upis. Cjelovit radni ciklus sa stvarnim odobrenjem i potvrđenom konfiguracijom Sol High ostaje uslov oznake `READY_FOR_SOL`.

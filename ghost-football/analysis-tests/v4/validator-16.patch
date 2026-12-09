@@ -1,0 +1,50 @@
+diff --git a/ghost-football/engine/tickets.cjs b/ghost-football/engine/tickets.cjs
+index 4661dfa..ec00149 100644
+--- a/ghost-football/engine/tickets.cjs
++++ b/ghost-football/engine/tickets.cjs
+@@ -100,9 +100,31 @@ function coverageInfo(cp) {
+   const count = cp.fixtures.length;
+   const complete = cp.fixtures.filter(f => f.status === 'complete').length;
+   const rows = Array.isArray(cp.coverage) ? cp.coverage : Object.values(cp.coverage || {});
+-  const countKnown = rows.length === 12 && rows.every(r => ['covered','no_matches'].includes(r.status))
+-    && rows.every(r => Number.isInteger(r.matchCount ?? r.count) && (r.matchCount ?? r.count) >= 0)
+-    && rows.reduce((a,r) => a+(r.matchCount ?? r.count),0) === count;
++  const required = new Set([
++    'Premier League', 'Bundesliga', 'La Liga', 'Serie A', 'Ligue 1', 'Primeira Liga',
++    'Eredivisie', 'Scottish Premiership', 'Niké liga', 'Ekstraklasa', 'SuperLiga Srbije',
++    'Belgian Pro League', 'Süper Lig', 'UEFA Champions League', 'UEFA Europa League',
++    'UEFA Conference League',
++  ].map(norm));
++  const supplied = new Set(rows.map(r => norm(r?.league)));
++  const fixtureCounts = new Map();
++  for (const f of cp.fixtures) {
++    const league = norm(f.league);
++    fixtureCounts.set(league, (fixtureCounts.get(league) || 0) + 1);
++  }
++  const legacy = cp.date < '2026-12-08' && rows.length === 12;
++  const stateKnown = row => ['covered','no_matches'].includes(row?.status) &&
++    Number.isInteger(row.matchCount ?? row.count) && (row.matchCount ?? row.count) >= 0;
++  const countKnown = legacy
++    ? rows.every(stateKnown) && rows.reduce((n, r) => n + (r.matchCount ?? r.count), 0) === count
++    : rows.length === required.size && supplied.size === required.size &&
++      [...supplied].every(league => required.has(league)) &&
++      [...fixtureCounts.keys()].every(league => required.has(league)) &&
++      rows.every(r => {
++        const expected = fixtureCounts.get(norm(r.league)) || 0;
++        return stateKnown(r) && (r.matchCount ?? r.count) === expected &&
++          r.status === (expected ? 'covered' : 'no_matches');
++      });
+   if (countKnown && count === complete) return {note:'', block:null, complete,count,countKnown};
+   const note = 'Nepotpuna pokrivenost: ' + complete + '/' + count + ' utakmica.' +
+     (countKnown ? '' : ' Konačan broj utakmica nije potvrđen.');
+@@ -274,6 +296,10 @@ function proposal({data,checkpoint:cp,now:time=new Date().toISOString(),phase='d
+     if (problem) { excluded.push({fixture:f.id,reason:problem}); continue; }
+     for (const tip of markets) {
+       if (f.analysis.markets[tip].selected !== true) continue;
++      if (norm(f.league) === 'uefa conference league' && !['3+', 'GG'].includes(tip)) {
++        excluded.push({fixture:f.id,tip,reason:'UEFA Conference League market is not eligible'});
++        continue;
++      }
+       const entry=legCandidate(f,tip,now,coverage.note,maxAge,rankOnly);
+       if (entry.error) { excluded.push({fixture:f.id,tip,reason:entry.error}); continue; }
+       if (!existingLegs.some(l=>sameFixture(l,entry.leg) && l.tip===tip)) candidates.push(entry);
