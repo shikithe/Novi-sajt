@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-09",
+  "mode": "test",
+  "version": 4,
+  "timezone": "Europe/Berlin",
+  "updatedAt": "2026-12-09T10:01:40+00:00",
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Bundesliga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "La Liga",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Serie A",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Ligue 1",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Eredivisie",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Niké liga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "Süper Lig",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "UEFA Champions League",
+      "status": "covered",
+      "matchCount": 9,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "UEFA Europa League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "league": "UEFA Conference League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+        "https://tipsterarea.com/matches/date-09-12-2026",
+        "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+        "https://tipsterarea.com/matches/date-10-12-2026"
+      ],
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    }
+  ],
+  "fixtures": [
+    {
+      "league": "UEFA Champions League",
+      "home": "Real Betis",
+      "away": "Como 1907",
+      "kickoff": "2026-12-09T17:45:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/real-betis-vs-como-1907/1882802/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-real-betis-como",
+      "tipUrl": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/real-betis-vs-como-1907/1882802/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/real-betis-como-champions-league-group-stage-959248",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "kickoff": "2026-12-09T17:45:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/slovan-bratislava-vs-shakhtar-donetsk/1882849/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-slovan-bratislava-shakhtar-donetsk",
+      "tipUrl": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/slovan-bratislava-vs-shakhtar-donetsk/1882849/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/slovan-bratislava-shakhtar-donetsk-champions-league-group-stage-959249",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/arsenal-vs-real-madrid/1882754/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-arsenal-real-madrid",
+      "tipUrl": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/arsenal-vs-real-madrid/1882754/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/arsenal-real-madrid-champions-league-group-stage-959250",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/borussia-dortmund-vs-inter/1882768/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-borussia-dortmund-inter-milan",
+      "tipUrl": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/borussia-dortmund-vs-inter/1882768/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/borussia-dortmund-inter-champions-league-group-stage-959251",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/lask-vs-fenerbahe/1882864/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-lask-fenerbahce",
+      "tipUrl": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/lask-vs-fenerbahe/1882864/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/lask-linz-fenerbahce-champions-league-group-stage-959252",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Lens",
+      "away": "Bodoe/Glimt",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/lens-vs-bodoeglimt/1882872/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-lens-bodoe-glimt",
+      "tipUrl": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/lens-vs-bodoeglimt/1882872/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/lens-bodo-glimt-champions-league-group-stage-959253",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "Liverpool",
+      "away": "FC Porto",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/liverpool-vs-fc-porto/1882745/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-liverpool-fc-porto",
+      "tipUrl": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/liverpool-vs-fc-porto/1882745/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/liverpool-porto-champions-league-group-stage-959254",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "PSV Eindhoven",
+      "away": "Atletico Madrid",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/psv-eindhoven-vs-atletico-madrid/1882803/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-psv-eindhoven-atletico-madrid",
+      "tipUrl": "https://tipsterarea.com/match/psv-eindhoven-atletico-madrid-champions-league-group-stage-959255",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/psv-eindhoven-vs-atletico-madrid/1882803/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/psv-eindhoven-atletico-madrid-champions-league-group-stage-959255",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "UEFA Champions League",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "kickoff": "2026-12-09T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/champions-league/league-stage/vfb-stuttgart-vs-lille/1882850/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-vfb-stuttgart-lille",
+      "tipUrl": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/champions-league/league-stage/vfb-stuttgart-vs-lille/1882850/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/stuttgart-lille-champions-league-group-stage-959256",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    },
+    {
+      "league": "La Liga",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "kickoff": "2026-12-09T19:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/spain/laliga/rayo-vallecano-vs-athletic-club/1810715/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-09-rayo-vallecano-athletic-club",
+      "tipUrl": "https://tipsterarea.com/match/rayo-vallecano-athletic-bilbao-primera-division-spain-959257",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/spain/laliga/rayo-vallecano-vs-athletic-club/1810715/",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/match/rayo-vallecano-athletic-bilbao-primera-division-spain-959257",
+          "checkedAt": "2026-12-09T10:01:40+00:00"
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "status": "pending"
+  },
+  "errors": [],
+  "collectionSources": [
+    {
+      "provider": "LiveScore",
+      "url": "https://www.livescore.mobi/football/2026-12-09/?tz=0",
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "provider": "TipsterArea",
+      "url": "https://tipsterarea.com/matches/date-09-12-2026",
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "provider": "LiveScore",
+      "url": "https://www.livescore.mobi/football/2026-12-10/?tz=0",
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "provider": "TipsterArea",
+      "url": "https://tipsterarea.com/matches/date-10-12-2026",
+      "checkedAt": "2026-12-09T10:01:40+00:00"
+    },
+    {
+      "provider": "FairXG",
+      "url": "https://fairxg.com/sport/football",
+      "checkedAt": "2026-12-09T10:01:40+00:00",
+      "confirmedFixtures": 0
+    }
+  ]
+}
