@@ -67,3 +67,27 @@ test('new Ghost publication requires valid positive stake and updated markets',(
  assert.throws(()=>G.validatePublication(d,[a],day,Date.parse(day+'T21:00:00+01:00')));
  assert.equal(G.validatePublication({...d,tickets:[a]},[b],day,now).availableAfter,9000);
 });
+
+test('Champions League uses the verified scoreboard and normal settlement',()=>{
+ const {leagueFor,resolveMapping}=require('./live.js');
+ const l={home:'LASK',away:'Fenerbahçe',league:'UEFA Champions League',
+  kickoff:'2026-12-09T21:00:00+01:00',tip:'GG',odds:1.5,status:'scheduled'};
+ const league=leagueFor(l);
+ assert.equal(league,'uefa.champions');
+ assert.equal(leagueFor({...l,espn:{league}}),league);
+ assert.equal(leagueFor({...l,league:'Liga šampiona'}),league);
+ assert.throws(()=>leagueFor({...l,league:'UEFA Europa League'}),/Unsupported league/);
+ const event={id:'test-ucl',date:'2026-12-09T20:00:00Z',competitions:[{
+  competitors:[
+   {homeAway:'home',team:{id:'home-id',displayName:'LASK Linz'},score:'1'},
+   {homeAway:'away',team:{id:'away-id',displayName:'Fenerbahce'},score:'1'},
+  ],status:{type:{name:'STATUS_FULL_TIME',completed:true,state:'post'},displayClock:'FT'},
+ }]};
+ const espn=resolveMapping(l,[event],league);
+ const settled=apply({...l,espn},event,'2026-12-09T22:55:00+01:00');
+ assert.deepEqual(espn,{league,eventId:'test-ucl',homeId:'home-id',awayId:'away-id'});
+ assert.equal(settled.status,'final');
+ assert.equal(G.legState(settled),'won');
+ assert.equal(G.calc({stake:100,legs:[settled]}).profit,50);
+ assert.equal(G.archiveAt({legs:[settled]}),'2026-12-09T22:55:00.000Z');
+});

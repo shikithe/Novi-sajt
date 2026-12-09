@@ -4,11 +4,16 @@ const fs=require('node:fs/promises');
 const path=require('node:path');
 const G=require('./core.js');
 const file=path.join(__dirname,'data.json');
-const leagues=new Set(['eng.1','ger.1','esp.1','ita.1','fra.1','por.1','ned.1','sco.1','svk.1','pol.1','srb.1','bel.1']);
+const leagues=new Set(['eng.1','ger.1','esp.1','ita.1','fra.1','por.1','ned.1','sco.1','svk.1','pol.1','srb.1','bel.1','uefa.champions']);
 
-const leagueCodes={'premier league':'eng.1','bundesliga':'ger.1','la liga':'esp.1','serie a':'ita.1','ligue 1':'fra.1','primeira liga':'por.1','eredivisie':'ned.1','scottish premiership':'sco.1','premiership':'sco.1','nike liga':'svk.1','ekstraklasa':'pol.1','superliga srbije':'srb.1','belgian pro league':'bel.1','pro league':'bel.1'};
+const leagueCodes={'premier league':'eng.1','bundesliga':'ger.1','la liga':'esp.1','serie a':'ita.1','ligue 1':'fra.1','primeira liga':'por.1','eredivisie':'ned.1','scottish premiership':'sco.1','premiership':'sco.1','nike liga':'svk.1','ekstraklasa':'pol.1','superliga srbije':'srb.1','belgian pro league':'bel.1','pro league':'bel.1','uefa champions league':'uefa.champions','champions league':'uefa.champions','liga sampiona':'uefa.champions'};
 const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const aliases={'leeds':['leeds united'],'coventry':['coventry city'],'inter':['internazionale','inter milan','internazionale milano'],'genoa':['genoa cfc'],'manchester united':['man united','man utd'],'psg':['paris saint germain','paris sg'],'lorient':['fc lorient']};
+const aliases={'leeds':['leeds united'],'coventry':['coventry city'],'inter':['internazionale','inter milan','internazionale milano'],'genoa':['genoa cfc'],'manchester united':['man united','man utd'],'psg':['paris saint germain','paris sg'],'lorient':['fc lorient'],'como 1907':['como'],'lask':['lask linz'],'bodoe glimt':['bodo glimt'],'viking':['viking fk']};
+function leagueFor(l){
+ const league=l.espn?.league||leagueCodes[norm(l.league)];
+ if(!leagues.has(league))throw Error('Unsupported league '+l.league);
+ return league;
+}
 function teamMatches(name,team){
  const n=norm(name), variants=new Set([n,...(aliases[n]||[])]);
  return [team?.displayName,team?.shortDisplayName,team?.name,team?.location].filter(Boolean).some(x=>variants.has(norm(x)));
@@ -75,8 +80,7 @@ async function run(){
      // Continue checking completed fixtures for 48h for potential corrections.
      if(l.endedAt&&Date.now()-Date.parse(l.endedAt)>172800000)continue;
      try{
-       const league=l.espn?.league||leagueCodes[norm(l.league)];
-       if(!leagues.has(league))throw Error('Unsupported league '+l.league);
+       const league=leagueFor(l);
        if(l.espn&&Date.now()<Date.parse(l.kickoff)-900000)continue;
        const key=league+'|'+new Date(l.kickoff).toISOString().slice(0,10);
        if(!cache.has(key))cache.set(key,readEvents(league,l.kickoff));
@@ -105,4 +109,4 @@ async function run(){
  console.log('Ghost live poll:',{changed,errors,tickets:data.tickets.length});
 }
 if(require.main===module)run().catch(e=>{console.error(e);process.exitCode=1;});
-module.exports={apply,resolveMapping,nextPollDelay};
+module.exports={apply,resolveMapping,nextPollDelay,leagueFor,readEvents};
