@@ -1,0 +1,1373 @@
+{
+  "version": 1,
+  "initialBank": 10000,
+  "timezone": "Europe/Berlin",
+  "updatedAt": "2026-12-10T11:16:10+01:00",
+  "tickets": [
+    {
+      "id": "2026-11-28-fixevi",
+      "date": "2026-11-28",
+      "name": "Fixevi",
+      "publishedAt": "2026-11-28T12:17:48+01:00",
+      "bankBasis": 10000,
+      "stake": 650,
+      "legs": [
+        {
+          "home": "Leeds",
+          "away": "Coventry",
+          "league": "Premier League",
+          "kickoff": "2026-11-28T16:00:00+01:00",
+          "tip": "1",
+          "odds": 1.53,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.singlebet.net/odds/leeds-vs-coventry-2026-11-28-3868918/",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.48,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.68,
+          "analysis": "Jutarnja analiza: domaći teren, povoljnija forma i kadrovska situacija; početna procjena 68%.",
+          "status": "final",
+          "homeScore": 3,
+          "awayScore": 0,
+          "espn": {
+            "league": "eng.1",
+            "eventId": "401879227",
+            "homeId": "357",
+            "awayId": "388"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "90'+3'",
+          "updatedAt": "2026-11-30T16:51:54.471Z",
+          "endedAt": "2026-11-28T16:54:44.044Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Inter",
+          "away": "Genoa",
+          "league": "Serie A",
+          "kickoff": "2026-11-28T20:45:00+01:00",
+          "tip": "1",
+          "odds": 1.36,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://oddsmonitor.online/match/serie-a/inter-vs-genoa-1550211/",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.34,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.76,
+          "analysis": "Jutarnja analiza: prednost domaćina i očekivani golovi 2.4 prema 0.8; dobra forma Genoe povećava rizik; početna procjena 76%.",
+          "status": "final",
+          "homeScore": 4,
+          "awayScore": 0,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874977",
+            "homeId": "110",
+            "awayId": "3263"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "90'+2'",
+          "updatedAt": "2026-11-30T21:38:02.303Z",
+          "endedAt": "2026-11-28T21:42:52.085Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno.",
+      "settledAt": "2026-11-28T21:42:52.085Z",
+      "history": [
+        {
+          "at": "2026-11-28T21:42:52.085Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 702.52
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-golovi",
+      "date": "2026-11-28",
+      "name": "Golovi",
+      "publishedAt": "2026-11-28T12:17:48+01:00",
+      "bankBasis": 10000,
+      "stake": 350,
+      "legs": [
+        {
+          "home": "Manchester United",
+          "away": "Brentford",
+          "league": "Premier League",
+          "kickoff": "2026-11-28T16:00:00+01:00",
+          "tip": "GG",
+          "odds": 1.44,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.singlebet.net/odds/manchester-utd-vs-brentford-2026-11-28-3868919/",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.5,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.62,
+          "analysis": "Jutarnja analiza: golovi obje ekipe u šest prethodnih međusobnih susreta prema tada pregledanom izvoru; izostanci napadača povećavaju rizik; početna procjena 62%.",
+          "status": "final",
+          "homeScore": 0,
+          "awayScore": 4,
+          "espn": {
+            "league": "eng.1",
+            "eventId": "401879226",
+            "homeId": "360",
+            "awayId": "337"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "90'+5'",
+          "updatedAt": "2026-11-30T16:51:54.471Z",
+          "endedAt": "2026-11-28T16:54:44.044Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "PSG",
+          "away": "Lorient",
+          "league": "Ligue 1",
+          "kickoff": "2026-11-28T20:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.45,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://footypulse.org/matches/ligue-1/paris-saint-germain-vs-lorient-2026-11-28",
+          "oddsVerifiedAt": "2026-11-28T12:17:48+01:00",
+          "originalOdds": 1.45,
+          "originalBookmaker": "StarBet (jutarnji izvještaj; nije ponovo otvoren)",
+          "modelProbability": 0.71,
+          "analysis": "Jutarnja analiza: očekivani golovi 3.0 prema 0.7; izostanci i rotacije PSG-a povećavaju rizik; početna procjena 71%.",
+          "status": "final",
+          "homeScore": 2,
+          "awayScore": 0,
+          "espn": {
+            "league": "fra.1",
+            "eventId": "401876387",
+            "homeId": "160",
+            "awayId": "273"
+          },
+          "mappedAt": "2026-11-28T11:20:27.614Z",
+          "clock": "90'+3'",
+          "updatedAt": "2026-11-30T21:32:46.645Z",
+          "endedAt": "2026-11-28T21:37:50.682Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "analysisBasis": "Jutarnja analiza 20 mečeva liga petice; ista četiri odabrana para preraspoređena prema novim pravilima. Kvote osvježene iz javnih agregatora; ne predstavljaju stvarne opklade. Live ESPN mapiranje nije potvrđeno.",
+      "settledAt": "2026-11-28T16:54:44.044Z",
+      "history": [
+        {
+          "at": "2026-11-28T16:54:44.044Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -350
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-fixevi",
+      "date": "2026-11-29",
+      "name": "Fixevi",
+      "publishedAt": "2026-11-29T08:50:00.000Z",
+      "bankBasis": 10352.52,
+      "stake": 672.91,
+      "legs": [
+        {
+          "home": "Deportivo La Coruña",
+          "away": "Barcelona",
+          "league": "La Liga",
+          "kickoff": "2026-11-29T16:15:00+01:00",
+          "tip": "2",
+          "odds": 1.21,
+          "bookmaker": "DraftKings",
+          "oddsSource": "https://www.espn.com/soccer/odds/_/gameId/401882794",
+          "originalAmericanOdds": -475,
+          "oddsVerifiedAt": "2026-11-29T08:49:09Z",
+          "modelProbability": 0.81,
+          "modelSource": "https://fairxg.com/sport/football/match/la-coruna-vs-barcelona",
+          "analysis": "Barcelona ima pet pobjeda i gol-razliku 18:5 u zadnjih pet. Deportivo ima jednu pobjedu, dva remija i dva poraza (4:6). FairXG daje 81% za 2 i xG 0,9–2,8. Yamal i Rodrigo su u sastavu, Balde i Fermín izostaju. Rizici su put poslije evropske utakmice i četiri dana odmora prema osam za Deportivo.",
+          "analysisSources": [
+            "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona"
+          ],
+          "espn": {
+            "league": "esp.1",
+            "eventId": "401882794",
+            "homeId": "90",
+            "awayId": "83"
+          },
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 5,
+          "mappedAt": "2026-11-29T08:49:09Z",
+          "clock": "90'+4'",
+          "updatedAt": "2026-12-01T03:18:11.464Z",
+          "endedAt": "2026-11-29T17:12:22.362Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Sassuolo",
+          "away": "Napoli",
+          "league": "Serie A",
+          "kickoff": "2026-11-29T15:00:00+01:00",
+          "tip": "2",
+          "odds": 1.74,
+          "bookmaker": "DraftKings",
+          "oddsSource": "https://www.espn.com/soccer/odds/_/gameId/401874992",
+          "originalAmericanOdds": -135,
+          "oddsVerifiedAt": "2026-11-29T08:49:09Z",
+          "modelProbability": 0.6,
+          "modelSource": "https://fairxg.com/sport/football/match/sassuolo-vs-napoli",
+          "analysis": "Sassuolo je izgubio posljednjih pet uz gol-razliku 4:17. Napoli je u zadnjih pet imao pobjedu, dva remija i dva poraza (5:9), ali je dobio sedam od osam dostupnih H2H. FairXG daje 60% za 2 i xG 1,2–1,9. Rizici su slabiji prethodni gostujući učinak, pet dana odmora prema sedam za Sassuolo i izostanak De Bruynea. FairXG ogledni model s vijestima o sastavima spušta Napoli na 51%.",
+          "analysisSources": [
+            "https://sport.sky.it/calcio/serie-a/2026/11/28/sassuolo-napoli-probabili-formazioni-13-giornata"
+          ],
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874992",
+            "homeId": "3997",
+            "awayId": "114"
+          },
+          "status": "final",
+          "homeScore": 0,
+          "awayScore": 0,
+          "mappedAt": "2026-11-29T08:49:09Z",
+          "clock": "90'+6'",
+          "updatedAt": "2026-12-01T03:18:11.464Z",
+          "endedAt": "2026-11-29T15:53:03.046Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 48,6% uz nezavisnost ishoda. Modelirana vrijednost oko +2,3%, osjetljiva na procjenu pobjede Napolija.",
+      "settledAt": "2026-11-29T15:53:03.046Z",
+      "history": [
+        {
+          "at": "2026-11-29T15:53:03.046Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -672.91
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-golovi",
+      "date": "2026-11-29",
+      "name": "Golovi",
+      "publishedAt": "2026-11-29T08:50:00.000Z",
+      "bankBasis": 10352.52,
+      "stake": 362.34,
+      "legs": [
+        {
+          "home": "Roma",
+          "away": "Monza",
+          "league": "Serie A",
+          "kickoff": "2026-11-29T18:00:00+01:00",
+          "tip": "3+",
+          "odds": 1.37,
+          "bookmaker": "Bet365",
+          "oddsSource": "https://www.wincomparator.com/predictions/roma-monza-8522218/",
+          "oddsVerifiedAt": "2026-11-29T08:49:09Z",
+          "modelProbability": 0.7161,
+          "modelSource": "https://fairxg.com/sport/football/match/roma-vs-monza",
+          "analysis": "U svih pet posljednjih Rominih i četiri od pet Monzinih mečeva pala su najmanje tri gola. FairXG daje 71,61% za 3+ i xG 2,8–0,9. Monza je izgubila posljednja četiri gostovanja. Rizik je da gosti opet ostanu bez gola i da Roma mora sama preći granicu. Roma ima četiri dana odmora prema šest za Monzu, a Pellegrini i Rensch izostaju.",
+          "analysisSources": [
+            "https://www.sportsmole.co.uk/football/roma/preview/roma-vs-monza-prediction-team-news-lineups_610014.html"
+          ],
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874769",
+            "homeId": "104",
+            "awayId": "4007"
+          },
+          "status": "final",
+          "homeScore": 4,
+          "awayScore": 0,
+          "mappedAt": "2026-11-29T08:49:09Z",
+          "clock": "90'+4'",
+          "updatedAt": "2026-12-01T03:18:11.464Z",
+          "endedAt": "2026-11-29T18:56:11.526Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "PEC Zwolle",
+          "away": "AZ Alkmaar",
+          "league": "Eredivisie",
+          "kickoff": "2026-11-29T16:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.46,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.wincomparator.com/predictions/zwolle-az-alkmaar-8533180/",
+          "oddsVerifiedAt": "2026-11-29T08:49:10Z",
+          "modelProbability": 0.6526,
+          "modelSource": "https://fairxg.com/sport/football/match/zwolle-vs-az-alkmaar",
+          "analysis": "AZ je prešao granicu u četiri od posljednjih pet, Zwolle u dvije. AZ je u posljednja dva gostovanja zabio ukupno devet golova. FairXG daje 65,26% za 3+ i xG 1,1–2,3. Rizici su tri dana odmora za AZ prema osam za Zwolle i više prijavljenih izostanaka u AZ-u. AZ ima 4 pobjede, 2 remija i 2 poraza u posljednjih osam dostupnih H2H.",
+          "analysisSources": [
+            "https://news.bet365.nl/nl-nl/article/pec-zwolle-az-in-eredivisie-blessures-opstellingen-tv-gids-h2h-vorm-voorspellingen-en-meer/2026112517222733383"
+          ],
+          "espn": {
+            "league": "ned.1",
+            "eventId": "401875532",
+            "homeId": "2565",
+            "awayId": "140"
+          },
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 1,
+          "mappedAt": "2026-11-29T08:49:10Z",
+          "clock": "90'+5'",
+          "updatedAt": "2026-12-01T03:18:11.464Z",
+          "endedAt": "2026-11-29T17:40:07.737Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "analysisBasis": "FairXG pregled 10 pokrivenih liga, dopunski rasporedi Slovačke i Srbije. Modelirani zajednički prolaz približno 46,7% uz nezavisnost ishoda. Modelirana vrijednost oko −6,5% uz provjerene kvote. Ukupna kvota prije zaokruživanja je 2,0002.",
+      "settledAt": "2026-11-29T17:40:07.737Z",
+      "history": [
+        {
+          "at": "2026-11-29T17:40:07.737Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -362.34
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fixevi",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T16:05:44+01:00",
+      "bankBasis": 9317.27,
+      "name": "Fixevi",
+      "stake": 605.62,
+      "legs": [
+        {
+          "home": "Cagliari",
+          "away": "Milan",
+          "league": "Serie A",
+          "kickoff": "2026-11-30T20:45:00+01:00",
+          "tip": "2",
+          "odds": 1.74,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarna procjena prema ranijem pregledu forme; sastavi nisu konačno provjereni.",
+          "status": "final",
+          "homeScore": 0,
+          "awayScore": 1,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401875019",
+            "homeId": "2925",
+            "awayId": "103"
+          },
+          "mappedAt": "2026-11-30T15:06:03.135Z",
+          "clock": "90'+4'",
+          "updatedAt": "2026-12-02T21:36:12.819Z",
+          "endedAt": "2026-11-30T21:39:05.294Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Casa Pia",
+          "away": "Braga",
+          "league": "Primeira Liga",
+          "kickoff": "2026-11-30T21:15:00+01:00",
+          "tip": "2",
+          "odds": 1.43,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarni izbor favorita; sastavi nisu konačno provjereni.",
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 1,
+          "espn": {
+            "league": "por.1",
+            "eventId": "401885391",
+            "homeId": "21581",
+            "awayId": "2994"
+          },
+          "mappedAt": "2026-11-30T15:06:03.135Z",
+          "clock": "90'+8'",
+          "updatedAt": "2026-12-02T22:12:15.381Z",
+          "endedAt": "2026-11-30T22:16:34.553Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja.",
+      "settledAt": "2026-11-30T22:16:34.553Z",
+      "history": [
+        {
+          "at": "2026-11-30T22:16:34.553Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -605.62
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-golovi",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-30T16:05:44+01:00",
+      "bankBasis": 9317.27,
+      "name": "Golovi",
+      "stake": 326.11,
+      "legs": [
+        {
+          "home": "Lecce",
+          "away": "Atalanta",
+          "league": "Serie A",
+          "kickoff": "2026-11-30T18:30:00+01:00",
+          "tip": "3+",
+          "odds": 1.5,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni.",
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 2,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401875095",
+            "homeId": "113",
+            "awayId": "105"
+          },
+          "mappedAt": "2026-11-30T15:06:03.135Z",
+          "clock": "90'+12'",
+          "updatedAt": "2026-12-02T19:31:44.899Z",
+          "endedAt": "2026-11-30T19:34:23.805Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Benfica",
+          "away": "Famalicão",
+          "league": "Primeira Liga",
+          "kickoff": "2026-11-30T21:15:00+01:00",
+          "tip": "3+",
+          "odds": 1.41,
+          "bookmaker": "Betero",
+          "oddsSource": "https://betero.bet/esportes/odds?liga=soccer_ls_12657",
+          "oddsVerifiedAt": "2026-11-30T16:05:44+01:00",
+          "analysis": "Preliminarni izbor tržišta golova; sastavi nisu konačno provjereni.",
+          "status": "final",
+          "homeScore": 4,
+          "awayScore": 0,
+          "espn": {
+            "league": "por.1",
+            "eventId": "401885386",
+            "homeId": "1929",
+            "awayId": "12698"
+          },
+          "clock": "FT",
+          "endedAt": "2026-11-30T23:59:59+01:00",
+          "endedAtBasis": "verified-match-day-cutoff",
+          "updatedAt": "2026-12-06T13:51:54.625Z",
+          "resultSource": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-famalicao-30-novembro-2026"
+        }
+      ],
+      "analysisBasis": "Ručna objava virtuelnih kandidata na izričit zahtjev korisnika; kvote očitane iz prikaza Betero, kompletna analiza i završna provjera sastava nisu završene. Bez potvrđenog ESPN mapiranja.",
+      "settledAt": "2026-11-30T22:59:59.000Z",
+      "history": [
+        {
+          "at": "2026-12-06T13:51:54.625Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 363.61,
+          "reason": "Verified historical full-time result",
+          "source": "https://www.slbenfica.pt/pt-pt/futebol/match-center/benfica-famalicao-30-novembro-2026",
+          "settlementDate": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "name": "Fixevi",
+      "stake": 545.06,
+      "legs": [
+        {
+          "home": "Real Sociedad",
+          "away": "Real Madrid",
+          "league": "La Liga",
+          "kickoff": "2026-12-02T19:00:00+01:00",
+          "tip": "2",
+          "odds": 1.45,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://www.singlebet.net/odds/real-sociedad-vs-real-madrid-2026-12-02-3880841/",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/sociedad-vs-real-madrid",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.14,
+              "2": 0.69,
+              "X": 0.16,
+              "3+": 0.7,
+              "GG": 0.65
+            },
+            "xg": [
+              1.24,
+              2.38
+            ],
+            "fairOdds2": 1.44
+          },
+          "modelProbability": 0.69,
+          "analysis": "FairXG: 69% za 2, gol-model 62%. Forma svih takmičenja: Sociedad 2:4 Sevilla, 1:2 Palace, 2:3 Racing, 1:0 Rayo, 1:1 Lyon (1W/1D/3L, 7:10); Real 1:2 Alaves, 5:1 PSV, 2:1 Celta, 3:0 Valencia, 3:2 AEK (4W/0D/1L, 14:6). Real pet uzastopnih gostujućih pobjeda; Sociedad je prije poraza od Seville dobio tri domaća ligaška meča. H2H zadnjih pet: Real 4:1, 4:1, 2:1, 2:0, 4:4. Mbappe je u kadru, Konate i Bellingham izostaju prema izvještajima; Sociedad Aramburu suspendovan, Odriozola, Herrera i Barrenetxea povrijeđeni. Rizik: domaća forma i izostanci Reala, FairXG gol-model niži od tržišne procjene. Sudija Jose Maria Sanchez Martinez (87 mečeva: 4.82 žuta, 25.8 prekršaja, 0.21 crveni po meču); bez dokaza da statistika opravdava korekciju vjerovatnoće pobjede. Službeni početni sastavi još nepotvrđeni.",
+          "analysisSources": [
+            "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-sociedad-real-madrid-primero-de-los-tres-partidos-seguidos-a-domicilio-02-12-2026",
+            "https://forepitch.com/football/match/real-sociedad-real-madrid-2026-12-02/",
+            "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad"
+          ],
+          "status": "final",
+          "homeScore": 0,
+          "awayScore": 4,
+          "espn": {
+            "league": "esp.1",
+            "eventId": "401882698",
+            "homeId": "89",
+            "awayId": "86"
+          },
+          "mappedAt": "2026-12-02T14:46:35.677Z",
+          "clock": "90'+3'",
+          "updatedAt": "2026-12-04T19:51:06.573Z",
+          "endedAt": "2026-12-02T19:52:40.971Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Barcelona",
+          "away": "Atlético Madrid",
+          "league": "La Liga",
+          "kickoff": "2026-12-02T21:30:00+01:00",
+          "tip": "1",
+          "odds": 1.42,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://footypulse.org/matches/la-liga/fc-barcelona-vs-atl-tico-madrid-2026-12-02",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/barcelona-vs-ath-madrid",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.71,
+              "2": 0.13,
+              "X": 0.15,
+              "3+": 0.7,
+              "GG": 0.62
+            },
+            "xg": [
+              2.5,
+              1.1
+            ],
+            "fairOdds1": 1.4
+          },
+          "modelProbability": 0.71,
+          "analysis": "FairXG 71% za 1; xG 2.5:1.1. Posljednjih 5 ligaških: Barcelona 5:1 Deportivo, 3:2 Villarreal, 2:1 Atletico, 6:1 Alaves, 1:2 Real (4W/1L, 17:7); Atletico 3:2 Elche, 3:0 Getafe, 1:2 Barcelona, 2:0 Levante, 1:0 Deportivo (4W/1L, 10:4). Barca 4 pobjede u 5 domaćih; Atletico 5 gostujućih pobjeda, ozbiljan rizik; domaći 4.0 postignuta i 1.4 primljena, gost 2.2 i 0.6 u tom uzorku. Barcelona dobila 10 od 13 H2H u FairXG podacima, noviji ligaški duel 2:1. Barcelona bez Fermina, De Jonga, Bernala i Esparta; Balde vraćen u kadar. Atletico bez Sorlotha, Lookmana, Pubilla i Romera prema današnjim izvještajima. Sudija Jose Luis Munuera Montero, 51 meč u FootyPulse uzorku: 4.1 žuta, 25.5 prekršaja i 0.29 penala; ne opravdava samostalnu korekciju 1X2. Rizik: Atletico drugi na tabeli i jak na strani; službeni XI još nije dostupan.",
+          "analysisSources": [
+            "https://penyes.fcbarcelona.com/en/news/4616648/preview-fc-barcelona-v-atletico-madrid/amp",
+            "https://matchhints.com/match/barcelona-vs-atletico-madrid-prediction-2026-12-02.html",
+            "https://www.barcablaugranes.com/barcelona-la-liga/139518/barcelona-atletico-madrid-la-liga-team-news-match-preview-lineups-prediction"
+          ],
+          "status": "final",
+          "homeScore": 2,
+          "awayScore": 1,
+          "espn": {
+            "league": "esp.1",
+            "eventId": "401882700",
+            "homeId": "83",
+            "awayId": "1068"
+          },
+          "mappedAt": "2026-12-02T14:46:35.677Z",
+          "clock": "90'+7'",
+          "updatedAt": "2026-12-04T22:27:46.103Z",
+          "endedAt": "2026-12-02T22:28:43.015Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "id": "2026-12-02-fixevi",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T15:44:54+01:00",
+      "bankBasis": 8385.54,
+      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu.",
+      "settledAt": "2026-12-02T22:28:43.015Z",
+      "history": [
+        {
+          "at": "2026-12-02T22:28:43.015Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 577.22
+        }
+      ]
+    },
+    {
+      "name": "Golovi",
+      "stake": 293.49,
+      "legs": [
+        {
+          "home": "Dundee",
+          "away": "Celtic",
+          "league": "Scottish Premiership",
+          "kickoff": "2026-12-02T20:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.5,
+          "bookmaker": "Betano",
+          "oddsSource": "https://footypulse.org/matches/premiership/dundee-vs-celtic-2026-12-02",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/dundee-vs-celtic",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.1,
+              "2": 0.75,
+              "X": 0.15,
+              "3+": 0.67,
+              "GG": 0.62
+            },
+            "xg": [
+              1.1,
+              2.3
+            ],
+            "fairOdds3plus": 1.4925373134328357
+          },
+          "modelProbability": 0.67,
+          "analysis": "FairXG 67% za 3+, ukupni xG oko 3.5; 9/10 Dundee i 8/10 Celtic preko 2.5 prema FairXG. Dundee zadnjih 5: 0:2 Aberdeen, 1:2 Hibernian, 0:8 Hearts, 1:2 St Johnstone, 3:1 Kilmarnock; 5:15, 4/5 3+. Celtic 11:7 u zadnjih pet svih takmičenja po FootyPulse; ligaških pet 1:3 Hearts, 4:1 St Mirren, 1:0 Kilmarnock, 0:2 Falkirk, 2:2 Dundee Utd; 3/5 3+. Dundee posljednjih 5 kod kuće 1.6 postignutih i 2.6 primljenih; Celtic posljednjih 5 gostovanja 1.2 i 1.2. H2H posljednjih 6: 50% 3+, posljednji 1:0 za Celtic; to je protivargument. Dundee bez Hallidaya, Robertsona, Walesa i Murraya prema Sports Mole; Celtic bez Baura i Johnstona, Nygren upitan. Rizik: oslabljena napadačka postava i mogući niski rezultat ako Dundee ne doprinese golovima. John Beaton, 4.12 žutih na 76 mečeva od 2023; nema dovoljno dokaza da sudija povećava šansu 3+. Sastavi očekivani, ne potvrđeni.",
+          "analysisSources": [
+            "https://matchhints.com/match/dundee-vs-celtic-prediction-2026-12-02.html",
+            "https://www.sportsmole.co.uk/football/dundee/preview/dundee-vs-celtic-prediction-team-news-lineups_610220.html",
+            "https://forepitch.com/football/match/dundee-fc-celtic-2026-12-02/",
+            "https://www.glasgowworld.com/sport/football/celtic/how-to-watch-dundee-vs-celtic-tv-channel-live-stream-team-news-referee-and-var-for-premiership-clash-9383411"
+          ],
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 3,
+          "espn": {
+            "league": "sco.1",
+            "eventId": "401878326",
+            "homeId": "261",
+            "awayId": "256"
+          },
+          "mappedAt": "2026-12-02T14:46:35.677Z",
+          "clock": "90'+4'",
+          "updatedAt": "2026-12-04T21:35:40.570Z",
+          "endedAt": "2026-12-02T21:38:16.183Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Newcastle United",
+          "away": "Manchester United",
+          "league": "Premier League",
+          "kickoff": "2026-12-02T21:15:00+01:00",
+          "tip": "3+",
+          "odds": 1.5,
+          "bookmaker": "Betano",
+          "oddsSource": "https://matchpulsestats.com/en/league/39",
+          "oddsVerifiedAt": "2026-12-02T15:44:54+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/newcastle-vs-man-united",
+          "fairxg": {
+            "probabilities": {
+              "1": 0.42,
+              "2": 0.34,
+              "X": 0.24,
+              "3+": 0.63,
+              "GG": 0.65
+            },
+            "xg": [
+              1.8,
+              1.5
+            ],
+            "fairOdds3plus": 1.5873015873015872
+          },
+          "modelProbability": 0.63,
+          "analysis": "FairXG 63% 3+, xG 3.2 ukupno. Newcastle zadnjih pet ligaških: 1:0 Brighton, 2:2 Arsenal, 1:1 Fulham, 0:1 Everton, 2:0 Palace (6:4, 1/5 3+). United: 0:4 Brentford, 0:4 Liverpool, 4:4 Villa, 0:2 Chelsea, 0:3 Bournemouth (4:17, 4/5 3+). Newcastle domaćih pet 1.2:1.4 po meču; United gostujućih pet 0.8:2.0. Posljednja dva H2H 2:1 Newcastle i 1:0 United; FairXG ukupno 5W/2D/3L za Newcastle od 10. Službeni klupski izvor: Newcastle bez Fernandez-Parda i Joelintona; United bez Balebe, Ugartea, Rashforda, Seska, Maguire suspendovan. Obrambeni izostanci i 17 primljenih podržavaju golove, ali izostanci napadača i slabija Newcastle gol-forma su ozbiljan protivargument; nema dokazano pozitivnog EV pri 1.50 prema FairXG. Sudija Darren England, 29 žutih u 8 mečeva (3.63), bez crvenih, ne daje osnov za dodatni gol-procenat. Službeni XI još nepotvrđen.",
+          "analysisSources": [
+            "https://www.newcastleunited.com/en/news/how-to-watch-newcastle-united-vs-manchester-united-tv-channel-kick-off-time-and-team-news",
+            "https://www.newcastleunited.com/en/news/match-officials-revealed-for-magpies-premier-league-visit-of-man-united",
+            "https://matchhints.com/match/newcastle-vs-manchester-united-prediction-2026-12-02.html",
+            "https://betman360.com/livescore/1557495/"
+          ],
+          "status": "final",
+          "homeScore": 2,
+          "awayScore": 1,
+          "espn": {
+            "league": "eng.1",
+            "eventId": "401879217",
+            "homeId": "361",
+            "awayId": "360"
+          },
+          "mappedAt": "2026-12-02T14:46:35.677Z",
+          "clock": "90'+5'",
+          "updatedAt": "2026-12-04T22:06:58.792Z",
+          "endedAt": "2026-12-02T22:08:08.118Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "id": "2026-12-02-golovi",
+      "date": "2026-12-02",
+      "publishedAt": "2026-12-02T15:44:54+01:00",
+      "bankBasis": 8385.54,
+      "analysisBasis": "Virtualna simulacija. FairXG pregled svih 16 mečeva i njihovih individualnih modelskih stranica; detaljnija nezavisna provjera odabranih parova. Potpuna nezavisna verifikacija svih 32 sastava i sudija nije završena; izvori su djelimično kontradiktorni, konkretni rizici navedeni. Kvote su javno prikazani bookmaker snapshoti, ne FairXG fair odds; nema stvarne opklade. ESPN mapiranje prepušteno workflowu.",
+      "settledAt": "2026-12-02T22:00:55.061Z",
+      "history": [
+        {
+          "at": "2026-12-02T22:00:55.061Z",
+          "previous": "pending",
+          "current": "won",
+          "oldProfit": null,
+          "newProfit": 366.86
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-fixevi",
+      "date": "2026-12-04",
+      "name": "Fixevi",
+      "publishedAt": "2026-12-04T14:36:20+01:00",
+      "bankBasis": 9329.62,
+      "stake": 606.42,
+      "analysisBasis": "Nepotpuna pokrivenost: 4/8 utakmica. Svih osam pregledano, četiri zadovoljavaju ključne kriterije; rezervni režim 14–15h. FairXG i odvojena subjektivna, nekalibrisana procjena. Kvote iz javnih agregatora imenovanih kladionica; nisu direktni feed. Samo virtuelna simulacija.",
+      "legs": [
+        {
+          "home": "Toulouse",
+          "away": "PSG",
+          "league": "Ligue 1",
+          "kickoff": "2026-12-04T20:45:00+01:00",
+          "tip": "2",
+          "odds": 1.45,
+          "bookmaker": "bet365",
+          "oddsSource": "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football",
+            "probabilities": {
+              "1": 0.13,
+              "2": 0.7,
+              "X": 0.17,
+              "3+": 0.58,
+              "GG": 0.58
+            },
+            "fairOdds": {
+              "1": 7.54,
+              "2": 1.43,
+              "X": 5.89,
+              "3+": null,
+              "GG": 1.71
+            },
+            "xg": 3,
+            "checkedAt": "2026-12-04T09:56:12+01:00"
+          },
+          "modelProbability": 0.7,
+          "analystProbability": 0.64,
+          "analysis": "Svih pet Toulouse: 29.11 Rennes 3:2 D,21.11 Lens 1:1 G,6.11 Strasbourg 3:1 D,1.11 Marseille 0:2 G,25.10 Troyes 0:0 D; 2W2D1L 7:6 3+2/5 GG3/5. PSG: 28.11 Lorient 2:0 D,25.11 Roma 2:2 D,21.11 Nice 3:2 G,7.11 Troyes 1:0 D,3.11 Villarreal 6:0 G; 4W1D 14:4 3+3/5 GG2/5. Toulouse domaćih pet 3W1D1L; PSG gostujućih pet 5W, ligaški uzorak 5/6 3+ i GG. Odmor 5/6 dana. PSG dobio zadnja četiri H2H, zadnji 3:1 3.4.2026. PSG bez Douéa,Kvaratskhelije,Ruiza, Mendes povratak u kadar; Toulouse Nicolaisen i Messali nedostupni prema izvještajima. Sastavi nisu službeni. Sudija Vernice, puni statistički uzorak nije potvrđen. 1: domaća forma ali razlika kvaliteta; X: kompaktan domaćin ali PSG niz; 2: PSG gostovanja, 14 golova u pet i H2H, kontra izostanci i dobra forma domaćina; 3+: gostujući trend, kontra odsutni napadači; GG: domaća forma, kontra PSG čiste mreže. FairXG 70% za 2, subjektivno 64%, kvota 1.45 zahtijeva 69%; nema jasnog value po konzervativnoj procjeni.",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://matchhints.com/match/toulouse-vs-paris-saint-germain-prediction-2026-12-04.html",
+            "https://www.psg.fr/content/point-medical-avant-toulouse-psg-ligue-1-2026-2027",
+            "https://www.culturepsg.com/fr/news/match/les-compositions-de-toulouse-psg-selon-la-presse/61765",
+            "https://ligue1.com/fr/articles/l1_article_6159-",
+            "https://www.referee.observer/match/78191",
+            "https://footballedgeuk.co.uk/board/2026-12-04/toulouse-v-paris-saint-germain/",
+            "https://match.bookieverdict.com/ligue-1/toulouse-vs-paris-saint-germain-prediction-04-12-2026-1552844",
+            "https://www.fotmob.com/en/matches/paris-saint-germain-vs-toulouse/38kq0z",
+            "https://www.psg.fr/en/content/paris-squad-for-toulouse-clash-psg-ligue-1-2026-2027",
+            "https://www.toulousefc.com/play/blog/2026/12/le-groupe-toulousain-pour-tefece-psg-13eme-journee-de-ligue-1-mcdonald-s",
+            "https://www.singlebet.net/odds/toulouse-vs-psg-2026-12-04-3862083/"
+          ],
+          "status": "final",
+          "homeScore": 0,
+          "awayScore": 2,
+          "espn": {
+            "league": "fra.1",
+            "eventId": "401876378",
+            "homeId": "179",
+            "awayId": "160"
+          },
+          "mappedAt": "2026-12-04T13:37:09.257Z",
+          "clock": "90'+5'",
+          "updatedAt": "2026-12-06T21:38:30.978Z",
+          "endedAt": "2026-12-04T21:38:49.045Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Bologna",
+          "away": "Roma",
+          "league": "Serie A",
+          "kickoff": "2026-12-04T20:45:00+01:00",
+          "tip": "2",
+          "odds": 1.82,
+          "bookmaker": "SportyBet",
+          "oddsSource": "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football",
+            "probabilities": {
+              "1": 0.18,
+              "2": 0.58,
+              "X": 0.23,
+              "3+": 0.51,
+              "GG": 0.54
+            },
+            "fairOdds": {
+              "1": 5.46,
+              "2": 1.72,
+              "X": 4.27,
+              "3+": null,
+              "GG": 1.85
+            },
+            "xg": 2.7,
+            "checkedAt": "2026-12-04T09:56:12+01:00"
+          },
+          "modelProbability": 0.58,
+          "analystProbability": 0.59,
+          "analysis": "Bologna zadnjih pet: 27.11 Venezia 0:0 G,22.11 Udinese 1:1 D,7.11 Parma 2:1 G,31.10 Monza 2:1 D,28.10 Milan 4:2 G; 3W2D 9:5 3+3/5 GG4/5. Roma: 29.11 Monza 4:0 D,25.11 PSG 2:2 G,21.11 Parma 5:1 G,7.11 Sassuolo 3:0 D,3.11 Man United 2:3 G; 3W1D1L 16:6, 3+5/5 GG3/5. Bologna domaćih pet 1W3D1L, prosjek 1.4:1.6; Roma pet ligaških gostovanja 3W2D 3:1.2, sedam pobjeda u devet gostovanja prema preview. Odmor 7/5 dana. H2H zadnji ligaški Bologna 0:2 Roma 25.4.2026; neusklađene starije rezultate ne koristim. Bologna Holm,Enem,El Azzouzi,De Silvestri,Happonen prijavljeni odsutni, Miranda povratak. Roma službeni spisak 3.12 uključuje Malena i Konea, ranije upitni, nije garancija starta; Rensch i Pellegrini nisu u spisku. Sudija Marcenaro, prethodni uzorak 10 mečeva/4 žuta prosječno; bez kauzalne korekcije. 1: Bologna niz protiv slabijeg domaćeg učinka; X: Bologna otporna protiv Roma napadačke forme; 2: 16 golova, ligaški niz, gostujuća forma, kontra Bologna šest ligaških bez poraza; 3+: Roma 5/5 kontra Bologna zadnja dva ispod; GG: Bologna 4/5 kontra Roma čiste mreže. FairXG 58% za 2, subjektivno 59%, 1.82 prag 54.95%.",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://en.legaseriea.it/serie-a/news/roma-head-to-bologna-aiming-to-go-top",
+            "https://pitchlabstats.com/match/2026-12-04-bologna-roma",
+            "https://football-fixtures.co.uk/match/bologna-vs-as-roma-2026-12-04",
+            "https://www.sportsmole.co.uk/football/bologna/preview/bologna-vs-roma-prediction-team-news-lineups_610339.html",
+            "https://www.statstobucks.com/match/bologna-vs-roma-2026-12-04",
+            "https://www.repubblica.it/en/sport/football/2026/12/04/news/bologna_v_roma_where_to_watch_it_live_on_tv_and_via_streaming_probable_line-ups-425770543/",
+            "https://www.asroma.com/en/news/76326/the-giallorossi-squad-for-bologna-v-roma",
+            "https://www.oddsderby.com/odds/match/bologna-vs-roma-2026-12-04"
+          ],
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 0,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874984",
+            "homeId": "107",
+            "awayId": "104"
+          },
+          "clock": "90'+5'",
+          "endedAt": "2026-12-04T22:58:00+01:00",
+          "endedAtBasis": "first-confirmed-observation",
+          "updatedAt": "2026-12-06T21:38:30.978Z",
+          "resultSource": "https://www.bolognafc.it/bologna-roma-1-0/"
+        }
+      ],
+      "settledAt": "2026-12-04T21:58:00.000Z",
+      "history": [
+        {
+          "at": "2026-12-06T13:51:54.625Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -606.42,
+          "reason": "Verified historical full-time result",
+          "source": "https://www.bolognafc.it/bologna-roma-1-0/",
+          "settlementDate": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-golovi",
+      "date": "2026-12-04",
+      "name": "Golovi",
+      "publishedAt": "2026-12-04T14:36:20+01:00",
+      "bankBasis": 9329.62,
+      "stake": 326.54,
+      "analysisBasis": "Nepotpuna pokrivenost: 4/8 utakmica. Svih osam pregledano, četiri zadovoljavaju ključne kriterije; rezervni režim 14–15h. FairXG i odvojena subjektivna, nekalibrisana procjena. Kvote iz javnih agregatora imenovanih kladionica; nisu direktni feed. Samo virtuelna simulacija.",
+      "legs": [
+        {
+          "home": "Telstar",
+          "away": "Groningen",
+          "league": "Eredivisie",
+          "kickoff": "2026-12-04T20:00:00+01:00",
+          "tip": "3+",
+          "odds": 1.57,
+          "bookmaker": "Betano",
+          "oddsSource": "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football",
+            "probabilities": {
+              "1": 0.31,
+              "2": 0.44,
+              "X": 0.25,
+              "3+": 0.63,
+              "GG": 0.65
+            },
+            "fairOdds": {
+              "1": 3.21,
+              "2": 2.26,
+              "X": 4.07,
+              "3+": null,
+              "GG": 1.54
+            },
+            "xg": 3.3,
+            "checkedAt": "2026-12-04T09:56:12+01:00"
+          },
+          "modelProbability": 0.63,
+          "analystProbability": 0.66,
+          "analysis": "Posljednjih pet svih takmičenja, rezultat iz perspektive ekipe: Telstar 28.11 Excelsior 0:1 G, 21.11 Zwolle 1:3 D, 7.11 Fortuna 2:2 G, 1.11 Utrecht 4:2 D, 27.10 Almere 0:2 D (kup); 1W1D3L 7:10, 3+ 3/5, GG 3/5. Groningen 27.11 Willem II 1:1 D, 21.11 Heerenveen 1:3 D, 8.11 AZ 3:4 G, 1.11 Sparta 2:3 D, 29.10 Emmen 0:2 D (kup); 0W1D4L 7:13, 3+ 3/5, GG 4/5. Telstar sedam domaćih 1W2D4L 13:20, 3+ 7/7, GG 6/7; Groningen šest gostujućih 2W2D2L 16:14, 3+ 5/6, GG 6/6. xG/xGA 1.91/1.76 i 1.41/2.52 za domaći/gostujući uzorak. Odmor 6/7 dana. H2H zadnjih pet 0:2,0:2,1:1,0:2,0:3 (stariji uzorak uključuje 2008); kontra za golove. FotMob Groningen Janse,Jeng,Hernes povrijeđeni, Telstar bez navedenih; Seedorf ranije nepotvrđen, ne računati kao siguran izostanak. Nagtegaal prema FotMob, statistika u prethodnom zapisu; nema opravdane korekcije. 1: domaća gol-produkcija protiv 4/7 poraza; X: obje slabe protiv otvorenih odbrana; 2: H2H protiv niza bez pobjede; 3+: 12/13 ukupno domaćih/gostujućih uzoraka preko granice protiv četiri H2H ispod i dvije kup utakmice 0:2; GG: 12/13 uzoraka protiv Telstar slabog učinka u H2H. FairXG 63% 3+, subjektivno 66%, kvota 1.57 (63.7% prag).",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football",
+            "https://oddsbook.com/football/netherlands/eredivisie/telstar-vs-groningen/1552250/?tab=odds",
+            "https://tactix.football/eredivisie/telstar-vs-groningen-2026-12-04",
+            "https://forepitch.com/football/match/telstar-fc-groningen-2026-12-04/",
+            "https://statedge.pl/en/mecze/21115?tab=kursy",
+            "https://soccerstats.ie/match/telstar-groningen-2026-12-04/",
+            "https://match.bookieverdict.com/eredivisie/telstar-vs-groningen-prediction-04-12-2026-1552250",
+            "https://www.oddalerts.com/livescores/fc-groningen-vs-telstar/6590-3994",
+            "https://www.singlebet.net/odds/telstar-vs-groningen-2026-12-04-3861804/"
+          ],
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 1,
+          "espn": {
+            "league": "ned.1",
+            "eventId": "401875522",
+            "homeId": "3735",
+            "awayId": "145"
+          },
+          "clock": "90'+5'",
+          "endedAt": "2026-12-04T23:59:59+01:00",
+          "endedAtBasis": "first-confirmed-observation",
+          "updatedAt": "2026-12-06T21:38:30.978Z",
+          "resultSource": "https://datencenter.dfb.de/en/data-center/eredivisie/2026-2027/15-matchday/2422529"
+        },
+        {
+          "home": "Sporting CP",
+          "away": "Maritimo",
+          "league": "Primeira Liga",
+          "kickoff": "2026-12-04T21:15:00+01:00",
+          "tip": "3+",
+          "odds": 1.55,
+          "bookmaker": "Betano",
+          "oddsSource": "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo",
+          "oddsVerifiedAt": "2026-12-04T14:33:00+01:00",
+          "fairxgSource": "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+          "fairxg": {
+            "source": "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+            "probabilities": {
+              "1": 0.86,
+              "2": 0.04,
+              "X": 0.09,
+              "3+": 0.64,
+              "GG": 0.5
+            },
+            "fairOdds": {
+              "1": 1.16,
+              "2": 22.52,
+              "X": 10.68,
+              "3+": null,
+              "GG": 2.02
+            },
+            "xg": 3.3,
+            "checkedAt": "2026-12-04T14:28:18+01:00"
+          },
+          "modelProbability": 0.64,
+          "analystProbability": 0.65,
+          "analysis": "Sporting posljednjih pet svih takmičenja: 29.11 Porto 0:2 G,25.11 Man United 2:2 D,21.11 UD Serra 4:0 D (kup, izostavljen iz TipsterArea liste),7.11 Moreirense 1:0 D,3.11 Shakhtar 1:0 G; 3W1D1L 8:4, 3+2/5 GG1/5. Maritimo 27.11 Nacional 1:2 D,21.11 Chaves 0:0 D (90 min kup),1.11 Santa Clara 0:2 D,27.10 Sporting 1:2 G (kup),23.10 Vitoria 0:5 G; 0W1D4L 2:11, 3+3/5 GG2/5. Domaćih pet po TipsterArea 2W1D2L, gostujućih pet Maritimo 1D4L; MatchHints prosjeci 1.8:1 i 1:2.4 (različit uzorak). Odmor 5/7 dana. H2H 27.10.26 2:1,13.5.23 2:1,8.1.23 0:1,13.12.22 5:0,26.2.22 1:1 iz perspektive Sportinga. Sporting Ioannidis prijavljen odsutan, Nuno Santos povratak treningu; Maritimo Correia i Guzzo suspendovani, Yellu upitan. Novi trener Fonseca, rizik promjene stila. Luis Godinho prijavljen, statistika 59 mečeva 4.47 žutih, 0.12 crvenih, 26.4 faulova, 0.20 penala, bez korekcije. 1: kvalitet protiv preniske kvote; X: promjena trenera protiv loše forme gosta; 2: moguće iznenađenje protiv 4 poraza; 3+: Maritimo 11 primljenih u pet, suspenzije, posljednji H2H 2:1, kontra Sporting samo 2/5 preko; GG: prethodni H2H kontra slaba realizacija gosta. FairXG 64% za 3+, subjektivno 65%, kvota 1.55 prag 64.52%.",
+          "analysisSources": [
+            "https://www.livescore.mobi/football/2026-12-04/?tz=1",
+            "https://fairxg.com/sport/football/match/sp-lisbon-vs-maritimo",
+            "https://matchhints.com/match/sporting-cp-vs-maritimo-prediction-2026-12-04.html",
+            "https://www.sportsmole.co.uk/football/sporting-lisbon/preview/sporting-lisbon-vs-maritimo-prediction-team-news-lineups_610338.html",
+            "https://compactstats.com/match/2026-12-04/sporting-cp-v-maritimo/",
+            "https://mygoal90.com/en/analysis/2026-12-04",
+            "https://tipsterarea.com/match/sporting-cp-maritimo-primeira-liga-portugal-958316",
+            "https://sporting.pt/noticias/paulo-fonseca-a-ambicao-de-vencer-cada-jogo-nao-diminui",
+            "https://oddsfilter.com/event/1001575562-sporting-cp-maritimo"
+          ],
+          "status": "final",
+          "homeScore": 3,
+          "awayScore": 2,
+          "espn": {
+            "league": "por.1",
+            "eventId": "401885376",
+            "homeId": "2250",
+            "awayId": "552"
+          },
+          "mappedAt": "2026-12-04T13:37:09.257Z",
+          "clock": "90'+6'",
+          "updatedAt": "2026-12-06T21:38:30.978Z",
+          "endedAt": "2026-12-04T22:18:27.600Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "settledAt": "2026-12-04T22:59:59.000Z",
+      "history": [
+        {
+          "at": "2026-12-06T13:51:54.625Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -326.54,
+          "reason": "Verified historical full-time result",
+          "source": "https://datencenter.dfb.de/en/data-center/eredivisie/2026-2027/15-matchday/2422529",
+          "settlementDate": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-fixevi",
+      "date": "2026-12-06",
+      "name": "Fixevi",
+      "publishedAt": "2026-12-06T14:10:54.068Z",
+      "bankBasis": 9086.38,
+      "stake": 590.62,
+      "legs": [
+        {
+          "home": "Elversberg",
+          "away": "Stuttgart",
+          "league": "Bundesliga",
+          "kickoff": "2026-12-06T17:30:00+01:00",
+          "tip": "2",
+          "odds": 1.95,
+          "bookmaker": "bet-at-home",
+          "oddsSource": "https://www.oddsmeter.com/soccer/germany/bundesliga/sv-07-elversberg-vs-vfb-stuttgart/",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.vfb.de/en/vfb/latest/news/professionals/2627/pressekonferenz-vor-sv-elversberg-gegen-vfb-stuttgart/?data=&mobile="
+          ],
+          "analystProbability": 0.54,
+          "fairXgProbability": 0.53,
+          "analysis": "Elversberg ima četiri poraza u pet i slabiji učinak u šansama. Chabot i Spalt nedostaju, Jeltsch je upitan, pa pobjedu gosta dajem 54%. Sudija Max Burda.",
+          "status": "final",
+          "homeScore": 5,
+          "awayScore": 2,
+          "espn": {
+            "league": "ger.1",
+            "eventId": "401884710",
+            "homeId": "10388",
+            "awayId": "134"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z",
+          "clock": "90'+4'",
+          "updatedAt": "2026-12-08T12:24:55.473Z",
+          "endedAt": "2026-12-06T18:26:58.809Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Juventus",
+          "away": "Udinese",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T18:00:00+01:00",
+          "tip": "1",
+          "odds": 1.51,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://oddseek.com/football/juventus-vs-udinese-13683243",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.juventus.com/en/news/articles/squad-list-juventus-udinese-06-12-26",
+            "https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94012&lang=ita"
+          ],
+          "analystProbability": 0.67,
+          "fairXgProbability": 0.69,
+          "analysis": "Juventus ima tri pobjede u pet, a Udinese dopušta 2,06 xG po utakmici u dostupnom uzorku. Yıldız izostaje, pa spuštam procjenu domaće pobjede na 67%; cijena traži 66,2%. Sudija Rosario Abisso.",
+          "status": "final",
+          "homeScore": 4,
+          "awayScore": 0,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401875006",
+            "homeId": "111",
+            "awayId": "118"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z",
+          "clock": "90'+1'",
+          "updatedAt": "2026-12-08T12:24:55.473Z",
+          "endedAt": "2026-12-06T18:48:43.254Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "publicationReview": {
+        "mode": "manual",
+        "dailyCutoffException": true,
+        "approvedAt": "2026-12-06T14:10:54.068Z",
+        "sourceTestCommit": "2654d05ce27827c8340a90d54a9ebfa0b39fedf9"
+      },
+      "settledAt": "2026-12-06T18:26:58.809Z",
+      "history": [
+        {
+          "at": "2026-12-06T18:26:58.809Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -590.62
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-golovi",
+      "date": "2026-12-06",
+      "name": "Golovi",
+      "publishedAt": "2026-12-06T14:10:54.068Z",
+      "bankBasis": 9086.38,
+      "stake": 318.02,
+      "legs": [
+        {
+          "home": "Juventus",
+          "away": "Udinese",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T18:00:00+01:00",
+          "tip": "3+",
+          "odds": 1.8,
+          "bookmaker": "bet365",
+          "oddsSource": "https://www.singlebet.net/odds/juventus-vs-udinese-2026-12-06-3860175/",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.juventus.com/en/news/articles/squad-list-juventus-udinese-06-12-26",
+            "https://www.udinese.it/Apps/WebObjects/Udinese.woa/wa/viewSection?id=94012&lang=ita"
+          ],
+          "analystProbability": 0.56,
+          "fairXgProbability": 0.55,
+          "analysis": "Pet posljednjih utakmica Juventusa i četiri od pet u domaćem uzorku prešli su granicu. Izostanak Yıldıza smanjuje očekivanje golova; moja procjena 56%, uz rizik da Udinese ostane bez gola. Sudija Rosario Abisso.",
+          "status": "final",
+          "homeScore": 4,
+          "awayScore": 0,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401875006",
+            "homeId": "111",
+            "awayId": "118"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z",
+          "clock": "90'+1'",
+          "updatedAt": "2026-12-08T12:24:55.473Z",
+          "endedAt": "2026-12-06T18:48:43.254Z",
+          "endedAtBasis": "first-confirmed-observation"
+        },
+        {
+          "home": "Milan",
+          "away": "Parma",
+          "league": "Serie A",
+          "kickoff": "2026-12-06T20:45:00+01:00",
+          "tip": "3+",
+          "odds": 1.64,
+          "bookmaker": "1xBet",
+          "oddsSource": "https://oddseek.com/football/ac-milan-vs-parma-13683201",
+          "oddsVerifiedAt": "2026-12-06T14:03:27.248Z",
+          "sources": [
+            "https://www.acmilan.com/en/news/articles/serie-a/2026-12-06/ac-milan-vs-parma-match-preview",
+            "https://www.parmacalcio1913.com/news/serie-a-enilive-i-convocati-per-milan-parma/",
+            "https://statcaddie.co.uk/matches/milan-vs-parma-06-dec-2026"
+          ],
+          "analystProbability": 0.63,
+          "fairXgProbability": 0.56,
+          "analysis": "Tri gola ili više u 10 od 12 relevantnih utakmica Milan kod kuće i Parma u gostima. Milan može prelomiti meč, ali posljednjih 10 Parma je stvarala manje od 1 xG po nastupu; rizik rezultata 2:0. Sudija Daniele Chiffi.",
+          "status": "final",
+          "homeScore": 1,
+          "awayScore": 0,
+          "espn": {
+            "league": "ita.1",
+            "eventId": "401874995",
+            "homeId": "103",
+            "awayId": "115"
+          },
+          "verificationBasis": "Named bookmaker quotation observed on odds comparison page before publication",
+          "mappedAt": "2026-12-06T14:10:54.068Z",
+          "clock": "90'+6'",
+          "updatedAt": "2026-12-08T12:24:55.473Z",
+          "endedAt": "2026-12-06T21:39:32.910Z",
+          "endedAtBasis": "first-confirmed-observation"
+        }
+      ],
+      "publicationReview": {
+        "mode": "manual",
+        "dailyCutoffException": true,
+        "approvedAt": "2026-12-06T14:10:54.068Z",
+        "sourceTestCommit": "2654d05ce27827c8340a90d54a9ebfa0b39fedf9"
+      },
+      "settledAt": "2026-12-06T21:39:32.910Z",
+      "history": [
+        {
+          "at": "2026-12-06T21:39:32.910Z",
+          "previous": "pending",
+          "current": "lost",
+          "oldProfit": null,
+          "newProfit": -318.02
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-fixevi",
+      "date": "2026-12-10",
+      "name": "Fixevi",
+      "publishedAt": "2026-12-10T10:16:10.000Z",
+      "bankBasis": 8177.74,
+      "stake": 531.55,
+      "legs": [
+        {
+          "fixtureId": "2026-12-10-st-truiden-ajax",
+          "home": "St.Truiden",
+          "away": "Ajax",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "tip": "3+",
+          "odds": 1.546,
+          "bookmaker": "Pinnacle",
+          "oddsSource": "https://www.pinnacle.com/en/soccer/uefa-conference-league/sint-truidense-vs-ajax/1641197387/#all",
+          "oddsVerifiedAt": "2026-12-10T11:14:16+01:00",
+          "modelProbability": 0.62,
+          "modelProvider": "Winning Arena",
+          "modelSource": "https://www.winningarena.com/match/1636470-st-truiden-vs-ajax",
+          "modelCheckedAt": "2026-12-10T10:09:08+00:00",
+          "analystProbability": 0.62,
+          "uncertainty": "Viša: odbrambeni učinak u Evropi razlikuje se od ukupne forme.",
+          "analysis": "St.Truiden: 2026-12-05 Charleroi (G) 1–2, 2026-11-29 Genk (D) 3–3, 2026-11-26 Hajduk Split (G) 2–0, 2026-11-21 Charleroi (G) 2–2, 2026-11-08 Zulte Waregem (D) 4–1. Potvrđeni izostanci: Nelson Ishiwatari. Izvor navodi: Nelson Ishiwatari (suspension) Ajax: 2026-12-06 FC Utrecht (D) 4–0, 2026-12-03 FC Den Bosch (D) 5–2, 2026-11-29 Feyenoord (G) 1–1, 2026-11-26 Thun (D) 4–0, 2026-11-22 ADO Den Haag (D) 3–0. Potvrđeni izostanci: Jorthy Mokio, Marc ter Stegen, Owen Wijndal, Kasper Dolberg, Marcos Leonardo. Izvor navodi: Jorthy Mokio (injury), Marc ter Stegen (injury), Owen Wijndal (injury), Kasper Dolberg (injury), Marcos Leonardo (injury) Obje ekipe daju mnogo golova, uz 4/5 nedavnih 3+ kod obje. Sint-Truiden je u tri od četiri evropske utakmice sačuvao mrežu i Ajax ima napadačke izostanke. Zato sam snizio procjenu sa 65% na 62% i zadržao tip uz viši rizik u kombinaciji s Milanom. Nepotpuna pokrivenost: 33/37 utakmica.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null,
+          "updatedAt": "2026-12-10T10:16:10.000Z",
+          "publicationReview": {
+            "status": "scheduled",
+            "source": "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm",
+            "checkedAt": "2026-12-10T10:16:04+00:00",
+            "lineupsSources": [
+              "https://www.sportsmole.co.uk/football/sint-truiden/europa-conference-league/preview/sint-truiden-vs-ajax-prediction-team-news-lineups_610799.html",
+              "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm"
+            ],
+            "absencesSources": [
+              "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm",
+              "https://www.sportsmole.co.uk/football/sint-truiden/europa-conference-league/preview/sint-truiden-vs-ajax-prediction-team-news-lineups_610799.html"
+            ],
+            "home": "St.Truiden",
+            "away": "Ajax",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-10T20:00:00+00:00"
+          }
+        },
+        {
+          "fixtureId": "2026-12-10-ac-milan-sunderland",
+          "home": "AC Milan",
+          "away": "Sunderland",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "tip": "1",
+          "odds": 1.9,
+          "bookmaker": "Pinnacle",
+          "oddsSource": "https://www.pinnacle.com/en/soccer/uefa-europa-league/ac-milan-vs-sunderland/1641197410/#all",
+          "oddsVerifiedAt": "2026-12-10T11:14:15+01:00",
+          "modelProbability": 0.54,
+          "modelProvider": "Winning Arena",
+          "modelSource": "https://www.winningarena.com/match/1636209-ac-milan-vs-sunderland",
+          "modelCheckedAt": "2026-12-10T10:09:14+00:00",
+          "analystProbability": 0.61,
+          "uncertainty": "Srednja: sastavi su projektovani.",
+          "analysis": "AC Milan: 2026-12-06 Parma (D) 1–0, 2026-11-30 Cagliari (G) 1–0, 2026-11-26 Olympiacos Piraeus (G) 4–2, 2026-11-22 Frosinone (D) 5–1, 2026-11-08 Genoa (G) 2–1. Potvrđeni izostanci: Nirash Perera, Adrien Rabiot, Mario Gila, Pietro Terracciano, Matteo Gabbia, Alexis Saelemaekers, Ruben Loftus-Cheek, Samuel Chukwueze. Izvor navodi: Nirash Perera (suspension), Adrien Rabiot (injury), Mario Gila (injury), Pietro Terracciano (injury), Matteo Gabbia (injury), Alexis Saelemaekers (injury), Ruben Loftus-Cheek (injury), Samuel Chukwueze (injury) Sunderland: 2026-12-06 Newcastle (G) 1–0, 2026-12-02 Liverpool (G) 1–2, 2026-11-29 Tottenham (D) 0–2, 2026-11-26 Jagiellonia Bialystok (D) 1–1, 2026-11-21 Aston Villa (G) 0–0. Potvrđeni izostanci: Brian Brobbey, Habib Diarra, Daniel Ballard, Omar Alderete, Thomas Meunier, Enzo Le Fée, Granit Xhaka, Romaine Mundle. Izvor navodi: Brian Brobbey (injury), Habib Diarra (injury), Daniel Ballard (injury), Omar Alderete (injury), Thomas Meunier (suspension), Enzo Le Fée (injury), Granit Xhaka (injury), Romaine Mundle (injury) Milan ima pet pobjeda u posljednjih pet, Sunderland tri gola u pet i jednu pobjedu na četiri dostupna gostovanja. Rabiot i drugi nedostaju Milanu, uz rizik tijesnog meča. Procjena spuštena sa 64% na 61%. Nepotpuna pokrivenost: 33/37 utakmica.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null,
+          "updatedAt": "2026-12-10T10:16:10.000Z",
+          "publicationReview": {
+            "status": "scheduled",
+            "source": "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte",
+            "checkedAt": "2026-12-10T10:16:05+00:00",
+            "lineupsSources": [
+              "https://www.sportsmole.co.uk/football/ac-milan/europa-league/preview/ac-milan-vs-sunderland-prediction-team-news-lineups_610728.html",
+              "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte"
+            ],
+            "absencesSources": [
+              "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte",
+              "https://www.sportsmole.co.uk/football/ac-milan/europa-league/preview/ac-milan-vs-sunderland-prediction-team-news-lineups_610728.html"
+            ],
+            "home": "AC Milan",
+            "away": "Sunderland",
+            "league": "UEFA Europa League",
+            "kickoff": "2026-12-10T20:00:00+00:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-golovi",
+      "date": "2026-12-10",
+      "name": "Golovi",
+      "publishedAt": "2026-12-10T10:16:10.000Z",
+      "bankBasis": 8177.74,
+      "stake": 286.22,
+      "legs": [
+        {
+          "fixtureId": "2026-12-10-jagiellonia-bialystok-crystal-palace",
+          "home": "Jagiellonia Bialystok",
+          "away": "Crystal Palace",
+          "league": "UEFA Europa League",
+          "kickoff": "2026-12-10T17:45:00+00:00",
+          "tip": "3+",
+          "odds": 1.657,
+          "bookmaker": "Pinnacle",
+          "oddsSource": "https://www.pinnacle.com/en/soccer/uefa-europa-league/jagiellonia-bialystok-vs-crystal-palace/1641211094/#all",
+          "oddsVerifiedAt": "2026-12-10T11:14:16+01:00",
+          "modelProbability": 0.6,
+          "modelProvider": "Winning Arena",
+          "modelSource": "https://www.winningarena.com/match/1636271-jagiellonia-vs-crystal-palace",
+          "modelCheckedAt": "2026-12-10T10:10:06+00:00",
+          "analystProbability": 0.62,
+          "uncertainty": "Srednja: sastavi su projektovani.",
+          "analysis": "Jagiellonia Bialystok: 2026-12-06 Piast Gliwice (G) 1–0, 2026-12-03 Termalica N. (G) 3–0, 2026-11-29 Radomiak Radom (D) 2–1, 2026-11-26 Sunderland (G) 1–1, 2026-11-21 Cracovia Krakow (G) 1–3. Potvrđeni izostanci: Youssuf Sylla. Izvor navodi: Youssuf Sylla (injury) Crystal Palace: 2026-12-05 Aston Villa (G) 3–3, 2026-12-02 Chelsea (G) 1–2, 2026-11-29 Hull City (D) 2–3, 2026-11-26 Real Sociedad (D) 2–1, 2026-11-21 Coventry (G) 2–3. Potvrđeni izostanci: Tyrick Mitchell, Takehiro Tomiyasu, Chadi Riad, Ismaïla Sarr. Izvor navodi: Tyrick Mitchell (injury), Takehiro Tomiyasu (injury), Chadi Riad (injury), Ismaïla Sarr (injury) Pet utakmica Palacea zaredom s 3+ i Jagiellonia daje gol u svih svojih pet. Upitan Sylla i jedan domaći 3+ u tri dostupna meča ostavljaju srednji rizik. Nepotpuna pokrivenost: 33/37 utakmica.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null,
+          "updatedAt": "2026-12-10T10:16:10.000Z",
+          "publicationReview": {
+            "status": "scheduled",
+            "source": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la",
+            "checkedAt": "2026-12-10T10:16:04+00:00",
+            "lineupsSources": [
+              "https://www.sportsmole.co.uk/football/jagiellonia-bialystok/europa-league/preview/jagiellonia-vs-crystal-palace-prediction-team-news-lineups_610730.html",
+              "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la"
+            ],
+            "absencesSources": [
+              "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la",
+              "https://www.sportsmole.co.uk/football/jagiellonia-bialystok/europa-league/preview/jagiellonia-vs-crystal-palace-prediction-team-news-lineups_610730.html"
+            ],
+            "home": "Jagiellonia Bialystok",
+            "away": "Crystal Palace",
+            "league": "UEFA Europa League",
+            "kickoff": "2026-12-10T17:45:00+00:00"
+          }
+        },
+        {
+          "fixtureId": "2026-12-10-hearts-borac-banja-luka",
+          "home": "Hearts",
+          "away": "Borac Banja Luka",
+          "league": "UEFA Conference League",
+          "kickoff": "2026-12-10T20:00:00+00:00",
+          "tip": "3+",
+          "odds": 1.588,
+          "bookmaker": "Pinnacle",
+          "oddsSource": "https://www.pinnacle.com/en/soccer/uefa-conference-league/hearts-vs-borac-banja-luka/1641197409/#all",
+          "oddsVerifiedAt": "2026-12-10T11:14:16+01:00",
+          "modelProbability": 0.63,
+          "modelProvider": "Winning Arena",
+          "modelSource": "https://www.winningarena.com/match/1636422-heart-of-midlothian-vs-borac-banja-luka",
+          "modelCheckedAt": "2026-12-10T10:08:56+00:00",
+          "analystProbability": 0.68,
+          "uncertainty": "Srednja: sastavi su projektovani.",
+          "analysis": "Hearts: 2026-12-05 Saint Mirren (G) 5–0, 2026-12-02 Aberdeen (D) 4–1, 2026-11-29 Celtic (D) 3–1, 2026-11-26 Monaco (D) 2–3, 2026-11-21 Dundee FC (G) 8–0. Potvrđeni izostanci: Ageu, Malachi Fagan-Walcott, Stephen Kingsley, Calvin Miller, Harry Milne, Craig Halkett. Izvor navodi: Ageu (injury), Malachi Fagan-Walcott (injury), Stephen Kingsley (injury), Calvin Miller (injury), Harry Milne (injury), Craig Halkett (injury) Borac Banja Luka: 2026-12-06 Siroki Brijeg (D) 1–0, 2026-12-02 Zrinjski Mostar (G) 1–1, 2026-11-29 FK Sarajevo (D) 3–2, 2026-11-26 Atalanta (D) 2–3, 2026-11-21 Zeljeznicar Sarajevo (G) 4–0. Potvrđeni izostanci: Abel Pascual, Ante Roguljić. Izvor navodi: Abel Pascual (suspension), Ante Roguljić (injury) Hearts je prešao prag u svih posljednjih pet i treba bodove u Evropi. Kaboré i Braga su u golgeterskoj formi, a Borcu nedostaju suspendovani Abel Pascual i Sebastián Herrera. Borac može duže držati nizak ritam. Nepotpuna pokrivenost: 33/37 utakmica.",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "espn": null,
+          "updatedAt": "2026-12-10T10:16:10.000Z",
+          "publicationReview": {
+            "status": "scheduled",
+            "source": "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k",
+            "checkedAt": "2026-12-10T10:16:04+00:00",
+            "lineupsSources": [
+              "https://www.sportsmole.co.uk/football/hearts/europa-conference-league/preview/hearts-vs-borac-banja-luka-prediction-team-news-lineups_610760.html",
+              "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k"
+            ],
+            "absencesSources": [
+              "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k",
+              "https://www.sportsmole.co.uk/football/hearts/europa-conference-league/preview/hearts-vs-borac-banja-luka-prediction-team-news-lineups_610760.html"
+            ],
+            "home": "Hearts",
+            "away": "Borac Banja Luka",
+            "league": "UEFA Conference League",
+            "kickoff": "2026-12-10T20:00:00+00:00"
+          }
+        }
+      ]
+    }
+  ]
+}
