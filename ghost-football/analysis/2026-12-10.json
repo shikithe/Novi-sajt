@@ -1,0 +1,902 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "timezone": "Europe/Berlin",
+  "mode": "production",
+  "updatedAt": "2026-12-10T12:56:36+01:00",
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Bundesliga",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "La Liga",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Serie A",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Ligue 1",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Eredivisie",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Niké liga",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "Süper Lig",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "UEFA Champions League",
+      "status": "unavailable",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": null
+    },
+    {
+      "league": "UEFA Europa League",
+      "status": "covered",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": 18
+    },
+    {
+      "league": "UEFA Conference League",
+      "status": "covered",
+      "source": "https://www.livescores.com/football/2026-12-10/?tz=1",
+      "matchCount": 18
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "2026-12-10-az-alkmaar-sturm-graz",
+      "home": "AZ Alkmaar",
+      "away": "Sturm Graz",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-anderlecht-hoffenheim",
+      "home": "Anderlecht",
+      "away": "Hoffenheim",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-ararat-armenia-nec-nijmegen",
+      "home": "Ararat Armenia",
+      "away": "NEC Nijmegen",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-hapoel-beer-sheva-juventus",
+      "home": "Hapoel Beer Sheva",
+      "away": "Juventus",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-jagiellonia-bialystok-crystal-palace",
+      "home": "Jagiellonia Bialystok",
+      "away": "Crystal Palace",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-marseille-celta-vigo",
+      "home": "Marseille",
+      "away": "Celta Vigo",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-nk-celje-olympiacos",
+      "home": "NK Celje",
+      "away": "Olympiacos",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-omonia-nicosia-celtic",
+      "home": "Omonia Nicosia",
+      "away": "Celtic",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-rennes-dinamo-zagreb",
+      "home": "Rennes",
+      "away": "Dinamo Zagreb",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-ac-milan-sunderland",
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-afc-bournemouth-viktoria-plzen",
+      "home": "AFC Bournemouth",
+      "away": "Viktoria Plzen",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-bayer-leverkusen-besiktas",
+      "home": "Bayer Leverkusen",
+      "away": "Besiktas",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-benfica-ofi-crete",
+      "home": "Benfica",
+      "away": "OFI Crete",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-fc-salzburg-sparta-prague",
+      "home": "FC Salzburg",
+      "away": "Sparta Prague",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-lech-poznan-ferencvaros",
+      "home": "Lech Poznan",
+      "away": "Ferencvaros",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-levski-sofia-lillestroem",
+      "home": "Levski Sofia",
+      "away": "Lillestroem",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-lyon-union-st-gilloise",
+      "home": "Lyon",
+      "away": "Union St.Gilloise",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-real-sociedad-torreense",
+      "home": "Real Sociedad",
+      "away": "Torreense",
+      "league": "UEFA Europa League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-kairat-almaty-cs-universitatea-craiova",
+      "home": "Kairat Almaty",
+      "away": "CS Universitatea Craiova",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T16:30:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-brann-sc-braga",
+      "home": "Brann",
+      "away": "SC Braga",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-fc-copenhagen-lugano",
+      "home": "FC Copenhagen",
+      "away": "Lugano",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-fc-iberia-1999-fk-crvena-zvezda",
+      "home": "FC Iberia 1999",
+      "away": "FK Crvena Zvezda",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-freiburg-panathinaikos",
+      "home": "Freiburg",
+      "away": "Panathinaikos",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-getafe-inter-club-d-escaldes",
+      "home": "Getafe",
+      "away": "Inter Club d'Escaldes",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-kups-pfc-cska-sofia",
+      "home": "KuPS",
+      "away": "PFC CSKA Sofia",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-lincoln-red-imps-fc-fc-midtjylland",
+      "home": "Lincoln Red Imps FC",
+      "away": "FC Midtjylland",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-riga-fc-atalanta",
+      "home": "Riga FC",
+      "away": "Atalanta",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-trabzonspor-jablonec",
+      "home": "Trabzonspor",
+      "away": "Jablonec",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T18:45:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-agf-fc-twente",
+      "home": "AGF",
+      "away": "FC Twente",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-brighton-as-monaco",
+      "home": "Brighton",
+      "away": "AS Monaco",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-hajduk-split-fc-nordsjaelland",
+      "home": "Hajduk Split",
+      "away": "FC Nordsjaelland",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-hearts-borac-banja-luka",
+      "home": "Hearts",
+      "away": "Borac Banja Luka",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-kf-egnatia-fk-kauno-zalgiris",
+      "home": "KF Egnatia",
+      "away": "FK Kauno Zalgiris",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-mjaellby-pafos-fc",
+      "home": "Mjaellby",
+      "away": "Pafos FC",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-st-truiden-ajax",
+      "home": "St.Truiden",
+      "away": "Ajax",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    },
+    {
+      "id": "2026-12-10-thun-gent",
+      "home": "Thun",
+      "away": "Gent",
+      "league": "UEFA Conference League",
+      "kickoff": "2026-12-10T21:00:00+01:00",
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "probabilities": null,
+        "fairOdds": null,
+        "xg": null
+      },
+      "status": "pending",
+      "attempts": 0,
+      "analysis": null,
+      "missing": [
+        "FairXG competition not listed"
+      ],
+      "sources": [
+        "https://www.livescores.com/football/2026-12-10/?tz=1"
+      ]
+    }
+  ],
+  "publication": {
+    "status": "pending"
+  }
+}
