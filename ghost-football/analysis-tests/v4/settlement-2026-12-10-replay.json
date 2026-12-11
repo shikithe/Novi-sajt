@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-10",
+  "mode": "test",
+  "ledger": "2026-12-10-data.json",
+  "ledgerBlobSha": "468954c993cfef0f7a86d37f5fe7def2c22bebce",
+  "purpose": "Isolated replay of official final scores and comparison with current live support.",
+  "testScope": {
+    "scoresUseOfficialResults": true,
+    "endedAtBasis": "first-confirmed-observation",
+    "originalLedgersModified": false
+  },
+  "evidence": [
+    {
+      "fixtureId": "2026-12-10-st-truiden-ajax",
+      "ticketId": "2026-12-10-fixevi",
+      "league": "uefa.europa.conf",
+      "checkedAt": "2026-12-11T10:04:02+00:00",
+      "officialSource": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-the-league-phase-fixtures/",
+      "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210&limit=100",
+      "officialScore": [
+        2,
+        0
+      ],
+      "event": {
+        "id": "401915630",
+        "competitions": [
+          {
+            "date": "2026-12-10T20:00Z",
+            "status": {
+              "clock": 5400.0,
+              "displayClock": "90'+5'",
+              "period": 2,
+              "type": {
+                "id": "28",
+                "name": "STATUS_FULL_TIME",
+                "state": "post",
+                "completed": true,
+                "description": "Full Time",
+                "detail": "FT",
+                "shortDetail": "FT"
+              }
+            },
+            "competitors": [
+              {
+                "homeAway": "home",
+                "team": {
+                  "id": "936",
+                  "displayName": "Sint-Truidense",
+                  "shortDisplayName": "Sint-Truidense",
+                  "name": "Sint-Truidense",
+                  "location": "Sint-Truidense"
+                },
+                "score": "2"
+              },
+              {
+                "homeAway": "away",
+                "team": {
+                  "id": "139",
+                  "displayName": "Ajax Amsterdam",
+                  "shortDisplayName": "Ajax",
+                  "name": "Ajax Amsterdam",
+                  "location": "Ajax Amsterdam"
+                },
+                "score": "0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fixtureId": "2026-12-10-ac-milan-sunderland",
+      "ticketId": "2026-12-10-fixevi",
+      "league": "uefa.europa",
+      "checkedAt": "2026-12-11T10:04:02+00:00",
+      "officialSource": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-uefa-europa-league-all-the-league-phase-fixtures-and-results/",
+      "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=100",
+      "officialScore": [
+        3,
+        0
+      ],
+      "event": {
+        "id": "401915493",
+        "competitions": [
+          {
+            "date": "2026-12-10T20:00Z",
+            "status": {
+              "clock": 5400.0,
+              "displayClock": "90'+3'",
+              "period": 2,
+              "type": {
+                "id": "28",
+                "name": "STATUS_FULL_TIME",
+                "state": "post",
+                "completed": true,
+                "description": "Full Time",
+                "detail": "FT",
+                "shortDetail": "FT"
+              }
+            },
+            "competitors": [
+              {
+                "homeAway": "home",
+                "team": {
+                  "id": "103",
+                  "displayName": "AC Milan",
+                  "shortDisplayName": "Milan",
+                  "name": "AC Milan",
+                  "location": "AC Milan"
+                },
+                "score": "3"
+              },
+              {
+                "homeAway": "away",
+                "team": {
+                  "id": "366",
+                  "displayName": "Sunderland",
+                  "shortDisplayName": "Sunderland",
+                  "name": "Sunderland",
+                  "location": "Sunderland"
+                },
+                "score": "0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fixtureId": "2026-12-10-jagiellonia-bialystok-crystal-palace",
+      "ticketId": "2026-12-10-golovi",
+      "league": "uefa.europa",
+      "checkedAt": "2026-12-11T10:04:02+00:00",
+      "officialSource": "https://www.uefa.com/uefaeuropaleague/news/02a8-2174cafa5bb6-82bbc20c9b92-1000--2026-27-uefa-europa-league-all-the-league-phase-fixtures-and-results/",
+      "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=20261210&limit=100",
+      "officialScore": [
+        2,
+        2
+      ],
+      "event": {
+        "id": "401915496",
+        "competitions": [
+          {
+            "date": "2026-12-10T17:45Z",
+            "status": {
+              "clock": 5400.0,
+              "displayClock": "90'+4'",
+              "period": 2,
+              "type": {
+                "id": "28",
+                "name": "STATUS_FULL_TIME",
+                "state": "post",
+                "completed": true,
+                "description": "Full Time",
+                "detail": "FT",
+                "shortDetail": "FT"
+              }
+            },
+            "competitors": [
+              {
+                "homeAway": "home",
+                "team": {
+                  "id": "11505",
+                  "displayName": "Jagiellonia Bialystok",
+                  "shortDisplayName": "Jagiellonia ",
+                  "name": "Jagiellonia Bialystok",
+                  "location": "Jagiellonia Bialystok"
+                },
+                "score": "2"
+              },
+              {
+                "homeAway": "away",
+                "team": {
+                  "id": "384",
+                  "displayName": "Crystal Palace",
+                  "shortDisplayName": "C Palace",
+                  "name": "Crystal Palace",
+                  "location": "Crystal Palace"
+                },
+                "score": "2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fixtureId": "2026-12-10-hearts-borac-banja-luka",
+      "ticketId": "2026-12-10-golovi",
+      "league": "uefa.europa.conf",
+      "checkedAt": "2026-12-11T10:04:02+00:00",
+      "officialSource": "https://www.uefa.com/uefaconferenceleague/news/02a8-2174cb200f25-b94693ddff4e-1000--2026-27-conference-league-all-the-league-phase-fixtures/",
+      "scoreboard": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=20261210&limit=100",
+      "officialScore": [
+        1,
+        0
+      ],
+      "event": {
+        "id": "401915793",
+        "competitions": [
+          {
+            "date": "2026-12-10T20:00Z",
+            "status": {
+              "clock": 5400.0,
+              "displayClock": "90'+5'",
+              "period": 2,
+              "type": {
+                "id": "28",
+                "name": "STATUS_FULL_TIME",
+                "state": "post",
+                "completed": true,
+                "description": "Full Time",
+                "detail": "FT",
+                "shortDetail": "FT"
+              }
+            },
+            "competitors": [
+              {
+                "homeAway": "home",
+                "team": {
+                  "id": "262",
+                  "displayName": "Heart of Midlothian",
+                  "shortDisplayName": "Hearts",
+                  "name": "Heart of Midlothian",
+                  "location": "Heart of Midlothian"
+                },
+                "score": "1"
+              },
+              {
+                "homeAway": "away",
+                "team": {
+                  "id": "20710",
+                  "displayName": "Borac Banja Luka",
+                  "shortDisplayName": "Borac",
+                  "name": "Borac Banja Luka",
+                  "location": "Borac Banja Luka"
+                },
+                "score": "0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "liveSupportGaps": {
+    "UEFA Europa League": "The current league allowlist rejects a verified ESPN source.",
+    "UEFA Conference League": "The current league allowlist rejects a verified ESPN source. The exact-name mapper also rejects the Sint-Truiden and Ajax alias pair.",
+    "Süper Lig": "The current league allowlist rejects the verified ESPN source for the scheduled Çorum and Amed match."
+  },
+  "turkeyProbe": {
+    "checkedAt": "2026-12-11T10:04:02+00:00",
+    "source": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=20261211&limit=100",
+    "kickoff": "2026-12-11T17:00Z",
+    "eventId": "401888364",
+    "status": "STATUS_SCHEDULED",
+    "teams": [
+      {
+        "id": "132334",
+        "displayName": "Çorum FK"
+      },
+      {
+        "id": "132335",
+        "displayName": "Amed SFK"
+      }
+    ]
+  }
+}
