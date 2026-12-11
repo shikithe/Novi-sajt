@@ -1,0 +1,602 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Europe/Berlin",
+  "mode": "test",
+  "version": 4,
+  "updatedAt": "2026-12-11T10:01:53+00:00",
+  "fixtures": [
+    {
+      "league": "Süper Lig",
+      "home": "Corum FK",
+      "away": "Amed Sportif",
+      "kickoff": "2026-12-11T17:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/turkey/super-lig/corum-fk-vs-amed-sportif/1821090/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-corum-fk-amed-sportif",
+      "tipUrl": "https://tipsterarea.com/match/corum-amed-sfk-super-lig-turkiye-959414",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ]
+    },
+    {
+      "league": "Ekstraklasa",
+      "home": "Wisla Plock",
+      "away": "Rakow Czestochowa",
+      "kickoff": "2026-12-11T17:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/poland/ekstraklasa/wisla-plock-vs-rakow-czestochowa/1795420/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-wisla-plock-rakow-czestochowa",
+      "tipUrl": "https://tipsterarea.com/match/wisla-plock-rakow-czestochowa-ekstraklasa-poland-959442",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ]
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Hamburger SV",
+      "away": "Schalke 04",
+      "kickoff": "2026-12-11T19:30:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/germany/bundesliga/hamburger-sv-vs-schalke-04/1812791/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-hamburger-sv-schalke-04",
+      "tipUrl": "https://tipsterarea.com/match/hamburger-schalke-04-bundesliga-germany-959410",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ],
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "checkedAt": "2026-12-11T10:01:35+00:00",
+        "probabilities": {
+          "1": 43,
+          "X": 26,
+          "2": 31,
+          "3+": 54,
+          "GG": 54
+        },
+        "fairOdds": {
+          "1": 2.34,
+          "X": 3.81,
+          "2": 3.23,
+          "3+": null,
+          "GG": 1.85
+        },
+        "xg": 2.9
+      },
+      "fairUrl": "https://fairxg.com/sport/football/match/hamburg-vs-schalke-04"
+    },
+    {
+      "league": "Ekstraklasa",
+      "home": "Legia Warszawa",
+      "away": "Pogon Szczecin",
+      "kickoff": "2026-12-11T19:30:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/poland/ekstraklasa/legia-warszawa-vs-pogon-szczecin/1795417/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-legia-warszawa-pogon-szczecin",
+      "tipUrl": "https://tipsterarea.com/match/legia-warszawa-pogon-szczecin-ekstraklasa-poland-959443",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ]
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/france/ligue-1/auxerre-vs-toulouse/1794751/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-auxerre-toulouse",
+      "tipUrl": "https://tipsterarea.com/match/auxerre-toulouse-ligue-1-france-959412",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ],
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "checkedAt": "2026-12-11T10:01:35+00:00",
+        "probabilities": {
+          "1": 22,
+          "X": 24,
+          "2": 53,
+          "3+": 49,
+          "GG": 54
+        },
+        "fairOdds": {
+          "1": 4.51,
+          "X": 4.1,
+          "2": 1.87,
+          "3+": null,
+          "GG": 1.85
+        },
+        "xg": 2.6
+      },
+      "fairUrl": "https://fairxg.com/sport/football/match/auxerre-vs-toulouse"
+    },
+    {
+      "league": "Belgian Pro League",
+      "home": "Genk",
+      "away": "Oud-Heverlee Leuven",
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/belgium/belgian-pro-league-2025/genk-vs-oud-heverlee-leuven/1798180/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-genk-oud-heverlee-leuven",
+      "tipUrl": "https://tipsterarea.com/match/genk-oud-heverlee-leuven-pro-league-belgium-959419",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ]
+    },
+    {
+      "league": "Serie A",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "kickoff": "2026-12-11T19:45:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/italy/serie-a/udinese-vs-frosinone/1785451/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-udinese-frosinone",
+      "tipUrl": "https://tipsterarea.com/match/udinese-frosinone-serie-a-italy-959411",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ],
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "checkedAt": "2026-12-11T10:01:35+00:00",
+        "probabilities": {
+          "1": 31,
+          "X": 25,
+          "2": 44,
+          "3+": 62,
+          "GG": 64
+        },
+        "fairOdds": {
+          "1": 3.25,
+          "X": 4.02,
+          "2": 2.26,
+          "3+": null,
+          "GG": 1.56
+        },
+        "xg": 3.2
+      },
+      "fairUrl": "https://fairxg.com/sport/football/match/udinese-vs-frosinone"
+    },
+    {
+      "league": "La Liga",
+      "home": "Elche",
+      "away": "Sevilla",
+      "kickoff": "2026-12-11T20:00:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/spain/laliga/elche-vs-sevilla/1810769/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-elche-sevilla",
+      "tipUrl": "https://tipsterarea.com/match/elche-sevilla-primera-division-spain-959409",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ],
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "checkedAt": "2026-12-11T10:01:35+00:00",
+        "probabilities": {
+          "1": 23,
+          "X": 26,
+          "2": 51,
+          "3+": 51,
+          "GG": 56
+        },
+        "fairOdds": {
+          "1": 4.4,
+          "X": 3.86,
+          "2": 1.95,
+          "3+": null,
+          "GG": 1.79
+        },
+        "xg": 2.7
+      },
+      "fairUrl": "https://fairxg.com/sport/football/match/elche-vs-sevilla"
+    },
+    {
+      "league": "Primeira Liga",
+      "home": "Academico Viseu",
+      "away": "Arouca",
+      "kickoff": "2026-12-11T20:15:00+00:00",
+      "liveUrl": "https://www.livescore.mobi/football/portugal/primeira-liga/academico-viseu-vs-arouca/1816501/",
+      "matchStatus": "scheduled",
+      "id": "2026-12-11-academico-viseu-arouca",
+      "tipUrl": "https://tipsterarea.com/match/academico-de-viseu-arouca-primeira-liga-portugal-959415",
+      "status": "pending",
+      "attempts": 0,
+      "analysis": {},
+      "odds": {},
+      "missing": [],
+      "scheduleSource": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        {
+          "provider": "LiveScore",
+          "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+          "checkedAt": "2026-12-11T10:01:35+00:00"
+        },
+        {
+          "provider": "TipsterArea",
+          "url": "https://tipsterarea.com/matches/date-11-12-2026",
+          "checkedAt": "2026-12-11T10:01:33+00:00"
+        }
+      ],
+      "fairxg": {
+        "source": "https://fairxg.com/sport/football",
+        "checkedAt": "2026-12-11T10:01:35+00:00",
+        "probabilities": {
+          "1": 36,
+          "X": 28,
+          "2": 36,
+          "3+": 48,
+          "GG": 54
+        },
+        "fairOdds": {
+          "1": 2.79,
+          "X": 3.56,
+          "2": 2.77,
+          "3+": null,
+          "GG": 1.86
+        },
+        "xg": 2.6
+      },
+      "fairUrl": "https://fairxg.com/sport/football/match/academico-viseu-vs-arouca"
+    }
+  ],
+  "coverage": [
+    {
+      "league": "Premier League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Bundesliga",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "La Liga",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Serie A",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Ligue 1",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Primeira Liga",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Eredivisie",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Scottish Premiership",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Niké liga",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Ekstraklasa",
+      "status": "covered",
+      "matchCount": 2,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "SuperLiga Srbije",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Belgian Pro League",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "Süper Lig",
+      "status": "covered",
+      "matchCount": 1,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "UEFA Champions League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "UEFA Europa League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    },
+    {
+      "league": "UEFA Conference League",
+      "status": "no_matches",
+      "matchCount": 0,
+      "source": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "sources": [
+        "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+        "https://tipsterarea.com/matches/date-11-12-2026",
+        "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+        "https://tipsterarea.com/matches/date-12-12-2026"
+      ],
+      "checkedAt": "2026-12-11T10:01:53+00:00"
+    }
+  ],
+  "collectionSources": [
+    {
+      "provider": "FairXG",
+      "url": "https://fairxg.com/sport/football",
+      "checkedAt": "2026-12-11T10:01:35+00:00"
+    },
+    {
+      "provider": "LiveScore",
+      "url": "https://www.livescore.mobi/football/2026-12-11/?tz=0",
+      "checkedAt": "2026-12-11T10:01:35+00:00"
+    },
+    {
+      "provider": "TipsterArea",
+      "url": "https://tipsterarea.com/matches/date-11-12-2026",
+      "checkedAt": "2026-12-11T10:01:33+00:00"
+    },
+    {
+      "provider": "LiveScore",
+      "url": "https://www.livescore.mobi/football/2026-12-12/?tz=0",
+      "checkedAt": "2026-12-11T10:01:35+00:00"
+    },
+    {
+      "provider": "TipsterArea",
+      "url": "https://tipsterarea.com/matches/date-12-12-2026",
+      "checkedAt": "2026-12-11T10:01:37+00:00"
+    }
+  ],
+  "publication": {
+    "status": "pending"
+  },
+  "errors": []
+}
