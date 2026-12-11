@@ -1,0 +1,111 @@
+diff --git a/ghost-football/engine/ghost.py b/ghost-football/engine/ghost.py
+index 4d0e395..fa3666a 100644
+--- a/ghost-football/engine/ghost.py
++++ b/ghost-football/engine/ghost.py
+@@ -13,6 +13,7 @@ from contextlib import contextmanager
+ from datetime import datetime
+ from pathlib import Path
+ from zoneinfo import ZoneInfo
++from uuid import uuid4
+ 
+ HERE = Path(__file__).resolve().parent
+ BERLIN = ZoneInfo("Europe/Berlin")
+@@ -264,7 +265,11 @@ def main():
+             cp["errors"].extend(offer.get("collectorErrors",[]))
+         elif offer is not None:
+             merge_offer(cp,offer)
+-        cp.setdefault("runs",[]).append({"startedAt":iso(),"collectionSeconds":round(time.monotonic()-started,2), "command":opt.command})
++        run_id = uuid4().hex
++        cp.setdefault("runs", []).append({
++            "runId": run_id, "startedAt": iso(),
++            "collectionSeconds": round(time.monotonic() - started, 2), "command": opt.command,
++        })
+         save()
+         incoming=read_file(opt.evidence) if opt.evidence else {}
+         unknown=set(incoming)-{f["id"] for f in cp["fixtures"]}
+@@ -295,7 +300,9 @@ def main():
+         for f in cp["fixtures"]:
+             kickoff=datetime.fromisoformat(f["kickoff"].replace("Z","+00:00"))
+             f["ineligibleForPublication"]=bool(f.get("scheduleConflicts") or f.get("sourceIneligible")) or now.hour>=15 or now.date().isoformat()!=opt.date or (kickoff-now).total_seconds()<3600 or f.get("matchStatus", "scheduled") not in {"scheduled","pre"}
+-        cp["runs"][-1].update(finishedAt=iso(),elapsedSeconds=round(time.monotonic()-started,2),processed=len(queue))
++        run = next(entry for entry in cp["runs"] if entry.get("runId") == run_id)
++        run.update(finishedAt=iso(), elapsedSeconds=round(time.monotonic() - started, 2),
++                   processed=len(queue))
+         window=inspect_window(cp,now)
+         result=proposals(data,cp)
+         if (now.date().isoformat() > opt.date or (now.date().isoformat() == opt.date and now.hour>=15)):
+diff --git a/ghost-football/engine/storage.py b/ghost-football/engine/storage.py
+index eeb47e9..f098b76 100644
+--- a/ghost-football/engine/storage.py
++++ b/ghost-football/engine/storage.py
+@@ -189,12 +189,16 @@ class GitHubStore:
+ _MISSING = object()
+ 
+ 
+-def _indexed(rows, key):
++def _indexed(rows, key, legacy_key=None):
+     out = {}
+     if not isinstance(rows, list):
+         raise StorageError('Expected an array of records')
+     for row in rows:
+         identity = row.get(key) if isinstance(row, dict) else None
++        if legacy_key and isinstance(row, dict) and key not in row:
++            legacy = row.get(legacy_key)
++            if isinstance(legacy, str) and legacy:
++                identity = 'legacy:' + legacy
+         if not isinstance(identity, str) or not identity or identity in out:
+             raise StorageError('Missing or duplicate checkpoint key ' + key)
+         out[identity] = row
+@@ -245,9 +249,9 @@ def merge_checkpoint(base, remote, desired):
+         if key in ('fixtures', 'coverage', 'updatedAt'):
+             continue
+         if key == 'runs':
+-            runs = _indexed(remote.get(key, []), 'startedAt')
+-            prior = _indexed(base.get(key, []), 'startedAt')
+-            for stamp, entry in _indexed(value, 'startedAt').items():
++            runs = _indexed(remote.get(key, []), 'runId', 'startedAt')
++            prior = _indexed(base.get(key, []), 'runId', 'startedAt')
++            for stamp, entry in _indexed(value, 'runId', 'startedAt').items():
+                 runs[stamp] = _overlay(prior.get(stamp, _MISSING), runs.get(stamp, _MISSING),
+                                        entry, 'runs/' + stamp)
+             merged[key] = list(runs.values())
+diff --git a/ghost-football/engine/test_storage.py b/ghost-football/engine/test_storage.py
+index 6776a6f..fb9c267 100644
+--- a/ghost-football/engine/test_storage.py
++++ b/ghost-football/engine/test_storage.py
+@@ -1,10 +1,14 @@
+ import copy
++from datetime import datetime
+ import json
++import sys
+ from pathlib import Path
+ from tempfile import TemporaryDirectory
+ import unittest
+ from unittest.mock import patch
+ 
++import ghost
++
+ from storage import (Conflict, LocalStore, MergeConflict, StorageError, checkpoint_path,
+                      publish_tickets, save_checkpoint)
+ 
+@@ -67,6 +71,20 @@ class StorageTests(unittest.TestCase):
+         self.assertEqual([r['startedAt'] for r in merged.value['runs']], [NOW, later])
+         self.assertEqual(merged.value['lastProgressAt'], later)
+ 
++    def test_two_resume_invocations_in_one_second_keep_distinct_runs(self):
++        (self.root / 'data.json').write_text(json.dumps({'initialBank': 10000, 'tickets': []}))
++        self.cp['runs'] = [{'startedAt': NOW, 'processed': 0}]
++        save_checkpoint(self.store, self.cp)
++        with patch.object(sys, 'argv', ['ghost.py', 'resume', '--root', str(self.root), '--date', DAY]):
++            with patch.object(ghost, 'clock', return_value=datetime.fromisoformat(NOW)):
++                ghost.main()
++                ghost.main()
++        rows = self.store.read(self.path).value['runs']
++        self.assertEqual([row['startedAt'] for row in rows], [NOW, NOW, NOW])
++        self.assertEqual(rows[0], self.cp['runs'][0])
++        self.assertEqual(len({row['runId'] for row in rows[1:]}), 2)
++        self.assertTrue(all(row['finishedAt'] == NOW and row['processed'] == 0 for row in rows[1:]))
++
+     def test_same_match_conflict_preserves_current_work(self):
+         self.cp['fixtures'] = [{'id': 'a', 'status': 'pending'}]
+         base = save_checkpoint(self.store, self.cp).value
