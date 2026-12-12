@@ -1,0 +1,185 @@
+{
+  "kind": "isolated historical replay",
+  "sourceCommit": "b53e267cea9d9762623d725e7fd69abd1f0ef32f",
+  "testOnly": true,
+  "effectiveAsOfUtc": "2026-12-10T10:16:10.000Z",
+  "effectiveAsOfBerlin": "2026-12-10T11:16:10+01:00",
+  "proofGeneratedAtUtc": "2026-12-12T10:06:28.491418+00:00",
+  "inputs": {
+    "sourceCheckpointBlobSha": "2c4d14998dbdf0c5ab23332d04887863d79d7767",
+    "productionSeedBlobSha": "de4614f35888f6dcef07e45732192fac75c16695",
+    "archivedIsolatedLedgerBlobSha": "468954c993cfef0f7a86d37f5fe7def2c22bebce",
+    "receiptFreeReplayCheckpointBlobSha": "cd266eba0741202bfaef0e982bb25017be344671",
+    "archivedPostPublicationAnalysisState": {
+      "complete": 35,
+      "partial": 2,
+      "fixtures": 37,
+      "coverage": 16
+    },
+    "reconstructedAsOfAnalysisState": {
+      "complete": 33,
+      "partial": 4,
+      "fixtures": 37,
+      "coverage": 16
+    },
+    "postCutoffCompletionsExcludedFromEligibility": {
+      "2026-12-10-fc-iberia-1999-crvena-zvezda": "2026-12-10T10:17:17+00:00",
+      "2026-12-10-kf-egnatia-fk-kauno-zalgiris": "2026-12-10T10:17:17+00:00"
+    },
+    "historicalFieldVerificationCoverageAtPublication": {
+      "note": "Nepotpuna pokrivenost: 33/37 utakmica.",
+      "block": null,
+      "complete": 33,
+      "count": 37,
+      "countKnown": true
+    },
+    "patchSha256": {
+      "validator-16.patch": "b7fdd53b49308a928dd3ddb6b74f016c3145414936cc5a2cfa1738785ce4191e",
+      "quote-freshness.patch": "e12a72000c847b81a95801a265ebd806b9169740fdb4dab0ed7654be8361ff9c",
+      "resume-run-identity.patch": "f1828ba0185278131cf5f4efafb0b5a01b4ad78f14927e1c526a777b57ef9560"
+    }
+  },
+  "first": {
+    "status": "verified",
+    "bankBefore": {
+      "bank": 8177.74,
+      "available": 8177.74,
+      "reserved": 0,
+      "daily": 0,
+      "monthly": -897.52,
+      "stake": 0
+    },
+    "bankAfter": {
+      "bank": 8177.74,
+      "available": 7359.97,
+      "reserved": 817.77,
+      "daily": 0,
+      "monthly": -897.52,
+      "stake": 817.77
+    },
+    "ledgerPath": "analysis-tests/v4/2026-12-10-data.json",
+    "ledgerBlobSha": "468954c993cfef0f7a86d37f5fe7def2c22bebce",
+    "receiptCheckpointBlobSha": "d756f8b145871e015ec2123f069003f5529597c4",
+    "verifiedAtUtc": {
+      "2026-12-10-fixevi": "2026-12-12T10:06:28.093146+00:00",
+      "2026-12-10-golovi": "2026-12-12T10:06:28.093165+00:00"
+    }
+  },
+  "second": {
+    "status": "already_present",
+    "bankAfter": {
+      "bank": 8177.74,
+      "available": 7359.97,
+      "reserved": 817.77,
+      "daily": 0,
+      "monthly": -897.52,
+      "stake": 817.77
+    },
+    "ledgerBlobSha": "468954c993cfef0f7a86d37f5fe7def2c22bebce",
+    "receiptCheckpointBlobSha": "d756f8b145871e015ec2123f069003f5529597c4"
+  },
+  "tickets": [
+    {
+      "id": "2026-12-10-fixevi",
+      "stake": 531.55,
+      "bankBasis": 8177.74,
+      "unroundedPriceProduct": 2.9374
+    },
+    {
+      "id": "2026-12-10-golovi",
+      "stake": 286.22,
+      "bankBasis": 8177.74,
+      "unroundedPriceProduct": 2.631316
+    }
+  ],
+  "quotesAndReview": [
+    {
+      "fixtureId": "2026-12-10-st-truiden-ajax",
+      "selection": "3+",
+      "price": 1.546,
+      "quoteCheckedAt": "2026-12-10T11:14:16+01:00",
+      "quoteSource": "https://www.pinnacle.com/en/soccer/uefa-conference-league/sint-truidense-vs-ajax/1641197387/#all",
+      "sourceUpdatedAt": null,
+      "pubReviewCheckedAt": "2026-12-10T10:16:04+00:00",
+      "pubReviewSource": "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm",
+      "lineupSources": [
+        "https://www.sportsmole.co.uk/football/sint-truiden/europa-conference-league/preview/sint-truiden-vs-ajax-prediction-team-news-lineups_610799.html",
+        "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm"
+      ],
+      "absenceSources": [
+        "https://www.fotmob.com/matches/ajax-vs-sttruiden/2uvzmm",
+        "https://www.sportsmole.co.uk/football/sint-truiden/europa-conference-league/preview/sint-truiden-vs-ajax-prediction-team-news-lineups_610799.html"
+      ],
+      "kickoff": "2026-12-10T20:00:00+00:00"
+    },
+    {
+      "fixtureId": "2026-12-10-ac-milan-sunderland",
+      "selection": "1",
+      "price": 1.9,
+      "quoteCheckedAt": "2026-12-10T11:14:15+01:00",
+      "quoteSource": "https://www.pinnacle.com/en/soccer/uefa-europa-league/ac-milan-vs-sunderland/1641197410/#all",
+      "sourceUpdatedAt": null,
+      "pubReviewCheckedAt": "2026-12-10T10:16:05+00:00",
+      "pubReviewSource": "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte",
+      "lineupSources": [
+        "https://www.sportsmole.co.uk/football/ac-milan/europa-league/preview/ac-milan-vs-sunderland-prediction-team-news-lineups_610728.html",
+        "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte"
+      ],
+      "absenceSources": [
+        "https://www.fotmob.com/matches/sunderland-vs-milan/2eemte",
+        "https://www.sportsmole.co.uk/football/ac-milan/europa-league/preview/ac-milan-vs-sunderland-prediction-team-news-lineups_610728.html"
+      ],
+      "kickoff": "2026-12-10T20:00:00+00:00"
+    },
+    {
+      "fixtureId": "2026-12-10-jagiellonia-bialystok-crystal-palace",
+      "selection": "3+",
+      "price": 1.657,
+      "quoteCheckedAt": "2026-12-10T11:14:16+01:00",
+      "quoteSource": "https://www.pinnacle.com/en/soccer/uefa-europa-league/jagiellonia-bialystok-vs-crystal-palace/1641211094/#all",
+      "sourceUpdatedAt": null,
+      "pubReviewCheckedAt": "2026-12-10T10:16:04+00:00",
+      "pubReviewSource": "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la",
+      "lineupSources": [
+        "https://www.sportsmole.co.uk/football/jagiellonia-bialystok/europa-league/preview/jagiellonia-vs-crystal-palace-prediction-team-news-lineups_610730.html",
+        "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la"
+      ],
+      "absenceSources": [
+        "https://www.fotmob.com/matches/jagiellonia-biaystok-vs-crystal-palace/15c8la",
+        "https://www.sportsmole.co.uk/football/jagiellonia-bialystok/europa-league/preview/jagiellonia-vs-crystal-palace-prediction-team-news-lineups_610730.html"
+      ],
+      "kickoff": "2026-12-10T17:45:00+00:00"
+    },
+    {
+      "fixtureId": "2026-12-10-hearts-borac-banja-luka",
+      "selection": "3+",
+      "price": 1.588,
+      "quoteCheckedAt": "2026-12-10T11:14:16+01:00",
+      "quoteSource": "https://www.pinnacle.com/en/soccer/uefa-conference-league/hearts-vs-borac-banja-luka/1641197409/#all",
+      "sourceUpdatedAt": null,
+      "pubReviewCheckedAt": "2026-12-10T10:16:04+00:00",
+      "pubReviewSource": "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k",
+      "lineupSources": [
+        "https://www.sportsmole.co.uk/football/hearts/europa-conference-league/preview/hearts-vs-borac-banja-luka-prediction-team-news-lineups_610760.html",
+        "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k"
+      ],
+      "absenceSources": [
+        "https://www.fotmob.com/matches/heart-midlothian-vs-borac-banja-luka/3asu5k",
+        "https://www.sportsmole.co.uk/football/hearts/europa-conference-league/preview/hearts-vs-borac-banja-luka-prediction-team-news-lineups_610760.html"
+      ],
+      "kickoff": "2026-12-10T20:00:00+00:00"
+    }
+  ],
+  "guards": {
+    "productionWriteRejected": "Production writes are disabled",
+    "productionPublishWithHistoricalClockRejected": "Production publication requires explicit activation and the actual clock",
+    "seedBytesIdentical": true,
+    "historicalTicketRowsIdentical": true,
+    "sourceLedgerByteIdenticalToReplay": true,
+    "receiptFreeStart": true,
+    "fourDistinctFixtures": true,
+    "retryLedgerAndReceiptBytesIdentical": true,
+    "commitsCreated": 0,
+    "remoteWrites": 0
+  }
+}
