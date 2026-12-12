@@ -74,3 +74,5 @@ Službeni rezultati i ESPN potvrđuju identitet i ishod navedenih utakmica. Post
 ## Test nastavka
 
 Izdvojeni `resume-run-identity.patch` otklanja sudar dva pokretanja u istoj sekundi. Svaki poziv dobija `runId`, a stari zapisi i dalje se čitaju preko `startedAt`. U privremenoj kopiji primijeni ga nakon `validator-16.patch` i `quote-freshness.patch`. Prošlo je 15 Python i 26 Node provjera, uključujući lokalni nastavak pri istom satu i izolovani obračun.
+
+Današnji reprezentativni uzorak obuhvatio je Alanyaspor – Samsunspor, Levante – Alavés, Wieczysta – Radomiak i Cagliari – Venezia. Sol High je zaključio sva četiri zapisa do 11:15:30 po Berlinu. Nijedno tržište nije odobreno. Dostupne cijene bile su zastarjele, bez pouzdanog vremena ažuriranja ili bez javno prikazanog imenovanog tržišta. Validator je zabilježio 4 od 44 završene analize, 40 otvorenih i nula testnih kandidata. Erzurumspor – Kasımpaşa je ostao u dnevnoj ponudi, s oznakom da je ulaz za objavu već zatvoren. Dnevni zapis polazi od potvrđene ponude, pa nastavak čita preostale zapise `pending` po redoslijedu. Testna odluka na uzorku ne zaključuje cijelu subotu.
