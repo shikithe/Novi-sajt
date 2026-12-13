@@ -1,0 +1,184 @@
+diff --git a/ghost-football/engine/collect.py b/ghost-football/engine/collect.py
+index 1572e80..d69d2f5 100644
+--- a/ghost-football/engine/collect.py
++++ b/ghost-football/engine/collect.py
+@@ -91,7 +91,14 @@ def team_key(name):
+ 
+ 
+ def same_pair(a, b):
+-    return a['league'] == b['league'] and all(team_key(a[k]) == team_key(b[k]) for k in ('home','away'))
++    if a['league'] != b['league']:
++        return False
++    # These provider abbreviations refer to Vitória SC in the Portuguese top flight only.
++    guimaraes = {'vitoria', 'guimaraes', 'vitoria-de-guimaraes', 'vitoria-guimaraes', 'vitoria-sc'}
++    def key(name):
++        normalized = normal(name)
++        return 'vitoria-guimaraes' if a['league'] == 'Primeira Liga' and normalized in guimaraes else team_key(name)
++    return all(key(a[k]) == key(b[k]) for k in ('home', 'away'))
+ 
+ 
+ def instant(s):
+@@ -160,6 +167,26 @@ def fair_index(page, url):
+     return rows
+ 
+ 
++def merge_fair_model(fixture, row):
++    """Preserve conflicting model readings without confirming either one."""
++    model = row['fairxg']
++    observed = {'fairUrl': row['fairUrl'], 'fairxg': model}
++    key = lambda item: tuple(item.get(k) for k in ('probabilities', 'fairOdds', 'xg'))
++    conflicts = fixture.get('fairxgConflict')
++    if conflicts is not None:
++        if not any(item['fairUrl'] == observed['fairUrl'] and key(item['fairxg']) == key(model)
++                   for item in conflicts):
++            conflicts.append(observed)
++        return
++    prior = fixture.get('fairxg')
++    if prior is None:
++        fixture.update(observed)
++    elif key(prior) != key(model):
++        fixture['fairxgConflict'] = [
++            {'fairUrl': fixture.pop('fairUrl'), 'fairxg': fixture.pop('fairxg')}, observed,
++        ]
++
++
+ def tip_index(page, day):
+     heading=pick(r'<h1 id="date-nav-title">(.*?)</h1>',page)
+     if day.strftime('%A, %-d %B, %Y') not in heading: raise ValueError('TipsterArea date mismatch')
+@@ -370,7 +397,10 @@ def collect_day(day, enrich=True, fetcher=fetch):
+                 if not same_fixture(fx,row):
+                     discrepancies.add(fx['league']);fx['ineligibleForPublication']=True
+                     fx.setdefault('scheduleConflicts',[]).append({'source':url,'kickoff':row['kickoff']});continue
+-                fx.update({k:v for k,v in row.items() if k not in ('home','away','league','kickoff','matchStatus')})
++                if provider == 'fair':
++                    merge_fair_model(fx, row)
++                else:
++                    fx.update({k:v for k,v in row.items() if k not in ('home','away','league','kickoff','matchStatus')})
+                 if row.get('matchStatus','scheduled').lower() not in ('scheduled','pre','unknown',''): fx['matchStatus']=row['matchStatus']
+             else:
+                 fx={**row,'id':f"{instant(row['kickoff']).astimezone(BERLIN):%Y-%m-%d}-{team_key(row['home'])}-{team_key(row['away'])}",
+@@ -387,15 +417,16 @@ def collect_day(day, enrich=True, fetcher=fetch):
+             if any(team_key(fx[x])==team_key(other[x]) for x in ('home','away')):
+                 discrepancies.add(fx['league']);fx['ineligibleForPublication']=True
+     for fx in fixtures:
+-        if not fx.get('fairxg') and LEAGUES[fx['league']][1]:
++        if not fx.get('fairxg') and not fx.get('fairxgConflict') and LEAGUES[fx['league']][1]:
+             league_url=FAIR+'?competition='+LEAGUES[fx['league']][1]
+             # Keep failures explicit; the independent research module can supply a documented fallback.
+             if not any(s['url']==league_url for s in sources):
+                 try:
+                     rs=fair_index(fetcher(league_url),league_url)
+                     for target in fixtures:
+-                        hit=next((x for x in rs if same_fixture(target,x)),None)
+-                        if hit: target.update({k:hit[k] for k in ('fairxg','fairUrl')})
++                        for row in rs:
++                            if same_fixture(target, row):
++                                merge_fair_model(target, row)
+                     error=None
+                 except (ValueError,OSError) as exc: error=str(exc);errors.append({'source':league_url,'error':error})
+                 sources.append({'provider':'fair','url':league_url,'checkedAt':stamp(),'error':error})
+diff --git a/ghost-football/engine/ghost.py b/ghost-football/engine/ghost.py
+index 4d0e395..6ce24d5 100644
+--- a/ghost-football/engine/ghost.py
++++ b/ghost-football/engine/ghost.py
+@@ -123,6 +123,12 @@ def merge_offer(cp, offer):
+                     old[key] = list(dict.fromkeys(old.get(key,[]) + value)) if all(isinstance(s,str) for s in old.get(key,[])+value) else value
+                 else:
+                     old[key] = value
++        if new.get("fairxgConflict"):
++            old["fairxgConflict"] = new["fairxgConflict"]
++            old.pop("fairxg", None)
++            old.pop("fairUrl", None)
++        elif new.get("fairxg"):
++            old.pop("fairxgConflict", None)
+         if old.get("kickoff") != new.get("kickoff"):
+             old["kickoff"] = new["kickoff"]
+             old.pop("publicationReview", None)
+diff --git a/ghost-football/engine/test_collect.py b/ghost-football/engine/test_collect.py
+index 2eaafd8..d751b76 100644
+--- a/ghost-football/engine/test_collect.py
++++ b/ghost-football/engine/test_collect.py
+@@ -4,6 +4,7 @@ import unittest
+ from datetime import date
+ 
+ import collect
++import ghost
+ 
+ 
+ class CollectorTest(unittest.TestCase):
+@@ -24,6 +25,29 @@ class CollectorTest(unittest.TestCase):
+         self.assertEqual(collect.team_key('FC Famalicão'), collect.team_key('Famalicao'))
+         self.assertNotEqual(collect.team_key('FC Famalicão II'), collect.team_key('Famalicao'))
+ 
++    def test_conflicting_fairxg_aliases_preserve_schedule_and_remove_old_model(self):
++        fixture = {'id': 'vitoria-alverca', 'league': 'Primeira Liga',
++                   'home': 'Vitória de Guimarães', 'away': 'Alverca',
++                   'kickoff': '2026-12-13T18:00:00Z', 'status': 'complete'}
++        first = {**fixture, 'home': 'Guimaraes', 'fairUrl': 'https://fairxg.com/guimaraes',
++                 'fairxg': {'probabilities': {'3+': 44}}}
++        second = {**fixture, 'home': 'Vitoria', 'fairUrl': 'https://fairxg.com/vitoria',
++                  'fairxg': {'probabilities': {'3+': 54}}}
++        self.assertTrue(collect.same_fixture(first, second))
++        self.assertFalse(collect.same_fixture(dict(first, league='Brazil'), dict(second, league='Brazil')))
++        old = dict(fixture, fairUrl=first['fairUrl'], fairxg=first['fairxg'])
++        current = dict(fixture)
++        collect.merge_fair_model(current, first)
++        collect.merge_fair_model(current, second)
++        collect.merge_fair_model(current, second)
++        self.assertNotIn('fairxg', current)
++        self.assertEqual([row['fairxg']['probabilities']['3+'] for row in current['fairxgConflict']], [44, 54])
++        cp = {'fixtures': [old], 'coverage': []}
++        ghost.merge_offer(cp, {'fixtures': [current], 'coverage': []})
++        self.assertEqual(old['status'], 'complete')
++        self.assertNotIn('fairxg', old)
++        self.assertEqual(old['fairxgConflict'], current['fairxgConflict'])
++
+     @staticmethod
+     def quote_table(kind, headers, rows):
+         head = ''.join('<th>'+h+'</th>' for h in headers)
+diff --git a/ghost-football/engine/research.py b/ghost-football/engine/research.py
+index 34ffae9..357701f 100644
+--- a/ghost-football/engine/research.py
++++ b/ghost-football/engine/research.py
+@@ -214,7 +214,7 @@ def analyze_fixture(fixture, evidence, *, now=None):
+     markets = {}
+     fair = as_dict(fixture.get("fairxg"))
+     alternatives = fixture.get("alternatives", [])
+-    models = [(fair, "FairXG")] if dated_source(fair, now) else []
++    models = [(fair, "FairXG")] if not fixture.get("fairxgConflict") and dated_source(fair, now) else []
+     for model in alternatives if isinstance(alternatives, list) else []:
+         if isinstance(model, dict) and dated_source(model, now) and text(model.get("provider")) and text(model.get("modelType")):
+             models.append((model, model["provider"]))
+diff --git a/ghost-football/engine/test_tickets.cjs b/ghost-football/engine/test_tickets.cjs
+index ce6fc13..6b139c3 100644
+--- a/ghost-football/engine/test_tickets.cjs
++++ b/ghost-football/engine/test_tickets.cjs
+@@ -149,3 +149,15 @@ test('a fresh read does not refresh a disclosed bookmaker source timestamp',()=>
+  assert.equal(p.tickets.length,1);
+  assert.equal(p.tickets[0].legs.find(l=>l.fixtureId==='test-4').oddsSourceUpdatedAt,q.sourceUpdatedAt);
+ });
++
++test('conflicting FairXG estimates block stale model approval and allow independent research',()=>{
++ const x=input(), f=x.checkpoint.fixtures[3];
++ f.fairxgConflict=[{fairxg:{probabilities:{'3+':44}}},{fairxg:{probabilities:{'3+':54}}}];
++ f.analysis.markets['3+'].modelProvider='FairXG';
++ const blocked=proposal({...x,names:['Golovi']});
++ assert.equal(blocked.tickets.length,0);
++ assert.equal(blocked.bankAfter.reserved,0);
++ assert.match(blocked.excluded.find(r=>r.fixture===f.id).reason,/Conflicting FairXG/);
++ f.analysis.markets['3+'].modelProvider='Independently documented fallback';
++ assert.equal(proposal({...x,names:['Golovi']}).tickets.length,1);
++});
+diff --git a/ghost-football/engine/tickets.cjs b/ghost-football/engine/tickets.cjs
+index 713f6bd..174d5c6 100644
+--- a/ghost-football/engine/tickets.cjs
++++ b/ghost-football/engine/tickets.cjs
+@@ -161,6 +161,8 @@ function researchBlock(f) {
+ function legCandidate(f, tip, now, note, maxAge, rankOnly) {
+   const q = f.odds?.[tip], a = f.analysis.markets[tip];
+   if (a.selected !== true || !text(a.rationale)) return {error:'Market lacks analyst endorsement'};
++  if (f.fairxgConflict?.length && norm(a.modelProvider) === 'fairxg')
++    return {error:'Conflicting FairXG readings require a fresh model review'};
+   if (!q || q.type !== 'bookmaker' || !Number.isFinite(q.value) || q.value <= 1 || !url(q.source) ||
+       !text(q.provider) || !Number.isFinite(stamp(q.checkedAt)) || stamp(q.checkedAt)>now)
+     return {error:'Missing verified bookmaker price'};
